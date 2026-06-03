@@ -1,0 +1,2747 @@
+{
+  "id": "2224:23154",
+  "name": "Design Ad",
+  "type": "FRAME",
+  "width": 430,
+  "height": 892,
+  "layoutMode": "NONE",
+  "itemSpacing": 0,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "2224:23155",
+      "name": "Status bar",
+      "type": "INSTANCE",
+      "width": 430,
+      "height": 40,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 16,
+      "paddingBottom": 8,
+      "paddingLeft": 16,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "dark",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "dark"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2224:23155;274:2941",
+          "name": "Frame 162",
+          "type": "FRAME",
+          "width": 30,
+          "height": 24,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2224:23155;274:2939",
+              "name": "9:41",
+              "type": "TEXT",
+              "width": 30,
+              "height": 24,
+              "opacity": 1,
+              "characters": "9:41",
+              "fontSize": 16,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "I2224:23155;274:2948",
+          "name": "Frame 166",
+          "type": "FRAME",
+          "width": 98,
+          "height": 24,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2224:23155;275:3131",
+              "name": "Frame 168",
+              "type": "FRAME",
+              "width": 30,
+              "height": 16,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2224:23155;275:3132",
+                  "name": "Data Bar Vertical",
+                  "type": "INSTANCE",
+                  "width": 16,
+                  "height": 16,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Size": {
+                      "value": "16",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Filled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Size": "16",
+                    "Theme": "Filled"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23155;275:3132;275:3099",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 11,
+                      "height": 12,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I2224:23155;275:3125",
+              "name": "Frame 167",
+              "type": "FRAME",
+              "width": 30,
+              "height": 20,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2224:23155;275:3126",
+                  "name": "WiFi",
+                  "type": "INSTANCE",
+                  "width": 20,
+                  "height": 20,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "State": {
+                      "value": "1",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Size": {
+                      "value": "20",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Filled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "State": "1",
+                    "Size": "20",
+                    "Theme": "Filled"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23155;275:3126;275:3085",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 15.875829696655273,
+                      "height": 11.21227741241455,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I2224:23155;274:2950",
+              "name": "Frame 166",
+              "type": "FRAME",
+              "width": 30,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2224:23155;274:2956",
+                  "name": "Battery",
+                  "type": "INSTANCE",
+                  "width": 24,
+                  "height": 24,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "State": {
+                      "value": "10",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Size": {
+                      "value": "24",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Regular",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "State": "10",
+                    "Size": "24",
+                    "Theme": "Regular"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23155;274:2956;274:2961",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 20.000648498535156,
+                      "height": 12,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2224:23305",
+      "name": "Ad cards",
+      "type": "INSTANCE",
+      "width": 340,
+      "height": 463,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 8,
+      "paddingTop": 26,
+      "paddingRight": 0,
+      "paddingBottom": 26,
+      "paddingLeft": 0,
+      "cornerRadius": 4,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Describe ad",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Describe ad"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2224:23305;2224:22847",
+          "name": "Frame 1618873102",
+          "type": "FRAME",
+          "width": 340,
+          "height": 32,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 10,
+          "paddingTop": 0,
+          "paddingRight": 16,
+          "paddingBottom": 0,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2224:23305;2224:22848",
+              "name": "Frame 285",
+              "type": "FRAME",
+              "width": 308,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2224:23305;2224:22849",
+                  "name": "Frame 314",
+                  "type": "FRAME",
+                  "width": 153,
+                  "height": 32,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23305;2224:22850",
+                      "name": "Profile handle",
+                      "type": "INSTANCE",
+                      "width": 32,
+                      "height": 32,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Property 1": {
+                          "value": "Ellipse 32",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Property 1": "Ellipse 32"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2224:23305;2224:22850;315:1414",
+                          "name": "Ellipse 34",
+                          "type": "ELLIPSE",
+                          "width": 32,
+                          "height": 32,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2224:23305;2224:22851",
+                      "name": "Frame 313",
+                      "type": "FRAME",
+                      "width": 113,
+                      "height": 32,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2224:23305;2224:22852",
+                          "name": "Frame 281",
+                          "type": "FRAME",
+                          "width": 113,
+                          "height": 16,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 4,
+                          "paddingTop": 0,
+                          "paddingRight": 4,
+                          "paddingBottom": 0,
+                          "paddingLeft": 4,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2224:23305;2224:22853",
+                              "name": "Lagbaja Tamedu",
+                              "type": "TEXT",
+                              "width": 105,
+                              "height": 16,
+                              "opacity": 1,
+                              "characters": "Lagbaja Tamedu",
+                              "fontSize": 12,
+                              "reactions": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I2224:23305;2224:22854",
+                          "name": "Frame 1618873104",
+                          "type": "FRAME",
+                          "width": 113,
+                          "height": 16,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 0,
+                          "paddingTop": 0,
+                          "paddingRight": 4,
+                          "paddingBottom": 0,
+                          "paddingLeft": 4,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2224:23305;2224:22855",
+                              "name": "Frame 284",
+                              "type": "FRAME",
+                              "width": 13,
+                              "height": 16,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 4,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I2224:23305;2224:22856",
+                                  "name": "Globe",
+                                  "type": "INSTANCE",
+                                  "width": 1,
+                                  "height": 12,
+                                  "layoutMode": "NONE",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 4,
+                                  "opacity": 1,
+                                  "componentProperties": {
+                                    "Size": {
+                                      "value": "12",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Theme": {
+                                      "value": "Regular",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    }
+                                  },
+                                  "variantProperties": {
+                                    "Size": "12",
+                                    "Theme": "Regular"
+                                  },
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I2224:23305;2224:22856;337:1691",
+                                      "name": "Shape",
+                                      "type": "VECTOR",
+                                      "width": 10,
+                                      "height": 10,
+                                      "cornerRadius": 0,
+                                      "opacity": 1,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I2224:23305;2224:22857",
+                              "name": "Frame 285",
+                              "type": "FRAME",
+                              "width": 92,
+                              "height": 16,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 4,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I2224:23305;2224:22858",
+                                  "name": "Boosted",
+                                  "type": "TEXT",
+                                  "width": 42,
+                                  "height": 16,
+                                  "opacity": 1,
+                                  "characters": "Boosted",
+                                  "fontSize": 10,
+                                  "reactions": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "I2224:23305;2224:22859",
+                  "name": "New Button",
+                  "type": "FRAME",
+                  "width": 51,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 2,
+                  "paddingTop": 4,
+                  "paddingRight": 4,
+                  "paddingBottom": 4,
+                  "paddingLeft": 4,
+                  "cornerRadius": 4,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23305;2224:22860",
+                      "name": "Carenet logo",
+                      "type": "FRAME",
+                      "width": 8,
+                      "height": 8,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2224:23305;2224:22861",
+                          "name": "Clip path group",
+                          "type": "GROUP",
+                          "width": 8,
+                          "height": 7.9821014404296875,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2224:23305;2224:22862",
+                              "name": "3d5cc55965",
+                              "type": "GROUP",
+                              "width": 8,
+                              "height": 7.9821014404296875,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I2224:23305;2224:22863",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 8,
+                                  "height": 7.9821014404296875,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I2224:23305;2224:22864",
+                              "name": "Group",
+                              "type": "GROUP",
+                              "width": 8.017361640930176,
+                              "height": 7.999423980712891,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I2224:23305;2224:22865",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 8.017361640930176,
+                                  "height": 7.999423980712891,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I2224:23305;2224:22866",
+                          "name": "Clip path group",
+                          "type": "GROUP",
+                          "width": 1.4577547311782837,
+                          "height": 1.4544929265975952,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2224:23305;2224:22867",
+                              "name": "7f5198f3d5",
+                              "type": "GROUP",
+                              "width": 1.4577547311782837,
+                              "height": 1.4544929265975952,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I2224:23305;2224:22868",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 1.4577547311782837,
+                                  "height": 1.4544929265975952,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I2224:23305;2224:22869",
+                              "name": "Group",
+                              "type": "GROUP",
+                              "width": 1.4577547311782837,
+                              "height": 1.4544929265975952,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I2224:23305;2224:22870",
+                                  "name": "Clip path group",
+                                  "type": "GROUP",
+                                  "width": 1.4577547311782837,
+                                  "height": 1.4544929265975952,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I2224:23305;2224:22871",
+                                      "name": "8511d6cb0b",
+                                      "type": "GROUP",
+                                      "width": 1.4577547311782837,
+                                      "height": 1.4544929265975952,
+                                      "opacity": 1,
+                                      "reactions": [],
+                                      "children": [
+                                        {
+                                          "id": "I2224:23305;2224:22872",
+                                          "name": "Vector",
+                                          "type": "VECTOR",
+                                          "width": 1.4577547311782837,
+                                          "height": 1.4544929265975952,
+                                          "cornerRadius": 0,
+                                          "opacity": 1,
+                                          "reactions": []
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "I2224:23305;2224:22873",
+                                      "name": "Group",
+                                      "type": "GROUP",
+                                      "width": 1.4577547311782837,
+                                      "height": 1.4544929265975952,
+                                      "opacity": 1,
+                                      "reactions": [],
+                                      "children": [
+                                        {
+                                          "id": "I2224:23305;2224:22874",
+                                          "name": "Vector",
+                                          "type": "VECTOR",
+                                          "width": 1.4577547311782837,
+                                          "height": 1.4544929265975952,
+                                          "cornerRadius": 0,
+                                          "opacity": 1,
+                                          "reactions": []
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2224:23305;2224:22875",
+                      "name": "Frame 6",
+                      "type": "FRAME",
+                      "width": 33,
+                      "height": 16,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 8,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2224:23305;2224:22876",
+                          "name": "Type/B/07",
+                          "type": "TEXT",
+                          "width": 33,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "Carenet",
+                          "fontSize": 8,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I2224:23305;2224:22877",
+          "name": "Frame 1618873016",
+          "type": "FRAME",
+          "width": 340,
+          "height": 291,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": []
+        },
+        {
+          "id": "I2224:23305;2224:22878",
+          "name": "Frame 1618873017",
+          "type": "FRAME",
+          "width": 340,
+          "height": 72,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingTop": 8,
+          "paddingRight": 16,
+          "paddingBottom": 8,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2224:23305;2224:22879",
+              "name": "Content",
+              "type": "FRAME",
+              "width": 308,
+              "height": 56,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 24,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2224:23305;2224:22880",
+                  "name": "Heading and subheading",
+                  "type": "FRAME",
+                  "width": 308,
+                  "height": 56,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 12,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23305;2224:22881",
+                      "name": "Badge base",
+                      "type": "INSTANCE",
+                      "width": 96,
+                      "height": 20,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 2,
+                      "paddingRight": 8,
+                      "paddingBottom": 2,
+                      "paddingLeft": 8,
+                      "cornerRadius": 16,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Badge Text#361:1": {
+                          "type": "TEXT",
+                          "value": "Medical Doctor"
+                        },
+                        "Size": {
+                          "value": "Large",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Color": {
+                          "value": "Gray",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Icon": {
+                          "value": "False",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Size": "Large",
+                        "Color": "Gray",
+                        "Icon": "False"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2224:23305;2224:22881;361:238",
+                          "name": "Label",
+                          "type": "TEXT",
+                          "width": 80,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "Medical Doctor",
+                          "fontSize": 10,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2224:23305;2224:22882",
+                      "name": "Heading and text",
+                      "type": "FRAME",
+                      "width": 308,
+                      "height": 24,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 8,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2224:23305;2224:22883",
+                          "name": "Heading and icon",
+                          "type": "FRAME",
+                          "width": 366,
+                          "height": 16,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 16,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2224:23305;2224:22884",
+                              "name": "Heading",
+                              "type": "TEXT",
+                              "width": 366,
+                              "height": 16,
+                              "opacity": 1,
+                              "characters": "Migrating to Linear 101",
+                              "fontSize": 14,
+                              "reactions": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I2224:23305;2224:22897",
+                          "name": "Frame 1618873105",
+                          "type": "FRAME",
+                          "width": 308,
+                          "height": 39,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 10,
+                          "paddingTop": 4,
+                          "paddingRight": 4,
+                          "paddingBottom": 4,
+                          "paddingLeft": 4,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2224:23305;2224:22885",
+                              "name": "Supporting text",
+                              "type": "TEXT",
+                              "width": 300,
+                              "height": 16,
+                              "opacity": 1,
+                              "characters": "Add desictiption",
+                              "fontSize": 10,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I2224:23305;2224:22886",
+              "name": "Frame 1618873014",
+              "type": "FRAME",
+              "width": 308,
+              "height": 20,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 24,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2224:23305;2224:22887",
+                  "name": "Avatar label group",
+                  "type": "FRAME",
+                  "width": 81,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 12,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23305;2224:22888",
+                      "name": "Avatar",
+                      "type": "INSTANCE",
+                      "width": 40,
+                      "height": 40,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 200,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Size": {
+                          "value": "md",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Placeholder": {
+                          "value": "False",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Text": {
+                          "value": "False",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Status icon": {
+                          "value": "False",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "State": {
+                          "value": "Default",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Size": "md",
+                        "Placeholder": "False",
+                        "Text": "False",
+                        "Status icon": "False",
+                        "State": "Default"
+                      },
+                      "reactions": [],
+                      "children": []
+                    },
+                    {
+                      "id": "I2224:23305;2224:22889",
+                      "name": "Text and supporting text",
+                      "type": "FRAME",
+                      "width": 62,
+                      "height": 16,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2224:23305;2224:22890",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 97,
+                          "height": 20,
+                          "opacity": 1,
+                          "characters": "Phoenix Baker",
+                          "fontSize": 14,
+                          "reactions": []
+                        },
+                        {
+                          "id": "I2224:23305;2224:22891",
+                          "name": "Supporting text",
+                          "type": "TEXT",
+                          "width": 62,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "28 following",
+                          "fontSize": 10,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "I2224:23305;2224:22892",
+                  "name": "Badge base",
+                  "type": "INSTANCE",
+                  "width": 121,
+                  "height": 20,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 0,
+                  "paddingTop": 2,
+                  "paddingRight": 8,
+                  "paddingBottom": 2,
+                  "paddingLeft": 8,
+                  "cornerRadius": 16,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Badge Text#361:1": {
+                      "type": "TEXT",
+                      "value": "Ivy League Certified"
+                    },
+                    "Size": {
+                      "value": "Large",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Color": {
+                      "value": "Gray",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Icon": {
+                      "value": "False",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Size": "Large",
+                    "Color": "Gray",
+                    "Icon": "False"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23305;2224:22892;361:238",
+                      "name": "Label",
+                      "type": "TEXT",
+                      "width": 105,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Ivy League Certified",
+                      "fontSize": 10,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2224:23157",
+      "name": "Heading and text",
+      "type": "FRAME",
+      "width": 430,
+      "height": 120,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 8,
+      "paddingTop": 16,
+      "paddingRight": 80,
+      "paddingBottom": 16,
+      "paddingLeft": 80,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2224:23158",
+          "name": "Frame 1618873106",
+          "type": "FRAME",
+          "width": 338,
+          "height": 88,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 16,
+          "paddingRight": 15,
+          "paddingBottom": 16,
+          "paddingLeft": 15,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "2224:23159",
+              "name": "Heading and icon",
+              "type": "FRAME",
+              "width": 308,
+              "height": 16,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 16,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2224:23160",
+                  "name": "Heading",
+                  "type": "TEXT",
+                  "width": 308,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Show people what your services are",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2224:23161",
+              "name": "Supporting text",
+              "type": "TEXT",
+              "width": 308,
+              "height": 32,
+              "opacity": 1,
+              "characters": "Describe your services or yourself, your specialty or how you can help solve their problems in few words.",
+              "fontSize": 10,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2224:23552",
+      "name": "Menu",
+      "type": "INSTANCE",
+      "width": 430,
+      "height": 44,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2224:23552;1120:16097",
+          "name": "New Button",
+          "type": "INSTANCE",
+          "width": 36,
+          "height": 36,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 8,
+          "paddingRight": 8,
+          "paddingBottom": 8,
+          "paddingLeft": 8,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "957:935",
+                "navigation": "CHANGE_TO",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "957:935",
+                  "navigation": "CHANGE_TO",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "I2224:23552;1120:16097;957:854",
+              "name": "Arrow Right",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Size": {
+                  "value": "20",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "Theme": {
+                  "value": "Regular",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Size": "20",
+                "Theme": "Regular"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2224:23552;1120:16097;957:854;70:85",
+                  "name": "Shape",
+                  "type": "VECTOR",
+                  "width": 16,
+                  "height": 13.997360229492188,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I2224:23552;1120:16098",
+          "name": "New Button",
+          "type": "INSTANCE",
+          "width": 61,
+          "height": 16,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "957:869",
+                "navigation": "CHANGE_TO",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "957:869",
+                  "navigation": "CHANGE_TO",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "I2224:23552;1120:16098;957:794",
+              "name": "Frame 6",
+              "type": "FRAME",
+              "width": 61,
+              "height": 16,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2224:23552;1120:16098;957:795",
+                  "name": "Type/B/07",
+                  "type": "TEXT",
+                  "width": 61,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Design ad",
+                  "fontSize": 12,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I2224:23552;1120:16125",
+          "name": "Frame 349",
+          "type": "FRAME",
+          "width": 24,
+          "height": 36,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2224:23552;1120:16099",
+              "name": "New Button",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 36,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 4,
+              "paddingTop": 8,
+              "paddingRight": 2,
+              "paddingBottom": 8,
+              "paddingLeft": 2,
+              "cornerRadius": 4,
+              "opacity": 1,
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "957:935",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "957:935",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I2224:23552;1120:16099;957:854",
+                  "name": "Question Circle",
+                  "type": "INSTANCE",
+                  "width": 20,
+                  "height": 20,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Size": {
+                      "value": "20",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Regular",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Size": "20",
+                    "Theme": "Regular"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23552;1120:16099;957:854;336:1293",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 16,
+                      "height": 16,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I2224:23552;1120:16116",
+              "name": "New Button",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 36,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 4,
+              "paddingTop": 8,
+              "paddingRight": 2,
+              "paddingBottom": 8,
+              "paddingLeft": 2,
+              "cornerRadius": 4,
+              "opacity": 1,
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "957:866",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "957:866",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I2224:23552;1120:16116;957:791",
+                  "name": "Frame 6",
+                  "type": "FRAME",
+                  "width": 57,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23552;1120:16116;957:792",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 57,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Label",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I2224:23552;1120:16119",
+              "name": "New Button",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 36,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 4,
+              "paddingTop": 8,
+              "paddingRight": 2,
+              "paddingBottom": 8,
+              "paddingLeft": 2,
+              "cornerRadius": 4,
+              "opacity": 1,
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "957:935",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "957:935",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I2224:23552;1120:16119;957:854",
+                  "name": "Grid Dots",
+                  "type": "INSTANCE",
+                  "width": 20,
+                  "height": 20,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Size": {
+                      "value": "20",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Filled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Size": "20",
+                    "Theme": "Filled"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23552;1120:16119;957:854;1115:15672",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 15.5,
+                      "height": 15.5,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I2224:23552;1120:16122",
+              "name": "New Button",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 36,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 4,
+              "paddingTop": 8,
+              "paddingRight": 2,
+              "paddingBottom": 8,
+              "paddingLeft": 2,
+              "cornerRadius": 4,
+              "opacity": 1,
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "957:935",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "957:935",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I2224:23552;1120:16122;957:854",
+                  "name": "Grid Dots",
+                  "type": "INSTANCE",
+                  "width": 20,
+                  "height": 20,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Size": {
+                      "value": "20",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Filled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Size": "20",
+                    "Theme": "Filled"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23552;1120:16122;957:854;1115:15672",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 15.5,
+                      "height": 15.5,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2224:23168",
+      "name": "Frame 1618873050",
+      "type": "FRAME",
+      "width": 414,
+      "height": 48,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 4,
+      "paddingTop": 16,
+      "paddingRight": 8,
+      "paddingBottom": 16,
+      "paddingLeft": 8,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2224:23169",
+          "name": "New Button",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 32,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 16,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 16,
+          "paddingLeft": 16,
+          "cornerRadius": 16,
+          "opacity": 1,
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "957:866",
+                "navigation": "CHANGE_TO",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "957:866",
+                  "navigation": "CHANGE_TO",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "I2224:23169;957:791",
+              "name": "Frame 6",
+              "type": "FRAME",
+              "width": 164,
+              "height": 16,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2224:23169;957:792",
+                  "name": "Type/B/07",
+                  "type": "TEXT",
+                  "width": 164,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Choose from your portfolio",
+                  "fontSize": 12,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2224:23170",
+          "name": "New Button",
+          "type": "INSTANCE",
+          "width": 61,
+          "height": 32,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 16,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 16,
+          "paddingLeft": 16,
+          "cornerRadius": 16,
+          "opacity": 1,
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "957:863",
+                "navigation": "CHANGE_TO",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "957:863",
+                  "navigation": "CHANGE_TO",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "I2224:23170;957:788",
+              "name": "Frame 6",
+              "type": "FRAME",
+              "width": 29,
+              "height": 16,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2224:23170;957:789",
+                  "name": "Type/B/07",
+                  "type": "TEXT",
+                  "width": 29,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Next",
+                  "fontSize": 12,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2224:23448",
+      "name": "Blog post card",
+      "type": "FRAME",
+      "width": 414,
+      "height": 29,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 4,
+      "paddingRight": 4,
+      "paddingBottom": 4,
+      "paddingLeft": 4,
+      "cornerRadius": 4,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2224:23449",
+          "name": "Add",
+          "type": "INSTANCE",
+          "width": 20,
+          "height": 21,
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "componentProperties": {
+            "Size": {
+              "value": "16",
+              "type": "VARIANT",
+              "boundVariables": {}
+            },
+            "Theme": {
+              "value": "Filled",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "Size": "16",
+            "Theme": "Filled"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2224:23449;280:4596",
+              "name": "Shape",
+              "type": "VECTOR",
+              "width": 11.5,
+              "height": 11.5,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "2224:23450",
+          "name": "Content",
+          "type": "FRAME",
+          "width": 378,
+          "height": 21,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 2,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "2224:23451",
+              "name": "New Button",
+              "type": "INSTANCE",
+              "width": 47,
+              "height": 16,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 16,
+              "opacity": 1,
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "957:907",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "957:907",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I2224:23451;957:826",
+                  "name": "Calendar Arrow Counterclockwise",
+                  "type": "INSTANCE",
+                  "width": 20,
+                  "height": 20,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Size": {
+                      "value": "16",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Regular",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Size": "16",
+                    "Theme": "Regular"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23451;957:826;1104:13959",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 13.5,
+                      "height": 12,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I2224:23451;957:827",
+                  "name": "Frame 6",
+                  "type": "FRAME",
+                  "width": 47,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23451;957:828",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 47,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Add badge",
+                      "fontSize": 8,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I2224:23451;957:829",
+                  "name": "Chevron",
+                  "type": "INSTANCE",
+                  "width": 20,
+                  "height": 20,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Direction": {
+                      "value": "Right",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Size": {
+                      "value": "12",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Regular",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Direction": "Right",
+                    "Size": "12",
+                    "Theme": "Regular"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23451;957:829;24:112",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 4.500000476837158,
+                      "height": 8,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2224:23452",
+              "name": "New Button",
+              "type": "INSTANCE",
+              "width": 45,
+              "height": 16,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 4,
+              "paddingRight": 4,
+              "paddingBottom": 4,
+              "paddingLeft": 4,
+              "cornerRadius": 4,
+              "opacity": 1,
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "957:907",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "957:907",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I2224:23452;957:826",
+                  "name": "Calendar Arrow Counterclockwise",
+                  "type": "INSTANCE",
+                  "width": 20,
+                  "height": 20,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Size": {
+                      "value": "16",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Regular",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Size": "16",
+                    "Theme": "Regular"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23452;957:826;1104:13959",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 13.5,
+                      "height": 12,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I2224:23452;957:827",
+                  "name": "Frame 6",
+                  "type": "FRAME",
+                  "width": 36,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23452;957:828",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 36,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Upgrade",
+                      "fontSize": 8,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I2224:23452;957:829",
+                  "name": "Chevron",
+                  "type": "INSTANCE",
+                  "width": 20,
+                  "height": 20,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Direction": {
+                      "value": "Right",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Size": {
+                      "value": "12",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Regular",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Direction": "Right",
+                    "Size": "12",
+                    "Theme": "Regular"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23452;957:829;24:112",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 4.500000476837158,
+                      "height": 8,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2224:23465",
+      "name": "Blog post card",
+      "type": "FRAME",
+      "width": 414,
+      "height": 29,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 4,
+      "paddingRight": 4,
+      "paddingBottom": 4,
+      "paddingLeft": 4,
+      "cornerRadius": 4,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2224:23466",
+          "name": "Add",
+          "type": "INSTANCE",
+          "width": 20,
+          "height": 21,
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "componentProperties": {
+            "Size": {
+              "value": "16",
+              "type": "VARIANT",
+              "boundVariables": {}
+            },
+            "Theme": {
+              "value": "Filled",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "Size": "16",
+            "Theme": "Filled"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2224:23466;280:4596",
+              "name": "Shape",
+              "type": "VECTOR",
+              "width": 11.5,
+              "height": 11.5,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "2224:23467",
+          "name": "Content",
+          "type": "FRAME",
+          "width": 378,
+          "height": 21,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 2,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "2224:23468",
+              "name": "New Button",
+              "type": "INSTANCE",
+              "width": 40,
+              "height": 16,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 16,
+              "opacity": 1,
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "957:907",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "957:907",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I2224:23468;957:826",
+                  "name": "Calendar Arrow Counterclockwise",
+                  "type": "INSTANCE",
+                  "width": 20,
+                  "height": 20,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Size": {
+                      "value": "16",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Regular",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Size": "16",
+                    "Theme": "Regular"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23468;957:826;1104:13959",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 13.5,
+                      "height": 12,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I2224:23468;957:827",
+                  "name": "Frame 6",
+                  "type": "FRAME",
+                  "width": 40,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23468;957:828",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 40,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Add stats",
+                      "fontSize": 8,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I2224:23468;957:829",
+                  "name": "Chevron",
+                  "type": "INSTANCE",
+                  "width": 20,
+                  "height": 20,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Direction": {
+                      "value": "Right",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Size": {
+                      "value": "12",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Regular",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Direction": "Right",
+                    "Size": "12",
+                    "Theme": "Regular"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23468;957:829;24:112",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 4.500000476837158,
+                      "height": 8,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2224:23469",
+              "name": "New Button",
+              "type": "INSTANCE",
+              "width": 45,
+              "height": 16,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 4,
+              "paddingRight": 4,
+              "paddingBottom": 4,
+              "paddingLeft": 4,
+              "cornerRadius": 4,
+              "opacity": 1,
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "957:907",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "957:907",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I2224:23469;957:826",
+                  "name": "Calendar Arrow Counterclockwise",
+                  "type": "INSTANCE",
+                  "width": 20,
+                  "height": 20,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Size": {
+                      "value": "16",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Regular",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Size": "16",
+                    "Theme": "Regular"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23469;957:826;1104:13959",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 13.5,
+                      "height": 12,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I2224:23469;957:827",
+                  "name": "Frame 6",
+                  "type": "FRAME",
+                  "width": 36,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23469;957:828",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 36,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Upgrade",
+                      "fontSize": 8,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I2224:23469;957:829",
+                  "name": "Chevron",
+                  "type": "INSTANCE",
+                  "width": 20,
+                  "height": 20,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Direction": {
+                      "value": "Right",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Size": {
+                      "value": "12",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Regular",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Direction": "Right",
+                    "Size": "12",
+                    "Theme": "Regular"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2224:23469;957:829;24:112",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 4.500000476837158,
+                      "height": 8,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2224:23171",
+      "name": "Menu",
+      "type": "INSTANCE",
+      "width": 430,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2224:23171;2209:15768",
+          "name": "Rectangle 49",
+          "type": "RECTANGLE",
+          "width": 200,
+          "height": 8,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "reactions": []
+        }
+      ]
+    }
+  ]
+}

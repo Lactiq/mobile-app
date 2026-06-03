@@ -1,0 +1,1168 @@
+{
+  "id": "2936:27200",
+  "name": "select",
+  "type": "FRAME",
+  "width": 746,
+  "height": 385,
+  "layoutMode": "HORIZONTAL",
+  "itemSpacing": 10,
+  "paddingTop": 40,
+  "paddingRight": 40,
+  "paddingBottom": 40,
+  "paddingLeft": 40,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "2936:27201",
+      "name": "Select Component",
+      "type": "FRAME",
+      "width": 666,
+      "height": 305,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 20,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2936:27202",
+          "name": "Badge",
+          "type": "INSTANCE",
+          "width": 73,
+          "height": 20,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 2,
+          "paddingRight": 10,
+          "paddingBottom": 2,
+          "paddingLeft": 10,
+          "cornerRadius": 9999,
+          "opacity": 1,
+          "componentProperties": {
+            "Label#381:7": {
+              "type": "TEXT",
+              "value": "❖ Select"
+            },
+            "Style": {
+              "value": "Default",
+              "type": "VARIANT",
+              "boundVariables": {}
+            },
+            "Variant": {
+              "value": "Outline",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "Style": "Default",
+            "Variant": "Outline"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2936:27202;26:61",
+              "name": "Badge",
+              "type": "TEXT",
+              "width": 53,
+              "height": 16,
+              "opacity": 1,
+              "characters": "❖ Select",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "2936:27203",
+          "name": "Select",
+          "type": "COMPONENT_SET",
+          "width": 666,
+          "height": 265,
+          "layoutMode": "NONE",
+          "itemSpacing": 40,
+          "paddingTop": 20,
+          "paddingRight": 20,
+          "paddingBottom": 20,
+          "paddingLeft": 20,
+          "cornerRadius": 5,
+          "opacity": 1,
+          "children": [
+            {
+              "id": "2936:27204",
+              "name": "Style=New York, State=Selected",
+              "type": "COMPONENT",
+              "width": 180,
+              "height": 88,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 4,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "New York",
+                "State": "Selected"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27205",
+                  "name": "Select Input",
+                  "type": "FRAME",
+                  "width": 180,
+                  "height": 36,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 8,
+                  "paddingRight": 12,
+                  "paddingBottom": 8,
+                  "paddingLeft": 12,
+                  "cornerRadius": 6,
+                  "opacity": 1,
+                  "reactions": [
+                    {
+                      "action": {
+                        "type": "NODE",
+                        "destinationId": "2936:27210",
+                        "navigation": "CHANGE_TO",
+                        "transition": null,
+                        "resetVideoPosition": false
+                      },
+                      "actions": [
+                        {
+                          "type": "NODE",
+                          "destinationId": "2936:27210",
+                          "navigation": "CHANGE_TO",
+                          "transition": null,
+                          "resetVideoPosition": false
+                        }
+                      ],
+                      "trigger": {
+                        "type": "ON_CLICK"
+                      }
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "2936:27206",
+                      "name": "Select",
+                      "type": "TEXT",
+                      "width": 130,
+                      "height": 20,
+                      "opacity": 1,
+                      "characters": "Select",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "2936:27207",
+                      "name": "caret-sort",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 0.5,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27207;1979:4627",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 5.759989261627197,
+                          "height": 9.493317604064941,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:27208",
+                  "name": "Content",
+                  "type": "FRAME",
+                  "width": 180,
+                  "height": 48,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 4,
+                  "paddingRight": 4,
+                  "paddingBottom": 4,
+                  "paddingLeft": 4,
+                  "cornerRadius": 6,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27209",
+                      "name": "Slot",
+                      "type": "INSTANCE",
+                      "width": 172,
+                      "height": 40,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2936:27210",
+              "name": "Style=New York, State=Open",
+              "type": "COMPONENT",
+              "width": 180,
+              "height": 36,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 4,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "New York",
+                "State": "Open"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2936:27204",
+                    "navigation": "CHANGE_TO",
+                    "transition": {
+                      "type": "SMART_ANIMATE",
+                      "easing": {
+                        "type": "EASE_OUT"
+                      },
+                      "duration": 0.30000001192092896
+                    },
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2936:27204",
+                      "navigation": "CHANGE_TO",
+                      "transition": {
+                        "type": "SMART_ANIMATE",
+                        "easing": {
+                          "type": "EASE_OUT"
+                        },
+                        "duration": 0.30000001192092896
+                      },
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_CLICK"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "2936:27211",
+                  "name": "Select Input",
+                  "type": "FRAME",
+                  "width": 180,
+                  "height": 36,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 8,
+                  "paddingRight": 12,
+                  "paddingBottom": 8,
+                  "paddingLeft": 12,
+                  "cornerRadius": 6,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27212",
+                      "name": "Select",
+                      "type": "TEXT",
+                      "width": 130,
+                      "height": 20,
+                      "opacity": 1,
+                      "characters": "Select",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "2936:27213",
+                      "name": "caret-sort",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 0.5,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27213;1979:4627",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 5.759989261627197,
+                          "height": 9.493317604064941,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "2936:27214",
+                      "name": "Ring",
+                      "type": "FRAME",
+                      "width": 184,
+                      "height": 44,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 8,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:27215",
+                  "name": "Content",
+                  "type": "FRAME",
+                  "width": 180,
+                  "height": 48,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 4,
+                  "paddingRight": 4,
+                  "paddingBottom": 4,
+                  "paddingLeft": 4,
+                  "cornerRadius": 6,
+                  "opacity": 1,
+                  "reactions": [
+                    {
+                      "action": {
+                        "type": "NODE",
+                        "destinationId": null,
+                        "navigation": "NAVIGATE",
+                        "transition": {
+                          "type": "SMART_ANIMATE",
+                          "easing": {
+                            "type": "EASE_OUT"
+                          },
+                          "duration": 0.30000001192092896
+                        },
+                        "resetVideoPosition": false
+                      },
+                      "actions": [
+                        {
+                          "type": "NODE",
+                          "destinationId": null,
+                          "navigation": "NAVIGATE",
+                          "transition": {
+                            "type": "SMART_ANIMATE",
+                            "easing": {
+                              "type": "EASE_OUT"
+                            },
+                            "duration": 0.30000001192092896
+                          },
+                          "resetVideoPosition": false
+                        }
+                      ],
+                      "trigger": {
+                        "type": "ON_DRAG"
+                      }
+                    },
+                    {
+                      "action": {
+                        "type": "NODE",
+                        "destinationId": "2936:27204",
+                        "navigation": "CHANGE_TO",
+                        "transition": null,
+                        "resetVideoPosition": false
+                      },
+                      "actions": [
+                        {
+                          "type": "NODE",
+                          "destinationId": "2936:27204",
+                          "navigation": "CHANGE_TO",
+                          "transition": null,
+                          "resetVideoPosition": false
+                        }
+                      ],
+                      "trigger": {
+                        "type": "ON_CLICK"
+                      }
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "2936:27216",
+                      "name": "Slot",
+                      "type": "INSTANCE",
+                      "width": 172,
+                      "height": 40,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2936:27217",
+              "name": "Style=New York, State=Default",
+              "type": "COMPONENT",
+              "width": 180,
+              "height": 36,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 4,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "New York",
+                "State": "Default"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2936:27210",
+                    "navigation": "CHANGE_TO",
+                    "transition": {
+                      "type": "SMART_ANIMATE",
+                      "easing": {
+                        "type": "EASE_OUT"
+                      },
+                      "duration": 0.30000001192092896
+                    },
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2936:27210",
+                      "navigation": "CHANGE_TO",
+                      "transition": {
+                        "type": "SMART_ANIMATE",
+                        "easing": {
+                          "type": "EASE_OUT"
+                        },
+                        "duration": 0.30000001192092896
+                      },
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_CLICK"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "2936:27218",
+                  "name": "Select Input",
+                  "type": "FRAME",
+                  "width": 180,
+                  "height": 36,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 8,
+                  "paddingRight": 12,
+                  "paddingBottom": 8,
+                  "paddingLeft": 12,
+                  "cornerRadius": 6,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27219",
+                      "name": "Select",
+                      "type": "TEXT",
+                      "width": 130,
+                      "height": 20,
+                      "opacity": 1,
+                      "characters": "Select",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "2936:27220",
+                      "name": "caret-sort",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 0.5,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27220;1979:4627",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 5.759989261627197,
+                          "height": 9.493317604064941,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "2936:27221",
+                      "name": "Ring",
+                      "type": "FRAME",
+                      "width": 184,
+                      "height": 44,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 8,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:27222",
+                  "name": "Content",
+                  "type": "FRAME",
+                  "width": 180,
+                  "height": 48,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 4,
+                  "paddingRight": 4,
+                  "paddingBottom": 4,
+                  "paddingLeft": 4,
+                  "cornerRadius": 6,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27223",
+                      "name": "Slot",
+                      "type": "INSTANCE",
+                      "width": 172,
+                      "height": 40,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2936:27224",
+              "name": "Style=Default, State=Selected",
+              "type": "COMPONENT",
+              "width": 180,
+              "height": 91,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 4,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "Default",
+                "State": "Selected"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27225",
+                  "name": "Select Input",
+                  "type": "FRAME",
+                  "width": 180,
+                  "height": 40,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 8,
+                  "paddingRight": 12,
+                  "paddingBottom": 8,
+                  "paddingLeft": 12,
+                  "cornerRadius": 6,
+                  "opacity": 1,
+                  "reactions": [
+                    {
+                      "action": {
+                        "type": "NODE",
+                        "destinationId": "2936:27230",
+                        "navigation": "CHANGE_TO",
+                        "transition": null,
+                        "resetVideoPosition": false
+                      },
+                      "actions": [
+                        {
+                          "type": "NODE",
+                          "destinationId": "2936:27230",
+                          "navigation": "CHANGE_TO",
+                          "transition": null,
+                          "resetVideoPosition": false
+                        }
+                      ],
+                      "trigger": {
+                        "type": "ON_CLICK"
+                      }
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "2936:27226",
+                      "name": "Select",
+                      "type": "TEXT",
+                      "width": 130,
+                      "height": 20,
+                      "opacity": 1,
+                      "characters": "Select",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "2936:27227",
+                      "name": "chevron-down",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27227;22:4438",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 8,
+                          "height": 4,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:27228",
+                  "name": "Content",
+                  "type": "FRAME",
+                  "width": 180,
+                  "height": 48,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 4,
+                  "paddingRight": 4,
+                  "paddingBottom": 4,
+                  "paddingLeft": 4,
+                  "cornerRadius": 6,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27229",
+                      "name": "Slot",
+                      "type": "INSTANCE",
+                      "width": 172,
+                      "height": 40,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2936:27230",
+              "name": "Style=Default, State=Open",
+              "type": "COMPONENT",
+              "width": 180,
+              "height": 40,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 4,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "Default",
+                "State": "Open"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2936:27224",
+                    "navigation": "CHANGE_TO",
+                    "transition": {
+                      "type": "SMART_ANIMATE",
+                      "easing": {
+                        "type": "EASE_OUT"
+                      },
+                      "duration": 0.30000001192092896
+                    },
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2936:27224",
+                      "navigation": "CHANGE_TO",
+                      "transition": {
+                        "type": "SMART_ANIMATE",
+                        "easing": {
+                          "type": "EASE_OUT"
+                        },
+                        "duration": 0.30000001192092896
+                      },
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_CLICK"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "2936:27231",
+                  "name": "Select Input",
+                  "type": "FRAME",
+                  "width": 180,
+                  "height": 40,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 8,
+                  "paddingRight": 12,
+                  "paddingBottom": 8,
+                  "paddingLeft": 12,
+                  "cornerRadius": 6,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27232",
+                      "name": "Select",
+                      "type": "TEXT",
+                      "width": 130,
+                      "height": 20,
+                      "opacity": 1,
+                      "characters": "Select",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "2936:27233",
+                      "name": "chevron-down",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27233;22:4438",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 8,
+                          "height": 4,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "2936:27234",
+                      "name": "Ring",
+                      "type": "FRAME",
+                      "width": 184,
+                      "height": 44,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 8,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:27235",
+                  "name": "Content",
+                  "type": "FRAME",
+                  "width": 180,
+                  "height": 48,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 4,
+                  "paddingRight": 4,
+                  "paddingBottom": 4,
+                  "paddingLeft": 4,
+                  "cornerRadius": 6,
+                  "opacity": 1,
+                  "reactions": [
+                    {
+                      "action": {
+                        "type": "NODE",
+                        "destinationId": null,
+                        "navigation": "NAVIGATE",
+                        "transition": {
+                          "type": "SMART_ANIMATE",
+                          "easing": {
+                            "type": "EASE_OUT"
+                          },
+                          "duration": 0.30000001192092896
+                        },
+                        "resetVideoPosition": false
+                      },
+                      "actions": [
+                        {
+                          "type": "NODE",
+                          "destinationId": null,
+                          "navigation": "NAVIGATE",
+                          "transition": {
+                            "type": "SMART_ANIMATE",
+                            "easing": {
+                              "type": "EASE_OUT"
+                            },
+                            "duration": 0.30000001192092896
+                          },
+                          "resetVideoPosition": false
+                        }
+                      ],
+                      "trigger": {
+                        "type": "ON_DRAG"
+                      }
+                    },
+                    {
+                      "action": {
+                        "type": "NODE",
+                        "destinationId": "2936:27224",
+                        "navigation": "CHANGE_TO",
+                        "transition": null,
+                        "resetVideoPosition": false
+                      },
+                      "actions": [
+                        {
+                          "type": "NODE",
+                          "destinationId": "2936:27224",
+                          "navigation": "CHANGE_TO",
+                          "transition": null,
+                          "resetVideoPosition": false
+                        }
+                      ],
+                      "trigger": {
+                        "type": "ON_CLICK"
+                      }
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "2936:27236",
+                      "name": "Slot",
+                      "type": "INSTANCE",
+                      "width": 172,
+                      "height": 40,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2936:27237",
+              "name": "Style=Default, State=Default",
+              "type": "COMPONENT",
+              "width": 180,
+              "height": 40,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 4,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "Default",
+                "State": "Default"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2936:27230",
+                    "navigation": "CHANGE_TO",
+                    "transition": {
+                      "type": "SMART_ANIMATE",
+                      "easing": {
+                        "type": "EASE_OUT"
+                      },
+                      "duration": 0.30000001192092896
+                    },
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2936:27230",
+                      "navigation": "CHANGE_TO",
+                      "transition": {
+                        "type": "SMART_ANIMATE",
+                        "easing": {
+                          "type": "EASE_OUT"
+                        },
+                        "duration": 0.30000001192092896
+                      },
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_CLICK"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "2936:27238",
+                  "name": "Select Input",
+                  "type": "FRAME",
+                  "width": 180,
+                  "height": 40,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 8,
+                  "paddingRight": 12,
+                  "paddingBottom": 8,
+                  "paddingLeft": 12,
+                  "cornerRadius": 6,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27239",
+                      "name": "Select",
+                      "type": "TEXT",
+                      "width": 130,
+                      "height": 20,
+                      "opacity": 1,
+                      "characters": "Select",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "2936:27240",
+                      "name": "chevron-down",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27240;22:4438",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 8,
+                          "height": 4,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "2936:27241",
+                      "name": "Ring",
+                      "type": "FRAME",
+                      "width": 184,
+                      "height": 44,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 8,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:27242",
+                  "name": "Content",
+                  "type": "FRAME",
+                  "width": 180,
+                  "height": 48,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 4,
+                  "paddingRight": 4,
+                  "paddingBottom": 4,
+                  "paddingLeft": 4,
+                  "cornerRadius": 6,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27243",
+                      "name": "Slot",
+                      "type": "INSTANCE",
+                      "width": 172,
+                      "height": 40,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

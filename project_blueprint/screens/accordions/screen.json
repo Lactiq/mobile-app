@@ -1,0 +1,442 @@
+{
+  "id": "2936:28668",
+  "name": "Accordions",
+  "type": "SECTION",
+  "width": 1365,
+  "height": 1140,
+  "children": [
+    {
+      "id": "2936:28669",
+      "name": "Accordion",
+      "type": "INSTANCE",
+      "width": 498,
+      "height": 252,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 0,
+      "paddingTop": 24,
+      "paddingRight": 24,
+      "paddingBottom": 24,
+      "paddingLeft": 24,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "componentProperties": {},
+      "variantProperties": null,
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2936:28669;1310:7467",
+          "name": "accordion Item",
+          "type": "INSTANCE",
+          "width": 450,
+          "height": 56,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 18,
+          "paddingTop": 16,
+          "paddingRight": 0,
+          "paddingBottom": 16,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "componentProperties": {
+            "State": {
+              "value": "closed",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "State": "closed"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2936:28669;1310:7467;730:1015",
+              "name": "Is it accessible in HNG",
+              "type": "TEXT",
+              "width": 416,
+              "height": 24,
+              "opacity": 1,
+              "characters": "Is it accessible in HNG",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "I2936:28669;1310:7467;730:1016",
+              "name": "chevron-down",
+              "type": "FRAME",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28669;1310:7467;730:1017",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 8,
+                  "height": 4,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I2936:28669;1310:7471",
+          "name": "accordion Item",
+          "type": "INSTANCE",
+          "width": 450,
+          "height": 56,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 18,
+          "paddingTop": 16,
+          "paddingRight": 0,
+          "paddingBottom": 16,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "componentProperties": {
+            "State": {
+              "value": "closed",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "State": "closed"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2936:28669;1310:7471;730:1015",
+              "name": "Is it accessible in HNG",
+              "type": "TEXT",
+              "width": 416,
+              "height": 24,
+              "opacity": 1,
+              "characters": "Is it Acceptable by mark",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "I2936:28669;1310:7471;730:1016",
+              "name": "chevron-down",
+              "type": "FRAME",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28669;1310:7471;730:1017",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 8,
+                  "height": 4,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I2936:28669;1310:7498",
+          "name": "accordion Item",
+          "type": "INSTANCE",
+          "width": 450,
+          "height": 92,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 16,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "componentProperties": {
+            "State": {
+              "value": "open",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "State": "open"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2936:28669;1310:7498;730:1019",
+              "name": "Accordio item Opened",
+              "type": "FRAME",
+              "width": 450,
+              "height": 56,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 18,
+              "paddingTop": 16,
+              "paddingRight": 0,
+              "paddingBottom": 16,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28669;1310:7498;730:1020",
+                  "name": "Is it accessible in HNG",
+                  "type": "TEXT",
+                  "width": 416,
+                  "height": 24,
+                  "opacity": 1,
+                  "characters": "Is it accessible in HNG",
+                  "fontSize": 16,
+                  "reactions": []
+                },
+                {
+                  "id": "I2936:28669;1310:7498;730:1021",
+                  "name": "chevron-down",
+                  "type": "FRAME",
+                  "width": 16,
+                  "height": 16,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28669;1310:7498;730:1022",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 8,
+                      "height": 4,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I2936:28669;1310:7498;730:1023",
+              "name": "Yes, It is accessible in HNG",
+              "type": "TEXT",
+              "width": 180,
+              "height": 20,
+              "opacity": 1,
+              "characters": "Yes, It is accessible in HNG",
+              "fontSize": 14,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2936:28670",
+      "name": "accordion Item",
+      "type": "COMPONENT_SET",
+      "width": 490,
+      "height": 236,
+      "layoutMode": "NONE",
+      "itemSpacing": 48,
+      "paddingTop": 20,
+      "paddingRight": 20,
+      "paddingBottom": 20,
+      "paddingLeft": 20,
+      "cornerRadius": 5,
+      "opacity": 1,
+      "children": [
+        {
+          "id": "2936:28671",
+          "name": "State=closed",
+          "type": "COMPONENT",
+          "width": 450,
+          "height": 56,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 18,
+          "paddingTop": 16,
+          "paddingRight": 0,
+          "paddingBottom": 16,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "variantProperties": {
+            "State": "closed"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28672",
+              "name": "Is it accessible in HNG",
+              "type": "TEXT",
+              "width": 416,
+              "height": 24,
+              "opacity": 1,
+              "characters": "Is it accessible in HNG",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28673",
+              "name": "chevron-down",
+              "type": "FRAME",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:28674",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 8,
+                  "height": 4,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28675",
+          "name": "State=open",
+          "type": "COMPONENT",
+          "width": 450,
+          "height": 92,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 16,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "variantProperties": {
+            "State": "open"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28676",
+              "name": "Accordio item Opened",
+              "type": "FRAME",
+              "width": 450,
+              "height": 56,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 18,
+              "paddingTop": 16,
+              "paddingRight": 0,
+              "paddingBottom": 16,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:28677",
+                  "name": "Is it accessible in HNG",
+                  "type": "TEXT",
+                  "width": 416,
+                  "height": 24,
+                  "opacity": 1,
+                  "characters": "Is it accessible in HNG",
+                  "fontSize": 16,
+                  "reactions": []
+                },
+                {
+                  "id": "2936:28678",
+                  "name": "chevron-down",
+                  "type": "FRAME",
+                  "width": 16,
+                  "height": 16,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:28679",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 8,
+                      "height": 4,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2936:28680",
+              "name": "Yes, It is accessible in HNG",
+              "type": "TEXT",
+              "width": 180,
+              "height": 20,
+              "opacity": 1,
+              "characters": "Yes, It is accessible in HNG",
+              "fontSize": 14,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2936:28681",
+      "name": "Frame 1618868029",
+      "type": "FRAME",
+      "width": 631,
+      "height": 460,
+      "layoutMode": "NONE",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": []
+    }
+  ]
+}

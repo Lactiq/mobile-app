@@ -1,0 +1,390 @@
+{
+  "id": "2936:27946",
+  "name": "Grid System",
+  "type": "SECTION",
+  "width": 3736,
+  "height": 1558,
+  "children": [
+    {
+      "id": "2936:27947",
+      "name": "Desktop Grid",
+      "type": "FRAME",
+      "width": 1440,
+      "height": 1181,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 60,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2936:27948",
+          "name": "Desktop Grid",
+          "type": "TEXT",
+          "width": 495,
+          "height": 97,
+          "opacity": 1,
+          "characters": "Desktop Grid",
+          "fontSize": 80,
+          "reactions": []
+        },
+        {
+          "id": "2936:27949",
+          "name": "Desktop",
+          "type": "FRAME",
+          "width": 1440,
+          "height": 1024,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 24,
+          "paddingTop": 0,
+          "paddingRight": 120,
+          "paddingBottom": 0,
+          "paddingLeft": 120,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:27950",
+              "name": "Rectangle 63",
+              "type": "RECTANGLE",
+              "width": 78,
+              "height": 1024,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            },
+            {
+              "id": "2936:27951",
+              "name": "Rectangle 64",
+              "type": "RECTANGLE",
+              "width": 78,
+              "height": 1024,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            },
+            {
+              "id": "2936:27952",
+              "name": "Rectangle 65",
+              "type": "RECTANGLE",
+              "width": 78,
+              "height": 1024,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            },
+            {
+              "id": "2936:27953",
+              "name": "Rectangle 66",
+              "type": "RECTANGLE",
+              "width": 78,
+              "height": 1024,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            },
+            {
+              "id": "2936:27954",
+              "name": "Rectangle 67",
+              "type": "RECTANGLE",
+              "width": 78,
+              "height": 1024,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            },
+            {
+              "id": "2936:27955",
+              "name": "Rectangle 68",
+              "type": "RECTANGLE",
+              "width": 78,
+              "height": 1024,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            },
+            {
+              "id": "2936:27956",
+              "name": "Rectangle 69",
+              "type": "RECTANGLE",
+              "width": 78,
+              "height": 1024,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            },
+            {
+              "id": "2936:27957",
+              "name": "Rectangle 70",
+              "type": "RECTANGLE",
+              "width": 78,
+              "height": 1024,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            },
+            {
+              "id": "2936:27958",
+              "name": "Rectangle 71",
+              "type": "RECTANGLE",
+              "width": 78,
+              "height": 1024,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            },
+            {
+              "id": "2936:27959",
+              "name": "Rectangle 72",
+              "type": "RECTANGLE",
+              "width": 78,
+              "height": 1024,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            },
+            {
+              "id": "2936:27960",
+              "name": "Rectangle 73",
+              "type": "RECTANGLE",
+              "width": 78,
+              "height": 1024,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            },
+            {
+              "id": "2936:27961",
+              "name": "Rectangle 74",
+              "type": "RECTANGLE",
+              "width": 78,
+              "height": 1024,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2936:27962",
+      "name": "Tab Grid",
+      "type": "FRAME",
+      "width": 321,
+      "height": 97,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 60,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2936:27963",
+          "name": "Tab Grid",
+          "type": "TEXT",
+          "width": 321,
+          "height": 97,
+          "opacity": 1,
+          "characters": "Tab Grid",
+          "fontSize": 80,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2936:27964",
+      "name": "iPad mini 8.3 - 1",
+      "type": "FRAME",
+      "width": 834,
+      "height": 1194,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 24,
+      "paddingTop": 0,
+      "paddingRight": 64,
+      "paddingBottom": 0,
+      "paddingLeft": 64,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2936:27965",
+          "name": "Rectangle 65",
+          "type": "RECTANGLE",
+          "width": 67.25,
+          "height": 1194,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "2936:27966",
+          "name": "Rectangle 64",
+          "type": "RECTANGLE",
+          "width": 67.25,
+          "height": 1194,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "2936:27967",
+          "name": "Rectangle 66",
+          "type": "RECTANGLE",
+          "width": 67.25,
+          "height": 1194,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "2936:27968",
+          "name": "Rectangle 67",
+          "type": "RECTANGLE",
+          "width": 67.25,
+          "height": 1194,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "2936:27969",
+          "name": "Rectangle 68",
+          "type": "RECTANGLE",
+          "width": 67.25,
+          "height": 1194,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "2936:27970",
+          "name": "Rectangle 69",
+          "type": "RECTANGLE",
+          "width": 67.25,
+          "height": 1194,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "2936:27971",
+          "name": "Rectangle 70",
+          "type": "RECTANGLE",
+          "width": 67.25,
+          "height": 1194,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "2936:27972",
+          "name": "Rectangle 71",
+          "type": "RECTANGLE",
+          "width": 67.25,
+          "height": 1194,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2936:27973",
+      "name": "Mobile Grid",
+      "type": "FRAME",
+      "width": 542,
+      "height": 1009,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 60,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2936:27974",
+          "name": "Mobile Grid",
+          "type": "TEXT",
+          "width": 542,
+          "height": 97,
+          "opacity": 1,
+          "characters": "Mobile Grid",
+          "fontSize": 80,
+          "reactions": []
+        },
+        {
+          "id": "2936:27975",
+          "name": "iPhone 14 & 15 Pro - 1",
+          "type": "FRAME",
+          "width": 390,
+          "height": 852,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 16,
+          "paddingTop": 0,
+          "paddingRight": 24,
+          "paddingBottom": 0,
+          "paddingLeft": 24,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:27976",
+              "name": "Rectangle 64",
+              "type": "RECTANGLE",
+              "width": 73.5,
+              "height": 852,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            },
+            {
+              "id": "2936:27977",
+              "name": "Rectangle 65",
+              "type": "RECTANGLE",
+              "width": 73.5,
+              "height": 852,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            },
+            {
+              "id": "2936:27978",
+              "name": "Rectangle 66",
+              "type": "RECTANGLE",
+              "width": 73.5,
+              "height": 852,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            },
+            {
+              "id": "2936:27979",
+              "name": "Rectangle 67",
+              "type": "RECTANGLE",
+              "width": 73.5,
+              "height": 852,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

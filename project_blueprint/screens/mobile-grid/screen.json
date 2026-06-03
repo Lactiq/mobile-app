@@ -1,0 +1,87 @@
+{
+  "id": "2936:27973",
+  "name": "Mobile Grid",
+  "type": "FRAME",
+  "width": 542,
+  "height": 1009,
+  "layoutMode": "VERTICAL",
+  "itemSpacing": 60,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "2936:27974",
+      "name": "Mobile Grid",
+      "type": "TEXT",
+      "width": 542,
+      "height": 97,
+      "opacity": 1,
+      "characters": "Mobile Grid",
+      "fontSize": 80,
+      "reactions": []
+    },
+    {
+      "id": "2936:27975",
+      "name": "iPhone 14 & 15 Pro - 1",
+      "type": "FRAME",
+      "width": 390,
+      "height": 852,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 16,
+      "paddingTop": 0,
+      "paddingRight": 24,
+      "paddingBottom": 0,
+      "paddingLeft": 24,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2936:27976",
+          "name": "Rectangle 64",
+          "type": "RECTANGLE",
+          "width": 73.5,
+          "height": 852,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "2936:27977",
+          "name": "Rectangle 65",
+          "type": "RECTANGLE",
+          "width": 73.5,
+          "height": 852,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "2936:27978",
+          "name": "Rectangle 66",
+          "type": "RECTANGLE",
+          "width": 73.5,
+          "height": 852,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "2936:27979",
+          "name": "Rectangle 67",
+          "type": "RECTANGLE",
+          "width": 73.5,
+          "height": 852,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        }
+      ]
+    }
+  ]
+}

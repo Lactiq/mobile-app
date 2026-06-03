@@ -1,0 +1,218 @@
+{
+  "id": "1012:6183",
+  "name": "splash screen 7",
+  "type": "FRAME",
+  "width": 430,
+  "height": 932,
+  "layoutMode": "NONE",
+  "itemSpacing": 0,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [
+    {
+      "action": {
+        "type": "NODE",
+        "destinationId": "1012:6185",
+        "navigation": "NAVIGATE",
+        "transition": null,
+        "resetVideoPosition": false
+      },
+      "actions": [
+        {
+          "type": "NODE",
+          "destinationId": "1012:6185",
+          "navigation": "NAVIGATE",
+          "transition": null,
+          "resetVideoPosition": false
+        }
+      ],
+      "trigger": {
+        "type": "AFTER_TIMEOUT",
+        "timeout": 0.8
+      }
+    }
+  ],
+  "children": [
+    {
+      "id": "1012:6184",
+      "name": "Carenet logo",
+      "type": "INSTANCE",
+      "width": 144,
+      "height": 144,
+      "layoutMode": "NONE",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "144",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "144"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I1012:6184;260:999",
+          "name": "Clip path group",
+          "type": "GROUP",
+          "width": 144,
+          "height": 143.67782592773438,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I1012:6184;260:1000",
+              "name": "3d5cc55965",
+              "type": "GROUP",
+              "width": 144,
+              "height": 143.67782592773438,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1012:6184;260:1001",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 144,
+                  "height": 143.67782592773438,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "I1012:6184;260:1002",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 144.3125,
+              "height": 143.98963928222656,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1012:6184;260:1003",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 144.3125,
+                  "height": 143.98963928222656,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I1012:6184;260:1004",
+          "name": "Clip path group",
+          "type": "GROUP",
+          "width": 26.23958396911621,
+          "height": 26.180877685546875,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I1012:6184;260:1005",
+              "name": "7f5198f3d5",
+              "type": "GROUP",
+              "width": 26.23958396911621,
+              "height": 26.180877685546875,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1012:6184;260:1006",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 26.23958396911621,
+                  "height": 26.180877685546875,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "I1012:6184;260:1007",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 26.23958396911621,
+              "height": 26.180877685546875,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1012:6184;260:1008",
+                  "name": "Clip path group",
+                  "type": "GROUP",
+                  "width": 26.23958396911621,
+                  "height": 26.180877685546875,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1012:6184;260:1009",
+                      "name": "8511d6cb0b",
+                      "type": "GROUP",
+                      "width": 26.23958396911621,
+                      "height": 26.180877685546875,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1012:6184;260:1010",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 26.23958396911621,
+                          "height": 26.180877685546875,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1012:6184;260:1011",
+                      "name": "Group",
+                      "type": "GROUP",
+                      "width": 26.23958396911621,
+                      "height": 26.180877685546875,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1012:6184;260:1012",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 26.23958396911621,
+                          "height": 26.180877685546875,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

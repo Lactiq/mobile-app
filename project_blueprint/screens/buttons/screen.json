@@ -1,0 +1,4481 @@
+{
+  "id": "2936:27995",
+  "name": "Buttons",
+  "type": "FRAME",
+  "width": 1728,
+  "height": 3827,
+  "layoutMode": "NONE",
+  "itemSpacing": 0,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "2936:27996",
+      "name": "Alt Component",
+      "type": "COMPONENT_SET",
+      "width": 995,
+      "height": 1181,
+      "layoutMode": "NONE",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 5,
+      "opacity": 1,
+      "children": [
+        {
+          "id": "2936:27997",
+          "name": "Button Type=Primary, Button State=Enabled, Button Size=Large",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Primary",
+            "Button State": "Enabled",
+            "Button Size": "Large"
+          },
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "2936:28009",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "SMART_ANIMATE",
+                  "easing": {
+                    "type": "EASE_IN_AND_OUT"
+                  },
+                  "duration": 0.15000000596046448
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "2936:28009",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "SMART_ANIMATE",
+                    "easing": {
+                      "type": "EASE_IN_AND_OUT"
+                    },
+                    "duration": 0.15000000596046448
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "2936:27998",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:27998;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27999",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28000",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28000;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28001",
+          "name": "Button Type=Secondary, Button State=Enabled, Button Size=Large",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Secondary",
+            "Button State": "Enabled",
+            "Button Size": "Large"
+          },
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "2936:28013",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "SMART_ANIMATE",
+                  "easing": {
+                    "type": "EASE_IN_AND_OUT"
+                  },
+                  "duration": 0.15000000596046448
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "2936:28013",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "SMART_ANIMATE",
+                    "easing": {
+                      "type": "EASE_IN_AND_OUT"
+                    },
+                    "duration": 0.15000000596046448
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "2936:28002",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28002;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28003",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28004",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28004;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28005",
+          "name": "Button Type=Tertiary, Button State=Enabled, Button Size=Large",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Tertiary",
+            "Button State": "Enabled",
+            "Button Size": "Large"
+          },
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "2936:28017",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "SMART_ANIMATE",
+                  "easing": {
+                    "type": "EASE_IN_AND_OUT"
+                  },
+                  "duration": 0.15000000596046448
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "2936:28017",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "SMART_ANIMATE",
+                    "easing": {
+                      "type": "EASE_IN_AND_OUT"
+                    },
+                    "duration": 0.15000000596046448
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "2936:28006",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28006;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28007",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28008",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28008;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28009",
+          "name": "Button Type=Primary, Button State=Hover, Button Size=Large",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Primary",
+            "Button State": "Hover",
+            "Button Size": "Large"
+          },
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "2936:28021",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "SMART_ANIMATE",
+                  "easing": {
+                    "type": "EASE_IN_AND_OUT"
+                  },
+                  "duration": 0.15000000596046448
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "2936:28021",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "SMART_ANIMATE",
+                    "easing": {
+                      "type": "EASE_IN_AND_OUT"
+                    },
+                    "duration": 0.15000000596046448
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "2936:28010",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28010;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28011",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28012",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28012;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28013",
+          "name": "Button Type=Secondary, Button State=Hover, Button Size=Large",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Secondary",
+            "Button State": "Hover",
+            "Button Size": "Large"
+          },
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "2936:28021",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "SMART_ANIMATE",
+                  "easing": {
+                    "type": "EASE_IN_AND_OUT"
+                  },
+                  "duration": 0.15000000596046448
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "2936:28021",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "SMART_ANIMATE",
+                    "easing": {
+                      "type": "EASE_IN_AND_OUT"
+                    },
+                    "duration": 0.15000000596046448
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "2936:28014",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28014;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28015",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28016",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28016;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28017",
+          "name": "Button Type=Tertiary, Button State=Hover, Button Size=Large",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Tertiary",
+            "Button State": "Hover",
+            "Button Size": "Large"
+          },
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "2936:28029",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "SMART_ANIMATE",
+                  "easing": {
+                    "type": "EASE_IN_AND_OUT"
+                  },
+                  "duration": 0.15000000596046448
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "2936:28029",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "SMART_ANIMATE",
+                    "easing": {
+                      "type": "EASE_IN_AND_OUT"
+                    },
+                    "duration": 0.15000000596046448
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "2936:28018",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28018;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28019",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28020",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28020;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28021",
+          "name": "Button Type=Primary, Button State=Active, Button Size=Large",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Primary",
+            "Button State": "Active",
+            "Button Size": "Large"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28022",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28022;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28023",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28024",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28024;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28025",
+          "name": "Button Type=Secondary, Button State=Active, Button Size=Large",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Secondary",
+            "Button State": "Active",
+            "Button Size": "Large"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28026",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28026;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28027",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28028",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28028;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28029",
+          "name": "Button Type=Tertiary, Button State=Active, Button Size=Large",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Tertiary",
+            "Button State": "Active",
+            "Button Size": "Large"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28030",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28030;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28031",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28032",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28032;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28033",
+          "name": "Button Type=Primary, Button State=Disabled, Button Size=Large",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Primary",
+            "Button State": "Disabled",
+            "Button Size": "Large"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28034",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28034;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28035",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28036",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28036;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28037",
+          "name": "Button Type=Secondary, Button State=Disabled, Button Size=Large",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Secondary",
+            "Button State": "Disabled",
+            "Button Size": "Large"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28038",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28038;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28039",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28040",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28040;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28041",
+          "name": "Button Type=Tertiary, Button State=New value, Button Size=Large",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Tertiary",
+            "Button State": "New value",
+            "Button Size": "Large"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28042",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28042;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28043",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28044",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28044;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 20,
+                  "height": 18,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28045",
+          "name": "Button Type=Primary, Button State=Enabled, Button Size=Medium",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 44,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Primary",
+            "Button State": "Enabled",
+            "Button Size": "Medium"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28046",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28046;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28047",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28048",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28048;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28049",
+          "name": "Button Type=Secondary, Button State=Enabled, Button Size=Medium",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 44,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Secondary",
+            "Button State": "Enabled",
+            "Button Size": "Medium"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28050",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28050;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28051",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28052",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28052;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28053",
+          "name": "Button Type=Tertiary, Button State=Enabled, Button Size=Medium",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 44,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Tertiary",
+            "Button State": "Enabled",
+            "Button Size": "Medium"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28054",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28054;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28055",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28056",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28056;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28057",
+          "name": "Button Type=Primary, Button State=New value, Button Size=Medium",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 44,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Primary",
+            "Button State": "New value",
+            "Button Size": "Medium"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28058",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28058;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28059",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28060",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28060;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28061",
+          "name": "Button Type=Secondary, Button State=New value, Button Size=Medium",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 44,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Secondary",
+            "Button State": "New value",
+            "Button Size": "Medium"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28062",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28062;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28063",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28064",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28064;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28065",
+          "name": "Button Type=Tertiary, Button State=New value, Button Size=Medium",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 44,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Tertiary",
+            "Button State": "New value",
+            "Button Size": "Medium"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28066",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28066;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28067",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28068",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28068;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28069",
+          "name": "Button Type=Primary, Button State=Hover, Button Size=Medium",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 44,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Primary",
+            "Button State": "Hover",
+            "Button Size": "Medium"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28070",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28070;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28071",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28072",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28072;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28073",
+          "name": "Button Type=Secondary, Button State=Hover, Button Size=Medium",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 44,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Secondary",
+            "Button State": "Hover",
+            "Button Size": "Medium"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28074",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28074;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28075",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28076",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28076;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28077",
+          "name": "Button Type=Tertiary, Button State=Hover, Button Size=Medium",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 44,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Tertiary",
+            "Button State": "Hover",
+            "Button Size": "Medium"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28078",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28078;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28079",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28080",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28080;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28081",
+          "name": "Button Type=Primary, Button State=Active, Button Size=Medium",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 44,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Primary",
+            "Button State": "Active",
+            "Button Size": "Medium"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28082",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28082;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28083",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28084",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28084;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28085",
+          "name": "Button Type=Secondary, Button State=Active, Button Size=Medium",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 44,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Secondary",
+            "Button State": "Active",
+            "Button Size": "Medium"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28086",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28086;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28087",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28088",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28088;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28089",
+          "name": "Button Type=Tertiary, Button State=Active, Button Size=Medium",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 44,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Tertiary",
+            "Button State": "Active",
+            "Button Size": "Medium"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28090",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28090;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28091",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 89,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "2936:28092",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28092;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16.66666603088379,
+                  "height": 15,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28093",
+          "name": "Button Type=Primary, Button State=Enabled, Button Size=Small",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 11.5,
+          "paddingRight": 16,
+          "paddingBottom": 11.5,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Primary",
+            "Button State": "Enabled",
+            "Button Size": "Small"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28094",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28094;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 13.333333015441895,
+                  "height": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28095",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 80,
+              "height": 16,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 14,
+              "reactions": []
+            },
+            {
+              "id": "2936:28096",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28096;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 13.333333015441895,
+                  "height": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28097",
+          "name": "Button Type=Secondary, Button State=Enabled, Button Size=Small",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 11.5,
+          "paddingRight": 16,
+          "paddingBottom": 11.5,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Secondary",
+            "Button State": "Enabled",
+            "Button Size": "Small"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28098",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28098;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 13.333333015441895,
+                  "height": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28099",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 80,
+              "height": 16,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 14,
+              "reactions": []
+            },
+            {
+              "id": "2936:28100",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28100;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 13.333333015441895,
+                  "height": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28101",
+          "name": "Button Type=Tertiary, Button State=Enabled, Button Size=Small",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 41,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 12,
+          "paddingRight": 16,
+          "paddingBottom": 12,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Tertiary",
+            "Button State": "Enabled",
+            "Button Size": "Small"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28102",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28102;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 13.333333015441895,
+                  "height": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28103",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 80,
+              "height": 16,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 14,
+              "reactions": []
+            },
+            {
+              "id": "2936:28104",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28104;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 13.333333015441895,
+                  "height": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28105",
+          "name": "Button Type=Primary, Button State=New value, Button Size=Small",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 11,
+          "paddingRight": 16,
+          "paddingBottom": 11,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Primary",
+            "Button State": "New value",
+            "Button Size": "Small"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28106",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 18,
+              "height": 18,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28106;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 15,
+                  "height": 13.5,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28107",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 80,
+              "height": 16,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 14,
+              "reactions": []
+            },
+            {
+              "id": "2936:28108",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 18,
+              "height": 18,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28108;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 15,
+                  "height": 13.5,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28109",
+          "name": "Button Type=Secondary, Button State=New value, Button Size=Small",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 11,
+          "paddingRight": 16,
+          "paddingBottom": 11,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Secondary",
+            "Button State": "New value",
+            "Button Size": "Small"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28110",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 18,
+              "height": 18,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28110;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 15,
+                  "height": 13.5,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28111",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 80,
+              "height": 16,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 14,
+              "reactions": []
+            },
+            {
+              "id": "2936:28112",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 18,
+              "height": 18,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28112;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 15,
+                  "height": 13.5,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28113",
+          "name": "Button Type=Tertiary, Button State=New value, Button Size=Small",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 11,
+          "paddingRight": 16,
+          "paddingBottom": 11,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Tertiary",
+            "Button State": "New value",
+            "Button Size": "Small"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28114",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 18,
+              "height": 18,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28114;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 15,
+                  "height": 13.5,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28115",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 80,
+              "height": 16,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 14,
+              "reactions": []
+            },
+            {
+              "id": "2936:28116",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 18,
+              "height": 18,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28116;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 15,
+                  "height": 13.5,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28117",
+          "name": "Button Type=Primary, Button State=Active, Button Size=Small",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 11.5,
+          "paddingRight": 16,
+          "paddingBottom": 11.5,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Primary",
+            "Button State": "Active",
+            "Button Size": "Small"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28118",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28118;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 13.333333015441895,
+                  "height": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28119",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 80,
+              "height": 16,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 14,
+              "reactions": []
+            },
+            {
+              "id": "2936:28120",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28120;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 13.333333015441895,
+                  "height": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28121",
+          "name": "Button Type=Secondary, Button State=Active, Button Size=Small",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 11.5,
+          "paddingRight": 16,
+          "paddingBottom": 11.5,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Secondary",
+            "Button State": "Active",
+            "Button Size": "Small"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28122",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28122;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 13.333333015441895,
+                  "height": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28123",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 80,
+              "height": 16,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 14,
+              "reactions": []
+            },
+            {
+              "id": "2936:28124",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28124;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 13.333333015441895,
+                  "height": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28125",
+          "name": "Button Type=Tertiary, Button State=Active, Button Size=Small",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 11.5,
+          "paddingRight": 16,
+          "paddingBottom": 11.5,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Tertiary",
+            "Button State": "Active",
+            "Button Size": "Small"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28126",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28126;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 13.333333015441895,
+                  "height": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28127",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 80,
+              "height": 16,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 14,
+              "reactions": []
+            },
+            {
+              "id": "2936:28128",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28128;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 13.333333015441895,
+                  "height": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28129",
+          "name": "Button Type=Primary, Button State=Hover, Button Size=Small",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 11.5,
+          "paddingRight": 16,
+          "paddingBottom": 11.5,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Primary",
+            "Button State": "Hover",
+            "Button Size": "Small"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28130",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28130;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 13.333333015441895,
+                  "height": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28131",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 80,
+              "height": 16,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 14,
+              "reactions": []
+            },
+            {
+              "id": "2936:28132",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28132;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 13.333333015441895,
+                  "height": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28133",
+          "name": "Button Type=Secondary, Button State=Hover, Button Size=Small",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 11.5,
+          "paddingRight": 16,
+          "paddingBottom": 11.5,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Secondary",
+            "Button State": "Hover",
+            "Button Size": "Small"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28134",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28134;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 13.333333015441895,
+                  "height": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28135",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 80,
+              "height": 16,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 14,
+              "reactions": []
+            },
+            {
+              "id": "2936:28136",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28136;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 13.333333015441895,
+                  "height": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28137",
+          "name": "Button Type=Tertiary, Button State=Hover, Button Size=Small",
+          "type": "COMPONENT",
+          "width": 200,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 11.5,
+          "paddingRight": 16,
+          "paddingBottom": 11.5,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "variantProperties": {
+            "Button Type": "Tertiary",
+            "Button State": "Hover",
+            "Button Size": "Small"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28138",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28138;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 13.333333015441895,
+                  "height": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28139",
+              "name": "Get Started",
+              "type": "TEXT",
+              "width": 80,
+              "height": 16,
+              "opacity": 1,
+              "characters": "Get Started",
+              "fontSize": 14,
+              "reactions": []
+            },
+            {
+              "id": "2936:28140",
+              "name": "logout",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Style": {
+                  "value": "Filled",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28140;1520:19871",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 13.333333015441895,
+                  "height": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2936:28141",
+      "name": "Button size",
+      "type": "TEXT",
+      "width": 174,
+      "height": 39,
+      "opacity": 1,
+      "characters": "Button size",
+      "fontSize": 32,
+      "reactions": []
+    },
+    {
+      "id": "2936:28142",
+      "name": "Button Type",
+      "type": "TEXT",
+      "width": 203,
+      "height": 39,
+      "opacity": 1,
+      "characters": "Button Type",
+      "fontSize": 32,
+      "reactions": []
+    },
+    {
+      "id": "2936:28143",
+      "name": "Button State",
+      "type": "TEXT",
+      "width": 210,
+      "height": 39,
+      "opacity": 1,
+      "characters": "Button State",
+      "fontSize": 32,
+      "reactions": []
+    },
+    {
+      "id": "2936:28144",
+      "name": "Large Buttons",
+      "type": "TEXT",
+      "width": 218,
+      "height": 48,
+      "opacity": 1,
+      "characters": "Large Buttons",
+      "fontSize": 32,
+      "reactions": []
+    },
+    {
+      "id": "2936:28145",
+      "name": "Medium Buttons",
+      "type": "TEXT",
+      "width": 254,
+      "height": 48,
+      "opacity": 1,
+      "characters": "Medium Buttons",
+      "fontSize": 32,
+      "reactions": []
+    },
+    {
+      "id": "2936:28146",
+      "name": "Small Buttons",
+      "type": "TEXT",
+      "width": 214,
+      "height": 48,
+      "opacity": 1,
+      "characters": "Small Buttons",
+      "fontSize": 32,
+      "reactions": []
+    },
+    {
+      "id": "2936:28147",
+      "name": "Primary Buttons",
+      "type": "TEXT",
+      "width": 187,
+      "height": 36,
+      "opacity": 1,
+      "characters": "Primary Buttons",
+      "fontSize": 24,
+      "reactions": []
+    },
+    {
+      "id": "2936:28148",
+      "name": "Default",
+      "type": "TEXT",
+      "width": 84,
+      "height": 36,
+      "opacity": 1,
+      "characters": "Default",
+      "fontSize": 24,
+      "reactions": []
+    },
+    {
+      "id": "2936:28149",
+      "name": "Hover",
+      "type": "TEXT",
+      "width": 69,
+      "height": 36,
+      "opacity": 1,
+      "characters": "Hover",
+      "fontSize": 24,
+      "reactions": []
+    },
+    {
+      "id": "2936:28150",
+      "name": "Pressed",
+      "type": "TEXT",
+      "width": 94,
+      "height": 36,
+      "opacity": 1,
+      "characters": "Pressed",
+      "fontSize": 24,
+      "reactions": []
+    },
+    {
+      "id": "2936:28151",
+      "name": "Disabled",
+      "type": "TEXT",
+      "width": 102,
+      "height": 36,
+      "opacity": 1,
+      "characters": "Disabled",
+      "fontSize": 24,
+      "reactions": []
+    },
+    {
+      "id": "2936:28152",
+      "name": "Secondary Buttons",
+      "type": "TEXT",
+      "width": 223,
+      "height": 36,
+      "opacity": 1,
+      "characters": "Secondary Buttons",
+      "fontSize": 24,
+      "reactions": []
+    },
+    {
+      "id": "2936:28153",
+      "name": "Tertiary Buttons",
+      "type": "TEXT",
+      "width": 188,
+      "height": 36,
+      "opacity": 1,
+      "characters": "Tertiary Buttons",
+      "fontSize": 24,
+      "reactions": []
+    },
+    {
+      "id": "2936:28154",
+      "name": "Primary Buttons",
+      "type": "TEXT",
+      "width": 187,
+      "height": 36,
+      "opacity": 1,
+      "characters": "Primary Buttons",
+      "fontSize": 24,
+      "reactions": []
+    },
+    {
+      "id": "2936:28155",
+      "name": "Secondary Buttons",
+      "type": "TEXT",
+      "width": 223,
+      "height": 36,
+      "opacity": 1,
+      "characters": "Secondary Buttons",
+      "fontSize": 24,
+      "reactions": []
+    },
+    {
+      "id": "2936:28156",
+      "name": "Tertiary Buttons",
+      "type": "TEXT",
+      "width": 188,
+      "height": 36,
+      "opacity": 1,
+      "characters": "Tertiary Buttons",
+      "fontSize": 24,
+      "reactions": []
+    },
+    {
+      "id": "2936:28157",
+      "name": "Primary Buttons",
+      "type": "TEXT",
+      "width": 187,
+      "height": 36,
+      "opacity": 1,
+      "characters": "Primary Buttons",
+      "fontSize": 24,
+      "reactions": []
+    },
+    {
+      "id": "2936:28158",
+      "name": "Secondary Buttons",
+      "type": "TEXT",
+      "width": 223,
+      "height": 36,
+      "opacity": 1,
+      "characters": "Secondary Buttons",
+      "fontSize": 24,
+      "reactions": []
+    },
+    {
+      "id": "2936:28159",
+      "name": "Tertiary Buttons",
+      "type": "TEXT",
+      "width": 188,
+      "height": 36,
+      "opacity": 1,
+      "characters": "Tertiary Buttons",
+      "fontSize": 24,
+      "reactions": []
+    },
+    {
+      "id": "2936:28160",
+      "name": "Large buttons are meant for desktop or large screen button usage with a height of 48px and width of 200",
+      "type": "TEXT",
+      "width": 247,
+      "height": 60,
+      "opacity": 1,
+      "characters": "Large buttons are meant for desktop or large screen button usage with a height of 48px and width of 200",
+      "fontSize": 14,
+      "reactions": []
+    },
+    {
+      "id": "2936:28161",
+      "name": "Medium buttons are meant for desktop or large screen button usage with a height of 44px and width of 200",
+      "type": "TEXT",
+      "width": 247,
+      "height": 80,
+      "opacity": 1,
+      "characters": "Medium buttons are meant for desktop or large screen button usage with a height of 44px and width of 200",
+      "fontSize": 14,
+      "reactions": []
+    },
+    {
+      "id": "2936:28162",
+      "name": "Small buttons are meant for desktop or large screen cards usage. it has a height of 40px and width of 200",
+      "type": "TEXT",
+      "width": 247,
+      "height": 60,
+      "opacity": 1,
+      "characters": "Small buttons are meant for desktop or large screen cards usage. it has a height of 40px and width of 200",
+      "fontSize": 14,
+      "reactions": []
+    },
+    {
+      "id": "2936:28163",
+      "name": "Frame 1618868087",
+      "type": "FRAME",
+      "width": 1492,
+      "height": 143,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 29,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2936:28164",
+          "name": "3.Buttons",
+          "type": "TEXT",
+          "width": 173,
+          "height": 44,
+          "opacity": 1,
+          "characters": "3.Buttons",
+          "fontSize": 36,
+          "reactions": []
+        },
+        {
+          "id": "2936:28165",
+          "name": "The buttons have been placed in a component with different variants which has button states, types, sizes and the various width and heights well explained",
+          "type": "TEXT",
+          "width": 1492,
+          "height": 70,
+          "opacity": 1,
+          "characters": "The buttons have been placed in a component with different variants which has button states, types, sizes and the various width and heights well explained",
+          "fontSize": 24,
+          "reactions": []
+        }
+      ]
+    }
+  ]
+}

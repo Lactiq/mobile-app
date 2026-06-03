@@ -1,0 +1,153 @@
+{
+  "id": "2850:14867",
+  "name": "Frame 1618873220",
+  "type": "FRAME",
+  "width": 430,
+  "height": 840,
+  "layoutMode": "NONE",
+  "itemSpacing": 0,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "2856:14884",
+      "name": "Frame 1618873221",
+      "type": "FRAME",
+      "width": 402,
+      "height": 395,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2850:14868",
+          "name": "Regions",
+          "type": "INSTANCE",
+          "width": 386,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 12,
+          "paddingRight": 8,
+          "paddingBottom": 12,
+          "paddingLeft": 8,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "componentProperties": {
+            "Options": {
+              "value": "Yes",
+              "type": "VARIANT",
+              "boundVariables": {}
+            },
+            "Variant": {
+              "value": "Defaul",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "Options": "Yes",
+            "Variant": "Defaul"
+          },
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "2815:13678",
+                "navigation": "CHANGE_TO",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "2815:13678",
+                  "navigation": "CHANGE_TO",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "I2850:14868;2815:13601",
+              "name": "Select Region",
+              "type": "TEXT",
+              "width": 111,
+              "height": 24,
+              "opacity": 1,
+              "characters": "Select Region",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "I2850:14868;2815:13602",
+              "name": "Chevron",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Direction": {
+                  "value": "Down",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "Size": {
+                  "value": "24",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "Theme": {
+                  "value": "Regular",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Direction": "Down",
+                "Size": "24",
+                "Theme": "Regular"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2850:14868;2815:13602;24:148",
+                  "name": "Shape",
+                  "type": "VECTOR",
+                  "width": 16,
+                  "height": 8.749999046325684,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

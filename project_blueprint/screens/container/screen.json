@@ -1,0 +1,3860 @@
+{
+  "id": "1745:14143",
+  "name": "Container",
+  "type": "FRAME",
+  "width": 1280,
+  "height": 402,
+  "layoutMode": "VERTICAL",
+  "itemSpacing": 32,
+  "paddingTop": 0,
+  "paddingRight": 24,
+  "paddingBottom": 0,
+  "paddingLeft": 24,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "1745:14144",
+      "name": "Content",
+      "type": "FRAME",
+      "width": 2037,
+      "height": 402,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 32,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "1745:14145",
+          "name": "Posts",
+          "type": "FRAME",
+          "width": 2037,
+          "height": 314,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 16,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "1745:14146",
+              "name": "Posts",
+              "type": "FRAME",
+              "width": 2037,
+              "height": 314,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 24,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "1746:14316",
+                  "name": "Blog post card",
+                  "type": "INSTANCE",
+                  "width": 205,
+                  "height": 314,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 8,
+                  "paddingRight": 8,
+                  "paddingBottom": 8,
+                  "paddingLeft": 8,
+                  "cornerRadius": 4,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Property 1": {
+                      "value": "Default",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Property 1": "Default"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1746:14316;2203:17025",
+                      "name": "Frame 1618873016",
+                      "type": "FRAME",
+                      "width": 189,
+                      "height": 153,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 16,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": []
+                    },
+                    {
+                      "id": "I1746:14316;2203:17111",
+                      "name": "Frame 1618873017",
+                      "type": "FRAME",
+                      "width": 189,
+                      "height": 124,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 16,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1746:14316;2203:17112",
+                          "name": "Content",
+                          "type": "FRAME",
+                          "width": 189,
+                          "height": 88,
+                          "layoutMode": "VERTICAL",
+                          "itemSpacing": 24,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1746:14316;2203:17113",
+                              "name": "Heading and subheading",
+                              "type": "FRAME",
+                              "width": 189,
+                              "height": 88,
+                              "layoutMode": "VERTICAL",
+                              "itemSpacing": 12,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14316;2203:17114",
+                                  "name": "Badge base",
+                                  "type": "INSTANCE",
+                                  "width": 70,
+                                  "height": 20,
+                                  "layoutMode": "HORIZONTAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 2,
+                                  "paddingRight": 8,
+                                  "paddingBottom": 2,
+                                  "paddingLeft": 8,
+                                  "cornerRadius": 16,
+                                  "opacity": 1,
+                                  "componentProperties": {
+                                    "Badge Text#361:1": {
+                                      "type": "TEXT",
+                                      "value": "Marketing"
+                                    },
+                                    "Size": {
+                                      "value": "Large",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Color": {
+                                      "value": "Gray",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Icon": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    }
+                                  },
+                                  "variantProperties": {
+                                    "Size": "Large",
+                                    "Color": "Gray",
+                                    "Icon": "False"
+                                  },
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14316;2203:17114;361:238",
+                                      "name": "Label",
+                                      "type": "TEXT",
+                                      "width": 54,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Marketing",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "I1746:14316;2203:17115",
+                                  "name": "Heading and text",
+                                  "type": "FRAME",
+                                  "width": 189,
+                                  "height": 56,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 8,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14316;2203:17116",
+                                      "name": "Heading and icon",
+                                      "type": "FRAME",
+                                      "width": 189,
+                                      "height": 16,
+                                      "layoutMode": "HORIZONTAL",
+                                      "itemSpacing": 16,
+                                      "paddingTop": 0,
+                                      "paddingRight": 0,
+                                      "paddingBottom": 0,
+                                      "paddingLeft": 0,
+                                      "cornerRadius": 0,
+                                      "opacity": 1,
+                                      "reactions": [],
+                                      "children": [
+                                        {
+                                          "id": "I1746:14316;2203:17117",
+                                          "name": "Heading",
+                                          "type": "TEXT",
+                                          "width": 189,
+                                          "height": 16,
+                                          "opacity": 1,
+                                          "characters": "Migrating to Linear 101",
+                                          "fontSize": 14,
+                                          "reactions": []
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "I1746:14316;2203:17118",
+                                      "name": "Supporting text",
+                                      "type": "TEXT",
+                                      "width": 189,
+                                      "height": 32,
+                                      "opacity": 1,
+                                      "characters": "Linear helps streamline software projects, sprints, tasks, and bug tracking. Here’s how to get started.",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1746:14316;2203:17119",
+                          "name": "Frame 1618873014",
+                          "type": "FRAME",
+                          "width": 189,
+                          "height": 20,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 24,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1746:14316;2203:17120",
+                              "name": "Avatar label group",
+                              "type": "FRAME",
+                              "width": 81,
+                              "height": 16,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 12,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14316;2203:17121",
+                                  "name": "Avatar",
+                                  "type": "INSTANCE",
+                                  "width": 40,
+                                  "height": 40,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 200,
+                                  "opacity": 1,
+                                  "componentProperties": {
+                                    "Size": {
+                                      "value": "md",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Placeholder": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Text": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Status icon": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "State": {
+                                      "value": "Default",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    }
+                                  },
+                                  "variantProperties": {
+                                    "Size": "md",
+                                    "Placeholder": "False",
+                                    "Text": "False",
+                                    "Status icon": "False",
+                                    "State": "Default"
+                                  },
+                                  "reactions": [],
+                                  "children": []
+                                },
+                                {
+                                  "id": "I1746:14316;2203:17122",
+                                  "name": "Text and supporting text",
+                                  "type": "FRAME",
+                                  "width": 58,
+                                  "height": 16,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14316;2203:17123",
+                                      "name": "Text",
+                                      "type": "TEXT",
+                                      "width": 97,
+                                      "height": 20,
+                                      "opacity": 1,
+                                      "characters": "Phoenix Baker",
+                                      "fontSize": 14,
+                                      "reactions": []
+                                    },
+                                    {
+                                      "id": "I1746:14316;2203:17124",
+                                      "name": "Supporting text",
+                                      "type": "TEXT",
+                                      "width": 58,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Jul 18, 2024",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I1746:14316;2203:17125",
+                              "name": "Badge base",
+                              "type": "INSTANCE",
+                              "width": 77,
+                              "height": 20,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 0,
+                              "paddingTop": 2,
+                              "paddingRight": 8,
+                              "paddingBottom": 2,
+                              "paddingLeft": 8,
+                              "cornerRadius": 16,
+                              "opacity": 1,
+                              "componentProperties": {
+                                "Badge Text#361:1": {
+                                  "type": "TEXT",
+                                  "value": "5 mins read"
+                                },
+                                "Size": {
+                                  "value": "Large",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                },
+                                "Color": {
+                                  "value": "Gray",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                },
+                                "Icon": {
+                                  "value": "False",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                }
+                              },
+                              "variantProperties": {
+                                "Size": "Large",
+                                "Color": "Gray",
+                                "Icon": "False"
+                              },
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14316;2203:17125;361:238",
+                                  "name": "Label",
+                                  "type": "TEXT",
+                                  "width": 61,
+                                  "height": 16,
+                                  "opacity": 1,
+                                  "characters": "5 mins read",
+                                  "fontSize": 10,
+                                  "reactions": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "1746:14487",
+                  "name": "Blog post card",
+                  "type": "INSTANCE",
+                  "width": 205,
+                  "height": 301,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 8,
+                  "paddingRight": 8,
+                  "paddingBottom": 8,
+                  "paddingLeft": 8,
+                  "cornerRadius": 4,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Property 1": {
+                      "value": "Default",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Property 1": "Default"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1746:14487;2203:17025",
+                      "name": "Frame 1618873016",
+                      "type": "FRAME",
+                      "width": 189,
+                      "height": 153,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 16,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": []
+                    },
+                    {
+                      "id": "I1746:14487;2203:17111",
+                      "name": "Frame 1618873017",
+                      "type": "FRAME",
+                      "width": 189,
+                      "height": 124,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 16,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1746:14487;2203:17112",
+                          "name": "Content",
+                          "type": "FRAME",
+                          "width": 189,
+                          "height": 88,
+                          "layoutMode": "VERTICAL",
+                          "itemSpacing": 24,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1746:14487;2203:17113",
+                              "name": "Heading and subheading",
+                              "type": "FRAME",
+                              "width": 189,
+                              "height": 88,
+                              "layoutMode": "VERTICAL",
+                              "itemSpacing": 12,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14487;2203:17114",
+                                  "name": "Badge base",
+                                  "type": "INSTANCE",
+                                  "width": 70,
+                                  "height": 20,
+                                  "layoutMode": "HORIZONTAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 2,
+                                  "paddingRight": 8,
+                                  "paddingBottom": 2,
+                                  "paddingLeft": 8,
+                                  "cornerRadius": 16,
+                                  "opacity": 1,
+                                  "componentProperties": {
+                                    "Badge Text#361:1": {
+                                      "type": "TEXT",
+                                      "value": "Marketing"
+                                    },
+                                    "Size": {
+                                      "value": "Large",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Color": {
+                                      "value": "Gray",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Icon": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    }
+                                  },
+                                  "variantProperties": {
+                                    "Size": "Large",
+                                    "Color": "Gray",
+                                    "Icon": "False"
+                                  },
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14487;2203:17114;361:238",
+                                      "name": "Label",
+                                      "type": "TEXT",
+                                      "width": 54,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Marketing",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "I1746:14487;2203:17115",
+                                  "name": "Heading and text",
+                                  "type": "FRAME",
+                                  "width": 189,
+                                  "height": 56,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 8,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14487;2203:17116",
+                                      "name": "Heading and icon",
+                                      "type": "FRAME",
+                                      "width": 189,
+                                      "height": 16,
+                                      "layoutMode": "HORIZONTAL",
+                                      "itemSpacing": 16,
+                                      "paddingTop": 0,
+                                      "paddingRight": 0,
+                                      "paddingBottom": 0,
+                                      "paddingLeft": 0,
+                                      "cornerRadius": 0,
+                                      "opacity": 1,
+                                      "reactions": [],
+                                      "children": [
+                                        {
+                                          "id": "I1746:14487;2203:17117",
+                                          "name": "Heading",
+                                          "type": "TEXT",
+                                          "width": 189,
+                                          "height": 16,
+                                          "opacity": 1,
+                                          "characters": "Migrating to Linear 101",
+                                          "fontSize": 14,
+                                          "reactions": []
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "I1746:14487;2203:17118",
+                                      "name": "Supporting text",
+                                      "type": "TEXT",
+                                      "width": 189,
+                                      "height": 32,
+                                      "opacity": 1,
+                                      "characters": "Linear helps streamline software projects, sprints, tasks, and bug tracking. Here’s how to get started.",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1746:14487;2203:17119",
+                          "name": "Frame 1618873014",
+                          "type": "FRAME",
+                          "width": 189,
+                          "height": 20,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 24,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1746:14487;2203:17120",
+                              "name": "Avatar label group",
+                              "type": "FRAME",
+                              "width": 81,
+                              "height": 16,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 12,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14487;2203:17121",
+                                  "name": "Avatar",
+                                  "type": "INSTANCE",
+                                  "width": 40,
+                                  "height": 40,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 200,
+                                  "opacity": 1,
+                                  "componentProperties": {
+                                    "Size": {
+                                      "value": "md",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Placeholder": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Text": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Status icon": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "State": {
+                                      "value": "Default",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    }
+                                  },
+                                  "variantProperties": {
+                                    "Size": "md",
+                                    "Placeholder": "False",
+                                    "Text": "False",
+                                    "Status icon": "False",
+                                    "State": "Default"
+                                  },
+                                  "reactions": [],
+                                  "children": []
+                                },
+                                {
+                                  "id": "I1746:14487;2203:17122",
+                                  "name": "Text and supporting text",
+                                  "type": "FRAME",
+                                  "width": 58,
+                                  "height": 16,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14487;2203:17123",
+                                      "name": "Text",
+                                      "type": "TEXT",
+                                      "width": 97,
+                                      "height": 20,
+                                      "opacity": 1,
+                                      "characters": "Phoenix Baker",
+                                      "fontSize": 14,
+                                      "reactions": []
+                                    },
+                                    {
+                                      "id": "I1746:14487;2203:17124",
+                                      "name": "Supporting text",
+                                      "type": "TEXT",
+                                      "width": 58,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Jul 18, 2024",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I1746:14487;2203:17125",
+                              "name": "Badge base",
+                              "type": "INSTANCE",
+                              "width": 77,
+                              "height": 20,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 0,
+                              "paddingTop": 2,
+                              "paddingRight": 8,
+                              "paddingBottom": 2,
+                              "paddingLeft": 8,
+                              "cornerRadius": 16,
+                              "opacity": 1,
+                              "componentProperties": {
+                                "Badge Text#361:1": {
+                                  "type": "TEXT",
+                                  "value": "5 mins read"
+                                },
+                                "Size": {
+                                  "value": "Large",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                },
+                                "Color": {
+                                  "value": "Gray",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                },
+                                "Icon": {
+                                  "value": "False",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                }
+                              },
+                              "variantProperties": {
+                                "Size": "Large",
+                                "Color": "Gray",
+                                "Icon": "False"
+                              },
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14487;2203:17125;361:238",
+                                  "name": "Label",
+                                  "type": "TEXT",
+                                  "width": 61,
+                                  "height": 16,
+                                  "opacity": 1,
+                                  "characters": "5 mins read",
+                                  "fontSize": 10,
+                                  "reactions": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "1746:14525",
+                  "name": "Blog post card",
+                  "type": "INSTANCE",
+                  "width": 205,
+                  "height": 301,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 8,
+                  "paddingRight": 8,
+                  "paddingBottom": 8,
+                  "paddingLeft": 8,
+                  "cornerRadius": 4,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Property 1": {
+                      "value": "Default",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Property 1": "Default"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1746:14525;2203:17025",
+                      "name": "Frame 1618873016",
+                      "type": "FRAME",
+                      "width": 189,
+                      "height": 153,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 16,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": []
+                    },
+                    {
+                      "id": "I1746:14525;2203:17111",
+                      "name": "Frame 1618873017",
+                      "type": "FRAME",
+                      "width": 189,
+                      "height": 124,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 16,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1746:14525;2203:17112",
+                          "name": "Content",
+                          "type": "FRAME",
+                          "width": 189,
+                          "height": 88,
+                          "layoutMode": "VERTICAL",
+                          "itemSpacing": 24,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1746:14525;2203:17113",
+                              "name": "Heading and subheading",
+                              "type": "FRAME",
+                              "width": 189,
+                              "height": 88,
+                              "layoutMode": "VERTICAL",
+                              "itemSpacing": 12,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14525;2203:17114",
+                                  "name": "Badge base",
+                                  "type": "INSTANCE",
+                                  "width": 70,
+                                  "height": 20,
+                                  "layoutMode": "HORIZONTAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 2,
+                                  "paddingRight": 8,
+                                  "paddingBottom": 2,
+                                  "paddingLeft": 8,
+                                  "cornerRadius": 16,
+                                  "opacity": 1,
+                                  "componentProperties": {
+                                    "Badge Text#361:1": {
+                                      "type": "TEXT",
+                                      "value": "Marketing"
+                                    },
+                                    "Size": {
+                                      "value": "Large",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Color": {
+                                      "value": "Gray",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Icon": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    }
+                                  },
+                                  "variantProperties": {
+                                    "Size": "Large",
+                                    "Color": "Gray",
+                                    "Icon": "False"
+                                  },
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14525;2203:17114;361:238",
+                                      "name": "Label",
+                                      "type": "TEXT",
+                                      "width": 54,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Marketing",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "I1746:14525;2203:17115",
+                                  "name": "Heading and text",
+                                  "type": "FRAME",
+                                  "width": 189,
+                                  "height": 56,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 8,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14525;2203:17116",
+                                      "name": "Heading and icon",
+                                      "type": "FRAME",
+                                      "width": 189,
+                                      "height": 16,
+                                      "layoutMode": "HORIZONTAL",
+                                      "itemSpacing": 16,
+                                      "paddingTop": 0,
+                                      "paddingRight": 0,
+                                      "paddingBottom": 0,
+                                      "paddingLeft": 0,
+                                      "cornerRadius": 0,
+                                      "opacity": 1,
+                                      "reactions": [],
+                                      "children": [
+                                        {
+                                          "id": "I1746:14525;2203:17117",
+                                          "name": "Heading",
+                                          "type": "TEXT",
+                                          "width": 189,
+                                          "height": 16,
+                                          "opacity": 1,
+                                          "characters": "Migrating to Linear 101",
+                                          "fontSize": 14,
+                                          "reactions": []
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "I1746:14525;2203:17118",
+                                      "name": "Supporting text",
+                                      "type": "TEXT",
+                                      "width": 189,
+                                      "height": 32,
+                                      "opacity": 1,
+                                      "characters": "Linear helps streamline software projects, sprints, tasks, and bug tracking. Here’s how to get started.",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1746:14525;2203:17119",
+                          "name": "Frame 1618873014",
+                          "type": "FRAME",
+                          "width": 189,
+                          "height": 20,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 24,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1746:14525;2203:17120",
+                              "name": "Avatar label group",
+                              "type": "FRAME",
+                              "width": 81,
+                              "height": 16,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 12,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14525;2203:17121",
+                                  "name": "Avatar",
+                                  "type": "INSTANCE",
+                                  "width": 40,
+                                  "height": 40,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 200,
+                                  "opacity": 1,
+                                  "componentProperties": {
+                                    "Size": {
+                                      "value": "md",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Placeholder": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Text": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Status icon": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "State": {
+                                      "value": "Default",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    }
+                                  },
+                                  "variantProperties": {
+                                    "Size": "md",
+                                    "Placeholder": "False",
+                                    "Text": "False",
+                                    "Status icon": "False",
+                                    "State": "Default"
+                                  },
+                                  "reactions": [],
+                                  "children": []
+                                },
+                                {
+                                  "id": "I1746:14525;2203:17122",
+                                  "name": "Text and supporting text",
+                                  "type": "FRAME",
+                                  "width": 58,
+                                  "height": 16,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14525;2203:17123",
+                                      "name": "Text",
+                                      "type": "TEXT",
+                                      "width": 97,
+                                      "height": 20,
+                                      "opacity": 1,
+                                      "characters": "Phoenix Baker",
+                                      "fontSize": 14,
+                                      "reactions": []
+                                    },
+                                    {
+                                      "id": "I1746:14525;2203:17124",
+                                      "name": "Supporting text",
+                                      "type": "TEXT",
+                                      "width": 58,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Jul 18, 2024",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I1746:14525;2203:17125",
+                              "name": "Badge base",
+                              "type": "INSTANCE",
+                              "width": 77,
+                              "height": 20,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 0,
+                              "paddingTop": 2,
+                              "paddingRight": 8,
+                              "paddingBottom": 2,
+                              "paddingLeft": 8,
+                              "cornerRadius": 16,
+                              "opacity": 1,
+                              "componentProperties": {
+                                "Badge Text#361:1": {
+                                  "type": "TEXT",
+                                  "value": "5 mins read"
+                                },
+                                "Size": {
+                                  "value": "Large",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                },
+                                "Color": {
+                                  "value": "Gray",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                },
+                                "Icon": {
+                                  "value": "False",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                }
+                              },
+                              "variantProperties": {
+                                "Size": "Large",
+                                "Color": "Gray",
+                                "Icon": "False"
+                              },
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14525;2203:17125;361:238",
+                                  "name": "Label",
+                                  "type": "TEXT",
+                                  "width": 61,
+                                  "height": 16,
+                                  "opacity": 1,
+                                  "characters": "5 mins read",
+                                  "fontSize": 10,
+                                  "reactions": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "1746:14563",
+                  "name": "Blog post card",
+                  "type": "INSTANCE",
+                  "width": 205,
+                  "height": 301,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 8,
+                  "paddingRight": 8,
+                  "paddingBottom": 8,
+                  "paddingLeft": 8,
+                  "cornerRadius": 4,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Property 1": {
+                      "value": "Default",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Property 1": "Default"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1746:14563;2203:17025",
+                      "name": "Frame 1618873016",
+                      "type": "FRAME",
+                      "width": 189,
+                      "height": 153,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 16,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": []
+                    },
+                    {
+                      "id": "I1746:14563;2203:17111",
+                      "name": "Frame 1618873017",
+                      "type": "FRAME",
+                      "width": 189,
+                      "height": 124,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 16,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1746:14563;2203:17112",
+                          "name": "Content",
+                          "type": "FRAME",
+                          "width": 189,
+                          "height": 88,
+                          "layoutMode": "VERTICAL",
+                          "itemSpacing": 24,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1746:14563;2203:17113",
+                              "name": "Heading and subheading",
+                              "type": "FRAME",
+                              "width": 189,
+                              "height": 88,
+                              "layoutMode": "VERTICAL",
+                              "itemSpacing": 12,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14563;2203:17114",
+                                  "name": "Badge base",
+                                  "type": "INSTANCE",
+                                  "width": 70,
+                                  "height": 20,
+                                  "layoutMode": "HORIZONTAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 2,
+                                  "paddingRight": 8,
+                                  "paddingBottom": 2,
+                                  "paddingLeft": 8,
+                                  "cornerRadius": 16,
+                                  "opacity": 1,
+                                  "componentProperties": {
+                                    "Badge Text#361:1": {
+                                      "type": "TEXT",
+                                      "value": "Marketing"
+                                    },
+                                    "Size": {
+                                      "value": "Large",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Color": {
+                                      "value": "Gray",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Icon": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    }
+                                  },
+                                  "variantProperties": {
+                                    "Size": "Large",
+                                    "Color": "Gray",
+                                    "Icon": "False"
+                                  },
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14563;2203:17114;361:238",
+                                      "name": "Label",
+                                      "type": "TEXT",
+                                      "width": 54,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Marketing",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "I1746:14563;2203:17115",
+                                  "name": "Heading and text",
+                                  "type": "FRAME",
+                                  "width": 189,
+                                  "height": 56,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 8,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14563;2203:17116",
+                                      "name": "Heading and icon",
+                                      "type": "FRAME",
+                                      "width": 189,
+                                      "height": 16,
+                                      "layoutMode": "HORIZONTAL",
+                                      "itemSpacing": 16,
+                                      "paddingTop": 0,
+                                      "paddingRight": 0,
+                                      "paddingBottom": 0,
+                                      "paddingLeft": 0,
+                                      "cornerRadius": 0,
+                                      "opacity": 1,
+                                      "reactions": [],
+                                      "children": [
+                                        {
+                                          "id": "I1746:14563;2203:17117",
+                                          "name": "Heading",
+                                          "type": "TEXT",
+                                          "width": 189,
+                                          "height": 16,
+                                          "opacity": 1,
+                                          "characters": "Migrating to Linear 101",
+                                          "fontSize": 14,
+                                          "reactions": []
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "I1746:14563;2203:17118",
+                                      "name": "Supporting text",
+                                      "type": "TEXT",
+                                      "width": 189,
+                                      "height": 32,
+                                      "opacity": 1,
+                                      "characters": "Linear helps streamline software projects, sprints, tasks, and bug tracking. Here’s how to get started.",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1746:14563;2203:17119",
+                          "name": "Frame 1618873014",
+                          "type": "FRAME",
+                          "width": 189,
+                          "height": 20,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 24,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1746:14563;2203:17120",
+                              "name": "Avatar label group",
+                              "type": "FRAME",
+                              "width": 81,
+                              "height": 16,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 12,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14563;2203:17121",
+                                  "name": "Avatar",
+                                  "type": "INSTANCE",
+                                  "width": 40,
+                                  "height": 40,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 200,
+                                  "opacity": 1,
+                                  "componentProperties": {
+                                    "Size": {
+                                      "value": "md",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Placeholder": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Text": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Status icon": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "State": {
+                                      "value": "Default",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    }
+                                  },
+                                  "variantProperties": {
+                                    "Size": "md",
+                                    "Placeholder": "False",
+                                    "Text": "False",
+                                    "Status icon": "False",
+                                    "State": "Default"
+                                  },
+                                  "reactions": [],
+                                  "children": []
+                                },
+                                {
+                                  "id": "I1746:14563;2203:17122",
+                                  "name": "Text and supporting text",
+                                  "type": "FRAME",
+                                  "width": 58,
+                                  "height": 16,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14563;2203:17123",
+                                      "name": "Text",
+                                      "type": "TEXT",
+                                      "width": 97,
+                                      "height": 20,
+                                      "opacity": 1,
+                                      "characters": "Phoenix Baker",
+                                      "fontSize": 14,
+                                      "reactions": []
+                                    },
+                                    {
+                                      "id": "I1746:14563;2203:17124",
+                                      "name": "Supporting text",
+                                      "type": "TEXT",
+                                      "width": 58,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Jul 18, 2024",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I1746:14563;2203:17125",
+                              "name": "Badge base",
+                              "type": "INSTANCE",
+                              "width": 77,
+                              "height": 20,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 0,
+                              "paddingTop": 2,
+                              "paddingRight": 8,
+                              "paddingBottom": 2,
+                              "paddingLeft": 8,
+                              "cornerRadius": 16,
+                              "opacity": 1,
+                              "componentProperties": {
+                                "Badge Text#361:1": {
+                                  "type": "TEXT",
+                                  "value": "5 mins read"
+                                },
+                                "Size": {
+                                  "value": "Large",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                },
+                                "Color": {
+                                  "value": "Gray",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                },
+                                "Icon": {
+                                  "value": "False",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                }
+                              },
+                              "variantProperties": {
+                                "Size": "Large",
+                                "Color": "Gray",
+                                "Icon": "False"
+                              },
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14563;2203:17125;361:238",
+                                  "name": "Label",
+                                  "type": "TEXT",
+                                  "width": 61,
+                                  "height": 16,
+                                  "opacity": 1,
+                                  "characters": "5 mins read",
+                                  "fontSize": 10,
+                                  "reactions": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "1746:14392",
+                  "name": "Blog post card",
+                  "type": "INSTANCE",
+                  "width": 205,
+                  "height": 314,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 8,
+                  "paddingRight": 8,
+                  "paddingBottom": 8,
+                  "paddingLeft": 8,
+                  "cornerRadius": 4,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Property 1": {
+                      "value": "Default",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Property 1": "Default"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1746:14392;2203:17025",
+                      "name": "Frame 1618873016",
+                      "type": "FRAME",
+                      "width": 189,
+                      "height": 153,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 16,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": []
+                    },
+                    {
+                      "id": "I1746:14392;2203:17111",
+                      "name": "Frame 1618873017",
+                      "type": "FRAME",
+                      "width": 189,
+                      "height": 124,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 16,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1746:14392;2203:17112",
+                          "name": "Content",
+                          "type": "FRAME",
+                          "width": 189,
+                          "height": 88,
+                          "layoutMode": "VERTICAL",
+                          "itemSpacing": 24,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1746:14392;2203:17113",
+                              "name": "Heading and subheading",
+                              "type": "FRAME",
+                              "width": 189,
+                              "height": 88,
+                              "layoutMode": "VERTICAL",
+                              "itemSpacing": 12,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14392;2203:17114",
+                                  "name": "Badge base",
+                                  "type": "INSTANCE",
+                                  "width": 70,
+                                  "height": 20,
+                                  "layoutMode": "HORIZONTAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 2,
+                                  "paddingRight": 8,
+                                  "paddingBottom": 2,
+                                  "paddingLeft": 8,
+                                  "cornerRadius": 16,
+                                  "opacity": 1,
+                                  "componentProperties": {
+                                    "Badge Text#361:1": {
+                                      "type": "TEXT",
+                                      "value": "Marketing"
+                                    },
+                                    "Size": {
+                                      "value": "Large",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Color": {
+                                      "value": "Gray",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Icon": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    }
+                                  },
+                                  "variantProperties": {
+                                    "Size": "Large",
+                                    "Color": "Gray",
+                                    "Icon": "False"
+                                  },
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14392;2203:17114;361:238",
+                                      "name": "Label",
+                                      "type": "TEXT",
+                                      "width": 54,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Marketing",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "I1746:14392;2203:17115",
+                                  "name": "Heading and text",
+                                  "type": "FRAME",
+                                  "width": 189,
+                                  "height": 56,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 8,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14392;2203:17116",
+                                      "name": "Heading and icon",
+                                      "type": "FRAME",
+                                      "width": 189,
+                                      "height": 16,
+                                      "layoutMode": "HORIZONTAL",
+                                      "itemSpacing": 16,
+                                      "paddingTop": 0,
+                                      "paddingRight": 0,
+                                      "paddingBottom": 0,
+                                      "paddingLeft": 0,
+                                      "cornerRadius": 0,
+                                      "opacity": 1,
+                                      "reactions": [],
+                                      "children": [
+                                        {
+                                          "id": "I1746:14392;2203:17117",
+                                          "name": "Heading",
+                                          "type": "TEXT",
+                                          "width": 189,
+                                          "height": 16,
+                                          "opacity": 1,
+                                          "characters": "Migrating to Linear 101",
+                                          "fontSize": 14,
+                                          "reactions": []
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "I1746:14392;2203:17118",
+                                      "name": "Supporting text",
+                                      "type": "TEXT",
+                                      "width": 189,
+                                      "height": 32,
+                                      "opacity": 1,
+                                      "characters": "Linear helps streamline software projects, sprints, tasks, and bug tracking. Here’s how to get started.",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1746:14392;2203:17119",
+                          "name": "Frame 1618873014",
+                          "type": "FRAME",
+                          "width": 189,
+                          "height": 20,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 24,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1746:14392;2203:17120",
+                              "name": "Avatar label group",
+                              "type": "FRAME",
+                              "width": 81,
+                              "height": 16,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 12,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14392;2203:17121",
+                                  "name": "Avatar",
+                                  "type": "INSTANCE",
+                                  "width": 40,
+                                  "height": 40,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 200,
+                                  "opacity": 1,
+                                  "componentProperties": {
+                                    "Size": {
+                                      "value": "md",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Placeholder": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Text": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Status icon": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "State": {
+                                      "value": "Default",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    }
+                                  },
+                                  "variantProperties": {
+                                    "Size": "md",
+                                    "Placeholder": "False",
+                                    "Text": "False",
+                                    "Status icon": "False",
+                                    "State": "Default"
+                                  },
+                                  "reactions": [],
+                                  "children": []
+                                },
+                                {
+                                  "id": "I1746:14392;2203:17122",
+                                  "name": "Text and supporting text",
+                                  "type": "FRAME",
+                                  "width": 58,
+                                  "height": 16,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14392;2203:17123",
+                                      "name": "Text",
+                                      "type": "TEXT",
+                                      "width": 97,
+                                      "height": 20,
+                                      "opacity": 1,
+                                      "characters": "Phoenix Baker",
+                                      "fontSize": 14,
+                                      "reactions": []
+                                    },
+                                    {
+                                      "id": "I1746:14392;2203:17124",
+                                      "name": "Supporting text",
+                                      "type": "TEXT",
+                                      "width": 58,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Jul 18, 2024",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I1746:14392;2203:17125",
+                              "name": "Badge base",
+                              "type": "INSTANCE",
+                              "width": 77,
+                              "height": 20,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 0,
+                              "paddingTop": 2,
+                              "paddingRight": 8,
+                              "paddingBottom": 2,
+                              "paddingLeft": 8,
+                              "cornerRadius": 16,
+                              "opacity": 1,
+                              "componentProperties": {
+                                "Badge Text#361:1": {
+                                  "type": "TEXT",
+                                  "value": "5 mins read"
+                                },
+                                "Size": {
+                                  "value": "Large",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                },
+                                "Color": {
+                                  "value": "Gray",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                },
+                                "Icon": {
+                                  "value": "False",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                }
+                              },
+                              "variantProperties": {
+                                "Size": "Large",
+                                "Color": "Gray",
+                                "Icon": "False"
+                              },
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14392;2203:17125;361:238",
+                                  "name": "Label",
+                                  "type": "TEXT",
+                                  "width": 61,
+                                  "height": 16,
+                                  "opacity": 1,
+                                  "characters": "5 mins read",
+                                  "fontSize": 10,
+                                  "reactions": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "1746:14506",
+                  "name": "Blog post card",
+                  "type": "INSTANCE",
+                  "width": 205,
+                  "height": 301,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 8,
+                  "paddingRight": 8,
+                  "paddingBottom": 8,
+                  "paddingLeft": 8,
+                  "cornerRadius": 4,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Property 1": {
+                      "value": "Default",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Property 1": "Default"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1746:14506;2203:17025",
+                      "name": "Frame 1618873016",
+                      "type": "FRAME",
+                      "width": 189,
+                      "height": 153,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 16,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": []
+                    },
+                    {
+                      "id": "I1746:14506;2203:17111",
+                      "name": "Frame 1618873017",
+                      "type": "FRAME",
+                      "width": 189,
+                      "height": 124,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 16,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1746:14506;2203:17112",
+                          "name": "Content",
+                          "type": "FRAME",
+                          "width": 189,
+                          "height": 88,
+                          "layoutMode": "VERTICAL",
+                          "itemSpacing": 24,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1746:14506;2203:17113",
+                              "name": "Heading and subheading",
+                              "type": "FRAME",
+                              "width": 189,
+                              "height": 88,
+                              "layoutMode": "VERTICAL",
+                              "itemSpacing": 12,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14506;2203:17114",
+                                  "name": "Badge base",
+                                  "type": "INSTANCE",
+                                  "width": 70,
+                                  "height": 20,
+                                  "layoutMode": "HORIZONTAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 2,
+                                  "paddingRight": 8,
+                                  "paddingBottom": 2,
+                                  "paddingLeft": 8,
+                                  "cornerRadius": 16,
+                                  "opacity": 1,
+                                  "componentProperties": {
+                                    "Badge Text#361:1": {
+                                      "type": "TEXT",
+                                      "value": "Marketing"
+                                    },
+                                    "Size": {
+                                      "value": "Large",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Color": {
+                                      "value": "Gray",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Icon": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    }
+                                  },
+                                  "variantProperties": {
+                                    "Size": "Large",
+                                    "Color": "Gray",
+                                    "Icon": "False"
+                                  },
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14506;2203:17114;361:238",
+                                      "name": "Label",
+                                      "type": "TEXT",
+                                      "width": 54,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Marketing",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "I1746:14506;2203:17115",
+                                  "name": "Heading and text",
+                                  "type": "FRAME",
+                                  "width": 189,
+                                  "height": 56,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 8,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14506;2203:17116",
+                                      "name": "Heading and icon",
+                                      "type": "FRAME",
+                                      "width": 189,
+                                      "height": 16,
+                                      "layoutMode": "HORIZONTAL",
+                                      "itemSpacing": 16,
+                                      "paddingTop": 0,
+                                      "paddingRight": 0,
+                                      "paddingBottom": 0,
+                                      "paddingLeft": 0,
+                                      "cornerRadius": 0,
+                                      "opacity": 1,
+                                      "reactions": [],
+                                      "children": [
+                                        {
+                                          "id": "I1746:14506;2203:17117",
+                                          "name": "Heading",
+                                          "type": "TEXT",
+                                          "width": 189,
+                                          "height": 16,
+                                          "opacity": 1,
+                                          "characters": "Migrating to Linear 101",
+                                          "fontSize": 14,
+                                          "reactions": []
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "I1746:14506;2203:17118",
+                                      "name": "Supporting text",
+                                      "type": "TEXT",
+                                      "width": 189,
+                                      "height": 32,
+                                      "opacity": 1,
+                                      "characters": "Linear helps streamline software projects, sprints, tasks, and bug tracking. Here’s how to get started.",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1746:14506;2203:17119",
+                          "name": "Frame 1618873014",
+                          "type": "FRAME",
+                          "width": 189,
+                          "height": 20,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 24,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1746:14506;2203:17120",
+                              "name": "Avatar label group",
+                              "type": "FRAME",
+                              "width": 81,
+                              "height": 16,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 12,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14506;2203:17121",
+                                  "name": "Avatar",
+                                  "type": "INSTANCE",
+                                  "width": 40,
+                                  "height": 40,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 200,
+                                  "opacity": 1,
+                                  "componentProperties": {
+                                    "Size": {
+                                      "value": "md",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Placeholder": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Text": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Status icon": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "State": {
+                                      "value": "Default",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    }
+                                  },
+                                  "variantProperties": {
+                                    "Size": "md",
+                                    "Placeholder": "False",
+                                    "Text": "False",
+                                    "Status icon": "False",
+                                    "State": "Default"
+                                  },
+                                  "reactions": [],
+                                  "children": []
+                                },
+                                {
+                                  "id": "I1746:14506;2203:17122",
+                                  "name": "Text and supporting text",
+                                  "type": "FRAME",
+                                  "width": 58,
+                                  "height": 16,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14506;2203:17123",
+                                      "name": "Text",
+                                      "type": "TEXT",
+                                      "width": 97,
+                                      "height": 20,
+                                      "opacity": 1,
+                                      "characters": "Phoenix Baker",
+                                      "fontSize": 14,
+                                      "reactions": []
+                                    },
+                                    {
+                                      "id": "I1746:14506;2203:17124",
+                                      "name": "Supporting text",
+                                      "type": "TEXT",
+                                      "width": 58,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Jul 18, 2024",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I1746:14506;2203:17125",
+                              "name": "Badge base",
+                              "type": "INSTANCE",
+                              "width": 77,
+                              "height": 20,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 0,
+                              "paddingTop": 2,
+                              "paddingRight": 8,
+                              "paddingBottom": 2,
+                              "paddingLeft": 8,
+                              "cornerRadius": 16,
+                              "opacity": 1,
+                              "componentProperties": {
+                                "Badge Text#361:1": {
+                                  "type": "TEXT",
+                                  "value": "5 mins read"
+                                },
+                                "Size": {
+                                  "value": "Large",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                },
+                                "Color": {
+                                  "value": "Gray",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                },
+                                "Icon": {
+                                  "value": "False",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                }
+                              },
+                              "variantProperties": {
+                                "Size": "Large",
+                                "Color": "Gray",
+                                "Icon": "False"
+                              },
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14506;2203:17125;361:238",
+                                  "name": "Label",
+                                  "type": "TEXT",
+                                  "width": 61,
+                                  "height": 16,
+                                  "opacity": 1,
+                                  "characters": "5 mins read",
+                                  "fontSize": 10,
+                                  "reactions": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "1746:14582",
+                  "name": "Blog post card",
+                  "type": "INSTANCE",
+                  "width": 205,
+                  "height": 301,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 8,
+                  "paddingRight": 8,
+                  "paddingBottom": 8,
+                  "paddingLeft": 8,
+                  "cornerRadius": 4,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Property 1": {
+                      "value": "Default",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Property 1": "Default"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1746:14582;2203:17025",
+                      "name": "Frame 1618873016",
+                      "type": "FRAME",
+                      "width": 189,
+                      "height": 153,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 16,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": []
+                    },
+                    {
+                      "id": "I1746:14582;2203:17111",
+                      "name": "Frame 1618873017",
+                      "type": "FRAME",
+                      "width": 189,
+                      "height": 124,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 16,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1746:14582;2203:17112",
+                          "name": "Content",
+                          "type": "FRAME",
+                          "width": 189,
+                          "height": 88,
+                          "layoutMode": "VERTICAL",
+                          "itemSpacing": 24,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1746:14582;2203:17113",
+                              "name": "Heading and subheading",
+                              "type": "FRAME",
+                              "width": 189,
+                              "height": 88,
+                              "layoutMode": "VERTICAL",
+                              "itemSpacing": 12,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14582;2203:17114",
+                                  "name": "Badge base",
+                                  "type": "INSTANCE",
+                                  "width": 70,
+                                  "height": 20,
+                                  "layoutMode": "HORIZONTAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 2,
+                                  "paddingRight": 8,
+                                  "paddingBottom": 2,
+                                  "paddingLeft": 8,
+                                  "cornerRadius": 16,
+                                  "opacity": 1,
+                                  "componentProperties": {
+                                    "Badge Text#361:1": {
+                                      "type": "TEXT",
+                                      "value": "Marketing"
+                                    },
+                                    "Size": {
+                                      "value": "Large",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Color": {
+                                      "value": "Gray",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Icon": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    }
+                                  },
+                                  "variantProperties": {
+                                    "Size": "Large",
+                                    "Color": "Gray",
+                                    "Icon": "False"
+                                  },
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14582;2203:17114;361:238",
+                                      "name": "Label",
+                                      "type": "TEXT",
+                                      "width": 54,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Marketing",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "I1746:14582;2203:17115",
+                                  "name": "Heading and text",
+                                  "type": "FRAME",
+                                  "width": 189,
+                                  "height": 56,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 8,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14582;2203:17116",
+                                      "name": "Heading and icon",
+                                      "type": "FRAME",
+                                      "width": 189,
+                                      "height": 16,
+                                      "layoutMode": "HORIZONTAL",
+                                      "itemSpacing": 16,
+                                      "paddingTop": 0,
+                                      "paddingRight": 0,
+                                      "paddingBottom": 0,
+                                      "paddingLeft": 0,
+                                      "cornerRadius": 0,
+                                      "opacity": 1,
+                                      "reactions": [],
+                                      "children": [
+                                        {
+                                          "id": "I1746:14582;2203:17117",
+                                          "name": "Heading",
+                                          "type": "TEXT",
+                                          "width": 189,
+                                          "height": 16,
+                                          "opacity": 1,
+                                          "characters": "Migrating to Linear 101",
+                                          "fontSize": 14,
+                                          "reactions": []
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "I1746:14582;2203:17118",
+                                      "name": "Supporting text",
+                                      "type": "TEXT",
+                                      "width": 189,
+                                      "height": 32,
+                                      "opacity": 1,
+                                      "characters": "Linear helps streamline software projects, sprints, tasks, and bug tracking. Here’s how to get started.",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1746:14582;2203:17119",
+                          "name": "Frame 1618873014",
+                          "type": "FRAME",
+                          "width": 189,
+                          "height": 20,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 24,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1746:14582;2203:17120",
+                              "name": "Avatar label group",
+                              "type": "FRAME",
+                              "width": 81,
+                              "height": 16,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 12,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14582;2203:17121",
+                                  "name": "Avatar",
+                                  "type": "INSTANCE",
+                                  "width": 40,
+                                  "height": 40,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 200,
+                                  "opacity": 1,
+                                  "componentProperties": {
+                                    "Size": {
+                                      "value": "md",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Placeholder": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Text": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Status icon": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "State": {
+                                      "value": "Default",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    }
+                                  },
+                                  "variantProperties": {
+                                    "Size": "md",
+                                    "Placeholder": "False",
+                                    "Text": "False",
+                                    "Status icon": "False",
+                                    "State": "Default"
+                                  },
+                                  "reactions": [],
+                                  "children": []
+                                },
+                                {
+                                  "id": "I1746:14582;2203:17122",
+                                  "name": "Text and supporting text",
+                                  "type": "FRAME",
+                                  "width": 58,
+                                  "height": 16,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14582;2203:17123",
+                                      "name": "Text",
+                                      "type": "TEXT",
+                                      "width": 97,
+                                      "height": 20,
+                                      "opacity": 1,
+                                      "characters": "Phoenix Baker",
+                                      "fontSize": 14,
+                                      "reactions": []
+                                    },
+                                    {
+                                      "id": "I1746:14582;2203:17124",
+                                      "name": "Supporting text",
+                                      "type": "TEXT",
+                                      "width": 58,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Jul 18, 2024",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I1746:14582;2203:17125",
+                              "name": "Badge base",
+                              "type": "INSTANCE",
+                              "width": 77,
+                              "height": 20,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 0,
+                              "paddingTop": 2,
+                              "paddingRight": 8,
+                              "paddingBottom": 2,
+                              "paddingLeft": 8,
+                              "cornerRadius": 16,
+                              "opacity": 1,
+                              "componentProperties": {
+                                "Badge Text#361:1": {
+                                  "type": "TEXT",
+                                  "value": "5 mins read"
+                                },
+                                "Size": {
+                                  "value": "Large",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                },
+                                "Color": {
+                                  "value": "Gray",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                },
+                                "Icon": {
+                                  "value": "False",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                }
+                              },
+                              "variantProperties": {
+                                "Size": "Large",
+                                "Color": "Gray",
+                                "Icon": "False"
+                              },
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14582;2203:17125;361:238",
+                                  "name": "Label",
+                                  "type": "TEXT",
+                                  "width": 61,
+                                  "height": 16,
+                                  "opacity": 1,
+                                  "characters": "5 mins read",
+                                  "fontSize": 10,
+                                  "reactions": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "1746:14449",
+                  "name": "Blog post card",
+                  "type": "INSTANCE",
+                  "width": 205,
+                  "height": 314,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 8,
+                  "paddingRight": 8,
+                  "paddingBottom": 8,
+                  "paddingLeft": 8,
+                  "cornerRadius": 4,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Property 1": {
+                      "value": "Default",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Property 1": "Default"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1746:14449;2203:17025",
+                      "name": "Frame 1618873016",
+                      "type": "FRAME",
+                      "width": 189,
+                      "height": 153,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 16,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": []
+                    },
+                    {
+                      "id": "I1746:14449;2203:17111",
+                      "name": "Frame 1618873017",
+                      "type": "FRAME",
+                      "width": 189,
+                      "height": 124,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 16,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1746:14449;2203:17112",
+                          "name": "Content",
+                          "type": "FRAME",
+                          "width": 189,
+                          "height": 88,
+                          "layoutMode": "VERTICAL",
+                          "itemSpacing": 24,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1746:14449;2203:17113",
+                              "name": "Heading and subheading",
+                              "type": "FRAME",
+                              "width": 189,
+                              "height": 88,
+                              "layoutMode": "VERTICAL",
+                              "itemSpacing": 12,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14449;2203:17114",
+                                  "name": "Badge base",
+                                  "type": "INSTANCE",
+                                  "width": 70,
+                                  "height": 20,
+                                  "layoutMode": "HORIZONTAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 2,
+                                  "paddingRight": 8,
+                                  "paddingBottom": 2,
+                                  "paddingLeft": 8,
+                                  "cornerRadius": 16,
+                                  "opacity": 1,
+                                  "componentProperties": {
+                                    "Badge Text#361:1": {
+                                      "type": "TEXT",
+                                      "value": "Marketing"
+                                    },
+                                    "Size": {
+                                      "value": "Large",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Color": {
+                                      "value": "Gray",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Icon": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    }
+                                  },
+                                  "variantProperties": {
+                                    "Size": "Large",
+                                    "Color": "Gray",
+                                    "Icon": "False"
+                                  },
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14449;2203:17114;361:238",
+                                      "name": "Label",
+                                      "type": "TEXT",
+                                      "width": 54,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Marketing",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "I1746:14449;2203:17115",
+                                  "name": "Heading and text",
+                                  "type": "FRAME",
+                                  "width": 189,
+                                  "height": 56,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 8,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14449;2203:17116",
+                                      "name": "Heading and icon",
+                                      "type": "FRAME",
+                                      "width": 189,
+                                      "height": 16,
+                                      "layoutMode": "HORIZONTAL",
+                                      "itemSpacing": 16,
+                                      "paddingTop": 0,
+                                      "paddingRight": 0,
+                                      "paddingBottom": 0,
+                                      "paddingLeft": 0,
+                                      "cornerRadius": 0,
+                                      "opacity": 1,
+                                      "reactions": [],
+                                      "children": [
+                                        {
+                                          "id": "I1746:14449;2203:17117",
+                                          "name": "Heading",
+                                          "type": "TEXT",
+                                          "width": 189,
+                                          "height": 16,
+                                          "opacity": 1,
+                                          "characters": "Migrating to Linear 101",
+                                          "fontSize": 14,
+                                          "reactions": []
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "I1746:14449;2203:17118",
+                                      "name": "Supporting text",
+                                      "type": "TEXT",
+                                      "width": 189,
+                                      "height": 32,
+                                      "opacity": 1,
+                                      "characters": "Linear helps streamline software projects, sprints, tasks, and bug tracking. Here’s how to get started.",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1746:14449;2203:17119",
+                          "name": "Frame 1618873014",
+                          "type": "FRAME",
+                          "width": 189,
+                          "height": 20,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 24,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1746:14449;2203:17120",
+                              "name": "Avatar label group",
+                              "type": "FRAME",
+                              "width": 81,
+                              "height": 16,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 12,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14449;2203:17121",
+                                  "name": "Avatar",
+                                  "type": "INSTANCE",
+                                  "width": 40,
+                                  "height": 40,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 200,
+                                  "opacity": 1,
+                                  "componentProperties": {
+                                    "Size": {
+                                      "value": "md",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Placeholder": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Text": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Status icon": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "State": {
+                                      "value": "Default",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    }
+                                  },
+                                  "variantProperties": {
+                                    "Size": "md",
+                                    "Placeholder": "False",
+                                    "Text": "False",
+                                    "Status icon": "False",
+                                    "State": "Default"
+                                  },
+                                  "reactions": [],
+                                  "children": []
+                                },
+                                {
+                                  "id": "I1746:14449;2203:17122",
+                                  "name": "Text and supporting text",
+                                  "type": "FRAME",
+                                  "width": 58,
+                                  "height": 16,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14449;2203:17123",
+                                      "name": "Text",
+                                      "type": "TEXT",
+                                      "width": 97,
+                                      "height": 20,
+                                      "opacity": 1,
+                                      "characters": "Phoenix Baker",
+                                      "fontSize": 14,
+                                      "reactions": []
+                                    },
+                                    {
+                                      "id": "I1746:14449;2203:17124",
+                                      "name": "Supporting text",
+                                      "type": "TEXT",
+                                      "width": 58,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Jul 18, 2024",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I1746:14449;2203:17125",
+                              "name": "Badge base",
+                              "type": "INSTANCE",
+                              "width": 77,
+                              "height": 20,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 0,
+                              "paddingTop": 2,
+                              "paddingRight": 8,
+                              "paddingBottom": 2,
+                              "paddingLeft": 8,
+                              "cornerRadius": 16,
+                              "opacity": 1,
+                              "componentProperties": {
+                                "Badge Text#361:1": {
+                                  "type": "TEXT",
+                                  "value": "5 mins read"
+                                },
+                                "Size": {
+                                  "value": "Large",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                },
+                                "Color": {
+                                  "value": "Gray",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                },
+                                "Icon": {
+                                  "value": "False",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                }
+                              },
+                              "variantProperties": {
+                                "Size": "Large",
+                                "Color": "Gray",
+                                "Icon": "False"
+                              },
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14449;2203:17125;361:238",
+                                  "name": "Label",
+                                  "type": "TEXT",
+                                  "width": 61,
+                                  "height": 16,
+                                  "opacity": 1,
+                                  "characters": "5 mins read",
+                                  "fontSize": 10,
+                                  "reactions": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "1746:14544",
+                  "name": "Blog post card",
+                  "type": "INSTANCE",
+                  "width": 205,
+                  "height": 301,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 8,
+                  "paddingRight": 8,
+                  "paddingBottom": 8,
+                  "paddingLeft": 8,
+                  "cornerRadius": 4,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Property 1": {
+                      "value": "Default",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Property 1": "Default"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1746:14544;2203:17025",
+                      "name": "Frame 1618873016",
+                      "type": "FRAME",
+                      "width": 189,
+                      "height": 153,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 16,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": []
+                    },
+                    {
+                      "id": "I1746:14544;2203:17111",
+                      "name": "Frame 1618873017",
+                      "type": "FRAME",
+                      "width": 189,
+                      "height": 124,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 16,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1746:14544;2203:17112",
+                          "name": "Content",
+                          "type": "FRAME",
+                          "width": 189,
+                          "height": 88,
+                          "layoutMode": "VERTICAL",
+                          "itemSpacing": 24,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1746:14544;2203:17113",
+                              "name": "Heading and subheading",
+                              "type": "FRAME",
+                              "width": 189,
+                              "height": 88,
+                              "layoutMode": "VERTICAL",
+                              "itemSpacing": 12,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14544;2203:17114",
+                                  "name": "Badge base",
+                                  "type": "INSTANCE",
+                                  "width": 70,
+                                  "height": 20,
+                                  "layoutMode": "HORIZONTAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 2,
+                                  "paddingRight": 8,
+                                  "paddingBottom": 2,
+                                  "paddingLeft": 8,
+                                  "cornerRadius": 16,
+                                  "opacity": 1,
+                                  "componentProperties": {
+                                    "Badge Text#361:1": {
+                                      "type": "TEXT",
+                                      "value": "Marketing"
+                                    },
+                                    "Size": {
+                                      "value": "Large",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Color": {
+                                      "value": "Gray",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Icon": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    }
+                                  },
+                                  "variantProperties": {
+                                    "Size": "Large",
+                                    "Color": "Gray",
+                                    "Icon": "False"
+                                  },
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14544;2203:17114;361:238",
+                                      "name": "Label",
+                                      "type": "TEXT",
+                                      "width": 54,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Marketing",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "I1746:14544;2203:17115",
+                                  "name": "Heading and text",
+                                  "type": "FRAME",
+                                  "width": 189,
+                                  "height": 56,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 8,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14544;2203:17116",
+                                      "name": "Heading and icon",
+                                      "type": "FRAME",
+                                      "width": 189,
+                                      "height": 16,
+                                      "layoutMode": "HORIZONTAL",
+                                      "itemSpacing": 16,
+                                      "paddingTop": 0,
+                                      "paddingRight": 0,
+                                      "paddingBottom": 0,
+                                      "paddingLeft": 0,
+                                      "cornerRadius": 0,
+                                      "opacity": 1,
+                                      "reactions": [],
+                                      "children": [
+                                        {
+                                          "id": "I1746:14544;2203:17117",
+                                          "name": "Heading",
+                                          "type": "TEXT",
+                                          "width": 189,
+                                          "height": 16,
+                                          "opacity": 1,
+                                          "characters": "Migrating to Linear 101",
+                                          "fontSize": 14,
+                                          "reactions": []
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "I1746:14544;2203:17118",
+                                      "name": "Supporting text",
+                                      "type": "TEXT",
+                                      "width": 189,
+                                      "height": 32,
+                                      "opacity": 1,
+                                      "characters": "Linear helps streamline software projects, sprints, tasks, and bug tracking. Here’s how to get started.",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1746:14544;2203:17119",
+                          "name": "Frame 1618873014",
+                          "type": "FRAME",
+                          "width": 189,
+                          "height": 20,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 24,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1746:14544;2203:17120",
+                              "name": "Avatar label group",
+                              "type": "FRAME",
+                              "width": 81,
+                              "height": 16,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 12,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14544;2203:17121",
+                                  "name": "Avatar",
+                                  "type": "INSTANCE",
+                                  "width": 40,
+                                  "height": 40,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 200,
+                                  "opacity": 1,
+                                  "componentProperties": {
+                                    "Size": {
+                                      "value": "md",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Placeholder": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Text": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "Status icon": {
+                                      "value": "False",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    },
+                                    "State": {
+                                      "value": "Default",
+                                      "type": "VARIANT",
+                                      "boundVariables": {}
+                                    }
+                                  },
+                                  "variantProperties": {
+                                    "Size": "md",
+                                    "Placeholder": "False",
+                                    "Text": "False",
+                                    "Status icon": "False",
+                                    "State": "Default"
+                                  },
+                                  "reactions": [],
+                                  "children": []
+                                },
+                                {
+                                  "id": "I1746:14544;2203:17122",
+                                  "name": "Text and supporting text",
+                                  "type": "FRAME",
+                                  "width": 58,
+                                  "height": 16,
+                                  "layoutMode": "VERTICAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1746:14544;2203:17123",
+                                      "name": "Text",
+                                      "type": "TEXT",
+                                      "width": 97,
+                                      "height": 20,
+                                      "opacity": 1,
+                                      "characters": "Phoenix Baker",
+                                      "fontSize": 14,
+                                      "reactions": []
+                                    },
+                                    {
+                                      "id": "I1746:14544;2203:17124",
+                                      "name": "Supporting text",
+                                      "type": "TEXT",
+                                      "width": 58,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Jul 18, 2024",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I1746:14544;2203:17125",
+                              "name": "Badge base",
+                              "type": "INSTANCE",
+                              "width": 77,
+                              "height": 20,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 0,
+                              "paddingTop": 2,
+                              "paddingRight": 8,
+                              "paddingBottom": 2,
+                              "paddingLeft": 8,
+                              "cornerRadius": 16,
+                              "opacity": 1,
+                              "componentProperties": {
+                                "Badge Text#361:1": {
+                                  "type": "TEXT",
+                                  "value": "5 mins read"
+                                },
+                                "Size": {
+                                  "value": "Large",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                },
+                                "Color": {
+                                  "value": "Gray",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                },
+                                "Icon": {
+                                  "value": "False",
+                                  "type": "VARIANT",
+                                  "boundVariables": {}
+                                }
+                              },
+                              "variantProperties": {
+                                "Size": "Large",
+                                "Color": "Gray",
+                                "Icon": "False"
+                              },
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1746:14544;2203:17125;361:238",
+                                  "name": "Label",
+                                  "type": "TEXT",
+                                  "width": 61,
+                                  "height": 16,
+                                  "opacity": 1,
+                                  "characters": "5 mins read",
+                                  "fontSize": 10,
+                                  "reactions": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1745:14156",
+          "name": "Arrows",
+          "type": "FRAME",
+          "width": 144,
+          "height": 56,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 32,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "1745:14157",
+              "name": "_Testiomonial carousel arrow",
+              "type": "INSTANCE",
+              "width": 56,
+              "height": 56,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 12,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 28,
+              "opacity": 1,
+              "componentProperties": {
+                "Size": {
+                  "value": "lg",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "Arrow": {
+                  "value": "Left",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "Type": {
+                  "value": "Button arrow",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "State": {
+                  "value": "Default",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Size": "lg",
+                "Arrow": "Left",
+                "Type": "Button arrow",
+                "State": "Default"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "1738:17785",
+                    "navigation": "CHANGE_TO",
+                    "transition": {
+                      "type": "DISSOLVE",
+                      "easing": {
+                        "type": "LINEAR"
+                      },
+                      "duration": 0.20000000298023224
+                    },
+                    "resetVideoPosition": false,
+                    "preserveScrollPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "1738:17785",
+                      "navigation": "CHANGE_TO",
+                      "transition": {
+                        "type": "DISSOLVE",
+                        "easing": {
+                          "type": "LINEAR"
+                        },
+                        "duration": 0.20000000298023224
+                      },
+                      "resetVideoPosition": false,
+                      "preserveScrollPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I1745:14157;1374:486",
+                  "name": "arrow-left",
+                  "type": "INSTANCE",
+                  "width": 24,
+                  "height": 24,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {},
+                  "variantProperties": null,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1745:14157;1374:486;3463:404456",
+                      "name": "Icon",
+                      "type": "VECTOR",
+                      "width": 14,
+                      "height": 14,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "1745:14158",
+              "name": "_Testiomonial carousel arrow",
+              "type": "INSTANCE",
+              "width": 56,
+              "height": 56,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 12,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 28,
+              "opacity": 1,
+              "componentProperties": {
+                "Size": {
+                  "value": "lg",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "Arrow": {
+                  "value": "Right",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "Type": {
+                  "value": "Button arrow",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "State": {
+                  "value": "Default",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Size": "lg",
+                "Arrow": "Right",
+                "Type": "Button arrow",
+                "State": "Default"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "1738:17809",
+                    "navigation": "CHANGE_TO",
+                    "transition": {
+                      "type": "DISSOLVE",
+                      "easing": {
+                        "type": "LINEAR"
+                      },
+                      "duration": 0.20000000298023224
+                    },
+                    "resetVideoPosition": false,
+                    "preserveScrollPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "1738:17809",
+                      "navigation": "CHANGE_TO",
+                      "transition": {
+                        "type": "DISSOLVE",
+                        "easing": {
+                          "type": "LINEAR"
+                        },
+                        "duration": 0.20000000298023224
+                      },
+                      "resetVideoPosition": false,
+                      "preserveScrollPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I1745:14158;1374:484",
+                  "name": "arrow-right",
+                  "type": "INSTANCE",
+                  "width": 24,
+                  "height": 24,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {},
+                  "variantProperties": null,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1745:14158;1374:484;3463:404483",
+                      "name": "Icon",
+                      "type": "VECTOR",
+                      "width": 14,
+                      "height": 14,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

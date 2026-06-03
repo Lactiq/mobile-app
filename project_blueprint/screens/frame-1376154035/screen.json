@@ -1,0 +1,574 @@
+{
+  "id": "1549:6614",
+  "name": "Frame 1376154035",
+  "type": "FRAME",
+  "width": 1280,
+  "height": 1182,
+  "layoutMode": "VERTICAL",
+  "itemSpacing": 16,
+  "paddingTop": 32,
+  "paddingRight": 32,
+  "paddingBottom": 32,
+  "paddingLeft": 32,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "1578:6607",
+      "name": "Header",
+      "type": "FRAME",
+      "width": 1160,
+      "height": 106,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 4,
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "1578:6608",
+          "name": "Get help quick. Download our app",
+          "type": "TEXT",
+          "width": 1128,
+          "height": 32,
+          "opacity": 1,
+          "characters": "Get help quick. Download our app",
+          "fontSize": 24,
+          "reactions": []
+        },
+        {
+          "id": "1578:6609",
+          "name": "Get to know the innovative agency behind Lagos e-GIS drive",
+          "type": "TEXT",
+          "width": 1128,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Get to know the innovative agency behind Lagos e-GIS drive",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "1578:6606",
+      "name": "Frame 1376154042",
+      "type": "FRAME",
+      "width": 1200,
+      "height": 996,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 16,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "1544:6675",
+          "name": "Cards",
+          "type": "INSTANCE",
+          "width": 808,
+          "height": 996,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "componentProperties": {
+            "Property 1": {
+              "value": "Card 1",
+              "type": "VARIANT",
+              "boundVariables": {}
+            },
+            "Property 2": {
+              "value": "Main",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "Property 1": "Card 1",
+            "Property 2": "Main"
+          },
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "1544:6670",
+                "navigation": "CHANGE_TO",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "1544:6670",
+                  "navigation": "CHANGE_TO",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "I1544:6675;1544:6655",
+              "name": "Header",
+              "type": "FRAME",
+              "width": 808,
+              "height": 996,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 4,
+              "paddingTop": 16,
+              "paddingRight": 16,
+              "paddingBottom": 16,
+              "paddingLeft": 16,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1544:6675;1544:6656",
+                  "name": "About LAGIS",
+                  "type": "TEXT",
+                  "width": 776,
+                  "height": 24,
+                  "opacity": 1,
+                  "characters": "About LAGIS",
+                  "fontSize": 16,
+                  "reactions": []
+                },
+                {
+                  "id": "I1544:6675;1544:6657",
+                  "name": "Get to know the innovative agency behind Lagos e-GIS drive",
+                  "type": "TEXT",
+                  "width": 776,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Get access to all our features. Start interacting with over 500 medical professionals",
+                  "fontSize": 12,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1551:6689",
+          "name": "Frame 1376154041",
+          "type": "FRAME",
+          "width": 376,
+          "height": 996,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 12,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "1551:6685",
+              "name": "Cards",
+              "type": "INSTANCE",
+              "width": 376,
+              "height": 240,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Property 1": {
+                  "value": "Card 1",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "Property 2": {
+                  "value": "Main",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Property 1": "Card 1",
+                "Property 2": "Main"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "1544:6670",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "1544:6670",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I1551:6685;1544:6655",
+                  "name": "Header",
+                  "type": "FRAME",
+                  "width": 376,
+                  "height": 106,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 4,
+                  "paddingTop": 16,
+                  "paddingRight": 16,
+                  "paddingBottom": 16,
+                  "paddingLeft": 16,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1551:6685;1544:6656",
+                      "name": "About LAGIS",
+                      "type": "TEXT",
+                      "width": 344,
+                      "height": 24,
+                      "opacity": 1,
+                      "characters": "Download our app now",
+                      "fontSize": 16,
+                      "reactions": []
+                    },
+                    {
+                      "id": "I1551:6685;1544:6657",
+                      "name": "Get to know the innovative agency behind Lagos e-GIS drive",
+                      "type": "TEXT",
+                      "width": 344,
+                      "height": 32,
+                      "opacity": 1,
+                      "characters": "Get access to all our features. Start interacting with over 500 medical professionals",
+                      "fontSize": 12,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "1544:6683",
+              "name": "Cards",
+              "type": "INSTANCE",
+              "width": 376,
+              "height": 240,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Property 1": {
+                  "value": "Card 1",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "Property 2": {
+                  "value": "Main",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Property 1": "Card 1",
+                "Property 2": "Main"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "1544:6670",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "1544:6670",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I1544:6683;1544:6655",
+                  "name": "Header",
+                  "type": "FRAME",
+                  "width": 376,
+                  "height": 106,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 4,
+                  "paddingTop": 16,
+                  "paddingRight": 16,
+                  "paddingBottom": 16,
+                  "paddingLeft": 16,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1544:6683;1544:6656",
+                      "name": "About LAGIS",
+                      "type": "TEXT",
+                      "width": 344,
+                      "height": 24,
+                      "opacity": 1,
+                      "characters": "24/7 telemedicine",
+                      "fontSize": 16,
+                      "reactions": []
+                    },
+                    {
+                      "id": "I1544:6683;1544:6657",
+                      "name": "Get to know the innovative agency behind Lagos e-GIS drive",
+                      "type": "TEXT",
+                      "width": 344,
+                      "height": 32,
+                      "opacity": 1,
+                      "characters": "Doctors are waiting to listen to you. Get an unfiltered 24/7 access to the best doctors available!",
+                      "fontSize": 12,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "1544:6679",
+              "name": "Cards",
+              "type": "INSTANCE",
+              "width": 376,
+              "height": 240,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Property 1": {
+                  "value": "Card 1",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "Property 2": {
+                  "value": "Main",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Property 1": "Card 1",
+                "Property 2": "Main"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "1544:6670",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "1544:6670",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I1544:6679;1544:6655",
+                  "name": "Header",
+                  "type": "FRAME",
+                  "width": 376,
+                  "height": 106,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 4,
+                  "paddingTop": 16,
+                  "paddingRight": 16,
+                  "paddingBottom": 16,
+                  "paddingLeft": 16,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1544:6679;1544:6656",
+                      "name": "About LAGIS",
+                      "type": "TEXT",
+                      "width": 344,
+                      "height": 24,
+                      "opacity": 1,
+                      "characters": "Got questions? Want to know more?",
+                      "fontSize": 16,
+                      "reactions": []
+                    },
+                    {
+                      "id": "I1544:6679;1544:6657",
+                      "name": "Get to know the innovative agency behind Lagos e-GIS drive",
+                      "type": "TEXT",
+                      "width": 344,
+                      "height": 32,
+                      "opacity": 1,
+                      "characters": "Get on the timeline, ask questions, get quick answers. read articles and learn all in one place!",
+                      "fontSize": 12,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "1549:6602",
+              "name": "Cards",
+              "type": "INSTANCE",
+              "width": 376,
+              "height": 240,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Property 1": {
+                  "value": "Card 1",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "Property 2": {
+                  "value": "Main",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Property 1": "Card 1",
+                "Property 2": "Main"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "1544:6670",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "1544:6670",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I1549:6602;1544:6655",
+                  "name": "Header",
+                  "type": "FRAME",
+                  "width": 376,
+                  "height": 106,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 4,
+                  "paddingTop": 16,
+                  "paddingRight": 16,
+                  "paddingBottom": 16,
+                  "paddingLeft": 16,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1549:6602;1544:6656",
+                      "name": "About LAGIS",
+                      "type": "TEXT",
+                      "width": 344,
+                      "height": 24,
+                      "opacity": 1,
+                      "characters": "Secure system and cutting edge tech",
+                      "fontSize": 16,
+                      "reactions": []
+                    },
+                    {
+                      "id": "I1549:6602;1544:6657",
+                      "name": "Get to know the innovative agency behind Lagos e-GIS drive",
+                      "type": "TEXT",
+                      "width": 344,
+                      "height": 32,
+                      "opacity": 1,
+                      "characters": "Our systems are secured to protect you and your data from unauthorized access and monitoring. You are safe!",
+                      "fontSize": 12,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

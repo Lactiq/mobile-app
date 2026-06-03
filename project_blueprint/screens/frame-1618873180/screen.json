@@ -1,0 +1,1513 @@
+{
+  "id": "2343:39949",
+  "name": "Frame 1618873180",
+  "type": "FRAME",
+  "width": 430,
+  "height": 828,
+  "layoutMode": "VERTICAL",
+  "itemSpacing": 32,
+  "paddingTop": 16,
+  "paddingRight": 16,
+  "paddingBottom": 16,
+  "paddingLeft": 16,
+  "cornerRadius": 8,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "2343:39950",
+      "name": "Menu",
+      "type": "INSTANCE",
+      "width": 398,
+      "height": 44,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 16,
+      "paddingBottom": 8,
+      "paddingLeft": 16,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2343:39950;1114:15407",
+          "name": "New Button",
+          "type": "INSTANCE",
+          "width": 36,
+          "height": 36,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 8,
+          "paddingRight": 8,
+          "paddingBottom": 8,
+          "paddingLeft": 8,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "957:935",
+                "navigation": "CHANGE_TO",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "957:935",
+                  "navigation": "CHANGE_TO",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            },
+            {
+              "action": {
+                "type": "BACK"
+              },
+              "actions": [
+                {
+                  "type": "BACK"
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "I2343:39950;1114:15407;957:854",
+              "name": "Arrow Right",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Size": {
+                  "value": "20",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "Theme": {
+                  "value": "Regular",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Size": "20",
+                "Theme": "Regular"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2343:39950;1114:15407;957:854;70:85",
+                  "name": "Shape",
+                  "type": "VECTOR",
+                  "width": 16,
+                  "height": 13.997360229492188,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I2343:39950;1114:15408",
+          "name": "New Button",
+          "type": "INSTANCE",
+          "width": 168,
+          "height": 16,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "957:869",
+                "navigation": "CHANGE_TO",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "957:869",
+                  "navigation": "CHANGE_TO",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "I2343:39950;1114:15408;957:794",
+              "name": "Frame 6",
+              "type": "FRAME",
+              "width": 168,
+              "height": 16,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2343:39950;1114:15408;957:795",
+                  "name": "Type/B/07",
+                  "type": "TEXT",
+                  "width": 168,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Your appointment I Dr Uzo",
+                  "fontSize": 12,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I2343:39950;1114:15409",
+          "name": "New Button",
+          "type": "INSTANCE",
+          "width": 85,
+          "height": 36,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 4,
+          "paddingTop": 8,
+          "paddingRight": 2,
+          "paddingBottom": 8,
+          "paddingLeft": 2,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "957:903",
+                "navigation": "CHANGE_TO",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "957:903",
+                  "navigation": "CHANGE_TO",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            },
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "1127:17381",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "1127:17381",
+                  "navigation": "NAVIGATE",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "I2343:39950;1114:15409;957:822",
+              "name": "Frame 6",
+              "type": "FRAME",
+              "width": 57,
+              "height": 16,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2343:39950;1114:15409;957:823",
+                  "name": "Type/B/07",
+                  "type": "TEXT",
+                  "width": 59,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Edit Reminder",
+                  "fontSize": 8,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "I2343:39950;1114:15409;957:824",
+              "name": "Add Circle",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Size": {
+                  "value": "20",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "Theme": {
+                  "value": "Regular",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Size": "20",
+                "Theme": "Regular"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2343:39950;1114:15409;957:824;315:1286",
+                  "name": "Shape",
+                  "type": "VECTOR",
+                  "width": 16,
+                  "height": 16,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2343:39951",
+      "name": "Frame 1618873159",
+      "type": "FRAME",
+      "width": 398,
+      "height": 584,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 16,
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "cornerRadius": 8,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2343:39952",
+          "name": "New Button",
+          "type": "INSTANCE",
+          "width": 93,
+          "height": 16,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "957:869",
+                "navigation": "CHANGE_TO",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "957:869",
+                  "navigation": "CHANGE_TO",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "I2343:39952;957:794",
+              "name": "Frame 6",
+              "type": "FRAME",
+              "width": 93,
+              "height": 16,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2343:39952;957:795",
+                  "name": "Type/B/07",
+                  "type": "TEXT",
+                  "width": 93,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Meeting details",
+                  "fontSize": 12,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2343:39953",
+          "name": "Frame 1618873194",
+          "type": "FRAME",
+          "width": 382,
+          "height": 536,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "2343:39954",
+              "name": "Component 30",
+              "type": "FRAME",
+              "width": 382,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "paddingLeft": 8,
+              "cornerRadius": 2,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:39955",
+                  "name": "Frame 6",
+                  "type": "FRAME",
+                  "width": 68,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:39956",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 68,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Specialist",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2343:39957",
+                  "name": "Frame 7",
+                  "type": "FRAME",
+                  "width": 106,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:39958",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 106,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Dr. Uzo Amaka",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2343:39959",
+              "name": "Component 31",
+              "type": "FRAME",
+              "width": 382,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "paddingLeft": 8,
+              "cornerRadius": 2,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:39960",
+                  "name": "Frame 6",
+                  "type": "FRAME",
+                  "width": 65,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:39961",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 65,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Specialty",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2343:39962",
+                  "name": "Frame 7",
+                  "type": "FRAME",
+                  "width": 143,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:39963",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 143,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "General Practitioner",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2343:39964",
+              "name": "Component 32",
+              "type": "FRAME",
+              "width": 382,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "paddingLeft": 8,
+              "cornerRadius": 2,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:39965",
+                  "name": "Frame 6",
+                  "type": "FRAME",
+                  "width": 34,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:39966",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 34,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Type",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2343:39967",
+                  "name": "Frame 7",
+                  "type": "FRAME",
+                  "width": 176,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:39968",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 176,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Consulting appointment",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2343:39969",
+              "name": "Component 34",
+              "type": "FRAME",
+              "width": 382,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "paddingLeft": 8,
+              "cornerRadius": 2,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:39970",
+                  "name": "Frame 6",
+                  "type": "FRAME",
+                  "width": 73,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:39971",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 73,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Start Date",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2343:39972",
+                  "name": "Frame 7",
+                  "type": "FRAME",
+                  "width": 95,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:39973",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 95,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "08 June 2025",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2343:39974",
+              "name": "Component 36",
+              "type": "FRAME",
+              "width": 382,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "paddingLeft": 8,
+              "cornerRadius": 2,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:39975",
+                  "name": "Frame 6",
+                  "type": "FRAME",
+                  "width": 67,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:39976",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 67,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "End Date",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2343:39977",
+                  "name": "Frame 7",
+                  "type": "FRAME",
+                  "width": 95,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:39978",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 95,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "08 June 2025",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2343:39979",
+              "name": "Component 35",
+              "type": "FRAME",
+              "width": 382,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "paddingLeft": 8,
+              "cornerRadius": 2,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:39980",
+                  "name": "Frame 6",
+                  "type": "FRAME",
+                  "width": 74,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:39981",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 74,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Start Time",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2343:39982",
+                  "name": "Frame 7",
+                  "type": "FRAME",
+                  "width": 35,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:39983",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 35,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "01:56",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2343:39984",
+              "name": "Component 37",
+              "type": "FRAME",
+              "width": 382,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "paddingLeft": 8,
+              "cornerRadius": 2,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:39985",
+                  "name": "Frame 6",
+                  "type": "FRAME",
+                  "width": 66,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:39986",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 66,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "End time",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2343:39987",
+                  "name": "Frame 7",
+                  "type": "FRAME",
+                  "width": 35,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:39988",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 35,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "0256",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2343:39989",
+              "name": "Component 33",
+              "type": "FRAME",
+              "width": 382,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "paddingLeft": 8,
+              "cornerRadius": 2,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:39990",
+                  "name": "Frame 6",
+                  "type": "FRAME",
+                  "width": 124,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:39991",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 124,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Reminder (email)",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2343:39992",
+                  "name": "Frame 7",
+                  "type": "FRAME",
+                  "width": 126,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:39993",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 126,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "15 minutes before",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2343:39994",
+              "name": "Component 39",
+              "type": "FRAME",
+              "width": 382,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "paddingLeft": 8,
+              "cornerRadius": 2,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:39995",
+                  "name": "Frame 6",
+                  "type": "FRAME",
+                  "width": 46,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:39996",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 46,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Call ID",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2343:39997",
+                  "name": "Frame 7",
+                  "type": "FRAME",
+                  "width": 98,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:39998",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 98,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "2025XSF40101",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2343:39999",
+              "name": "Component 40",
+              "type": "FRAME",
+              "width": 382,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "paddingLeft": 8,
+              "cornerRadius": 2,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:40000",
+                  "name": "Frame 6",
+                  "type": "FRAME",
+                  "width": 63,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:40001",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 63,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Platform",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2343:40002",
+                  "name": "Frame 7",
+                  "type": "FRAME",
+                  "width": 91,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:40003",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 91,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Google Meet",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2343:40004",
+              "name": "Component 38",
+              "type": "FRAME",
+              "width": 382,
+              "height": 56,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 8,
+              "paddingTop": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "paddingLeft": 8,
+              "cornerRadius": 2,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:40005",
+                  "name": "Frame 6",
+                  "type": "FRAME",
+                  "width": 42,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:40006",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 42,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Notes",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2343:40007",
+                  "name": "Frame 7",
+                  "type": "FRAME",
+                  "width": 138,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2343:40008",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 138,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Wrote some details",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2343:40009",
+      "name": "Frame 191",
+      "type": "FRAME",
+      "width": 398,
+      "height": 104,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 8,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2343:40010",
+          "name": "Frame 1618873153",
+          "type": "FRAME",
+          "width": 398,
+          "height": 104,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "2343:40011",
+              "name": "Frame 190",
+              "type": "FRAME",
+              "width": 398,
+              "height": 48,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:40012",
+                  "name": "Frame 183",
+                  "type": "FRAME",
+                  "width": 398,
+                  "height": 48,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [
+                    {
+                      "action": {
+                        "type": "NODE",
+                        "destinationId": "280:4392",
+                        "navigation": "NAVIGATE",
+                        "transition": null,
+                        "resetVideoPosition": false
+                      },
+                      "actions": [
+                        {
+                          "type": "NODE",
+                          "destinationId": "280:4392",
+                          "navigation": "NAVIGATE",
+                          "transition": null,
+                          "resetVideoPosition": false
+                        }
+                      ],
+                      "trigger": {
+                        "type": "ON_CLICK"
+                      }
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "2343:40013",
+                      "name": "Button",
+                      "type": "INSTANCE",
+                      "width": 398,
+                      "height": 48,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 8,
+                      "paddingTop": 12,
+                      "paddingRight": 40,
+                      "paddingBottom": 12,
+                      "paddingLeft": 40,
+                      "cornerRadius": 8,
+                      "opacity": 1,
+                      "reactions": [
+                        {
+                          "action": {
+                            "type": "NODE",
+                            "destinationId": "17:321",
+                            "navigation": "CHANGE_TO",
+                            "transition": null,
+                            "resetVideoPosition": false
+                          },
+                          "actions": [
+                            {
+                              "type": "NODE",
+                              "destinationId": "17:321",
+                              "navigation": "CHANGE_TO",
+                              "transition": null,
+                              "resetVideoPosition": false
+                            }
+                          ],
+                          "trigger": {
+                            "type": "ON_HOVER"
+                          }
+                        }
+                      ],
+                      "children": [
+                        {
+                          "id": "I2343:40013;17:276",
+                          "name": "Button",
+                          "type": "TEXT",
+                          "width": 158,
+                          "height": 24,
+                          "opacity": 1,
+                          "characters": "Enter waiting room",
+                          "fontSize": 16,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2343:40014",
+              "name": "Frame 183",
+              "type": "FRAME",
+              "width": 398,
+              "height": 48,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "280:4392",
+                    "navigation": "NAVIGATE",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "280:4392",
+                      "navigation": "NAVIGATE",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_CLICK"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "2343:40015",
+                  "name": "Button",
+                  "type": "INSTANCE",
+                  "width": 398,
+                  "height": 48,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 12,
+                  "paddingRight": 40,
+                  "paddingBottom": 12,
+                  "paddingLeft": 40,
+                  "cornerRadius": 8,
+                  "opacity": 1,
+                  "reactions": [
+                    {
+                      "action": {
+                        "type": "NODE",
+                        "destinationId": "17:313",
+                        "navigation": "CHANGE_TO",
+                        "transition": null,
+                        "resetVideoPosition": false
+                      },
+                      "actions": [
+                        {
+                          "type": "NODE",
+                          "destinationId": "17:313",
+                          "navigation": "CHANGE_TO",
+                          "transition": null,
+                          "resetVideoPosition": false
+                        }
+                      ],
+                      "trigger": {
+                        "type": "ON_HOVER"
+                      }
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "I2343:40015;17:164",
+                      "name": "Button",
+                      "type": "TEXT",
+                      "width": 168,
+                      "height": 24,
+                      "opacity": 1,
+                      "characters": "Cancel appointment",
+                      "fontSize": 16,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

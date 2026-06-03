@@ -1,0 +1,1780 @@
+{
+  "id": "957:5786",
+  "name": "Color components",
+  "type": "SECTION",
+  "width": 3249,
+  "height": 2819,
+  "children": [
+    {
+      "id": "11:2",
+      "name": "Section 1",
+      "type": "SECTION",
+      "width": 435,
+      "height": 257,
+      "children": [
+        {
+          "id": "10:104",
+          "name": "Color",
+          "type": "FRAME",
+          "width": 368,
+          "height": 81,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 28,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "10:105",
+              "name": "Blue/04",
+              "type": "FRAME",
+              "width": 71,
+              "height": 81,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "10:101",
+                  "name": "Blue/04",
+                  "type": "RECTANGLE",
+                  "width": 71,
+                  "height": 81,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "10:106",
+              "name": "Blue/03",
+              "type": "FRAME",
+              "width": 71,
+              "height": 81,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "10:100",
+                  "name": "Blue/03",
+                  "type": "RECTANGLE",
+                  "width": 71,
+                  "height": 81,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "10:107",
+              "name": "Blue/02",
+              "type": "FRAME",
+              "width": 71,
+              "height": 81,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "10:99",
+                  "name": "Blue/02",
+                  "type": "RECTANGLE",
+                  "width": 71,
+                  "height": 81,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "10:108",
+              "name": "Blue/01",
+              "type": "FRAME",
+              "width": 71,
+              "height": 81,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "10:98",
+                  "name": "Blue/01",
+                  "type": "RECTANGLE",
+                  "width": 71,
+                  "height": 81,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "55:223",
+      "name": "Frame 11",
+      "type": "FRAME",
+      "width": 1011,
+      "height": 500,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "55:220",
+          "name": "carenet/wine/01",
+          "type": "FRAME",
+          "width": 1011,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 899,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "55:221",
+              "name": "#f9ccdc",
+              "type": "TEXT",
+              "width": 57,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#f9ccdc",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "55:222",
+              "name": "10%",
+              "type": "TEXT",
+              "width": 23,
+              "height": 12,
+              "opacity": 1,
+              "characters": "10%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "55:212",
+          "name": "carenet/wine/02",
+          "type": "FRAME",
+          "width": 1011,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 899,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "55:213",
+              "name": "#f4aac4",
+              "type": "TEXT",
+              "width": 55,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#f4aac4",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "55:214",
+              "name": "20%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "20%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "55:204",
+          "name": "carenet/wine/03",
+          "type": "FRAME",
+          "width": 1011,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 902,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "55:205",
+              "name": "#ef80a7",
+              "type": "TEXT",
+              "width": 52,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#ef80a7",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "55:206",
+              "name": "30%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "30%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "55:196",
+          "name": "carenet/wine/04",
+          "type": "FRAME",
+          "width": 1011,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 901,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "55:197",
+              "name": "#ea5689",
+              "type": "TEXT",
+              "width": 53,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#ea5689",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "55:198",
+              "name": "40%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "40%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "55:188",
+          "name": "carenet/wine/05",
+          "type": "FRAME",
+          "width": 1011,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 900,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "55:189",
+              "name": "#e42b6c",
+              "type": "TEXT",
+              "width": 54,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#e42b6c",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "55:190",
+              "name": "50%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "50%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "55:180",
+          "name": "carenet/wine/06",
+          "type": "FRAME",
+          "width": 1011,
+          "height": 100,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 896,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "55:181",
+              "name": "#df014e",
+              "type": "TEXT",
+              "width": 52,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#df014e",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "55:182",
+              "name": "Base",
+              "type": "TEXT",
+              "width": 31,
+              "height": 12,
+              "opacity": 1,
+              "characters": "Base",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "55:184",
+          "name": "carenet/wine/07",
+          "type": "FRAME",
+          "width": 1011,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 904,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "55:185",
+              "name": "#ba0141",
+              "type": "TEXT",
+              "width": 50,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#ba0141",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "55:186",
+              "name": "60%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "60%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "55:192",
+          "name": "carenet/wine/08",
+          "type": "FRAME",
+          "width": 1011,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 904,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "55:193",
+              "name": "#950134",
+              "type": "TEXT",
+              "width": 51,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#950134",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "55:194",
+              "name": "70%",
+              "type": "TEXT",
+              "width": 24,
+              "height": 12,
+              "opacity": 1,
+              "characters": "70%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "55:200",
+          "name": "carenet/wine/09",
+          "type": "FRAME",
+          "width": 1011,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 905,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "55:201",
+              "name": "#700127",
+              "type": "TEXT",
+              "width": 49,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#700127",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "55:202",
+              "name": "80%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "80%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "55:208",
+          "name": "carenet/wine/10",
+          "type": "FRAME",
+          "width": 1011,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 901,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "55:209",
+              "name": "#4a001a",
+              "type": "TEXT",
+              "width": 53,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#4a001a",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "55:210",
+              "name": "90%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "90%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "55:216",
+          "name": "carenet/wine/11",
+          "type": "FRAME",
+          "width": 1011,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 896,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "55:217",
+              "name": "#2d0010",
+              "type": "TEXT",
+              "width": 52,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#2d0010",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "55:218",
+              "name": "100%",
+              "type": "TEXT",
+              "width": 31,
+              "height": 12,
+              "opacity": 1,
+              "characters": "100%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "78:174",
+      "name": "Frame 16",
+      "type": "FRAME",
+      "width": 455,
+      "height": 240,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "78:147",
+          "name": "White/01",
+          "type": "FRAME",
+          "width": 455,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 347,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "78:148",
+              "name": "#fefefe",
+              "type": "TEXT",
+              "width": 51,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#fefefe",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "78:149",
+              "name": "40%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "40%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "78:135",
+          "name": "White/02",
+          "type": "FRAME",
+          "width": 455,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 341,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "78:136",
+              "name": "#d4d4d4",
+              "type": "TEXT",
+              "width": 57,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#d4d4d4",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "78:137",
+              "name": "60%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "60%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "78:143",
+          "name": "White/03",
+          "type": "FRAME",
+          "width": 455,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 344,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "78:144",
+              "name": "#a9a9a9",
+              "type": "TEXT",
+              "width": 55,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#a9a9a9",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "78:145",
+              "name": "70%",
+              "type": "TEXT",
+              "width": 24,
+              "height": 12,
+              "opacity": 1,
+              "characters": "70%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "78:151",
+          "name": "White/04",
+          "type": "FRAME",
+          "width": 455,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 348,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "78:152",
+              "name": "#7f7f7f",
+              "type": "TEXT",
+              "width": 50,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#7f7f7f",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "78:153",
+              "name": "80%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "80%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "78:159",
+          "name": "White/05",
+          "type": "FRAME",
+          "width": 455,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 346,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "78:160",
+              "name": "#555555",
+              "type": "TEXT",
+              "width": 52,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#555555",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "78:161",
+              "name": "90%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "90%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "78:167",
+          "name": "White/06",
+          "type": "FRAME",
+          "width": 455,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 338,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "78:168",
+              "name": "#333333",
+              "type": "TEXT",
+              "width": 54,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#333333",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "78:169",
+              "name": "100%",
+              "type": "TEXT",
+              "width": 31,
+              "height": 12,
+              "opacity": 1,
+              "characters": "100%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "264:97",
+      "name": "Frame 128",
+      "type": "FRAME",
+      "width": 100,
+      "height": 446,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "264:94",
+          "name": "CArenet mobile/primary/blue/01",
+          "type": "FRAME",
+          "width": 100,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:95",
+              "name": "#ccdbef",
+              "type": "TEXT",
+              "width": 56,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#ccdbef",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:96",
+              "name": "10%",
+              "type": "TEXT",
+              "width": 23,
+              "height": 12,
+              "opacity": 1,
+              "characters": "10%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "264:86",
+          "name": "CArenet mobile/primary/blue/02",
+          "type": "FRAME",
+          "width": 100,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:87",
+              "name": "#aac3e4",
+              "type": "TEXT",
+              "width": 55,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#aac3e4",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:88",
+              "name": "20%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "20%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "264:78",
+          "name": "CArenet mobile/primary/blue/03",
+          "type": "FRAME",
+          "width": 100,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:79",
+              "name": "#80a5d6",
+              "type": "TEXT",
+              "width": 54,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#80a5d6",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:80",
+              "name": "30%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "30%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "264:70",
+          "name": "CArenet mobile/primary/blue/04",
+          "type": "FRAME",
+          "width": 100,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:71",
+              "name": "#5586c8",
+              "type": "TEXT",
+              "width": 54,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#5586c8",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:72",
+              "name": "40%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "40%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "264:62",
+          "name": "CArenet mobile/primary/blue/05",
+          "type": "FRAME",
+          "width": 100,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:63",
+              "name": "#2a68bb",
+              "type": "TEXT",
+              "width": 54,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#2a68bb",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:64",
+              "name": "50%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "50%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "264:54",
+          "name": "CArenet mobile/primary/blue/06",
+          "type": "FRAME",
+          "width": 100,
+          "height": 46,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:55",
+              "name": "#004aad",
+              "type": "TEXT",
+              "width": 56,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#004aad",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:56",
+              "name": "Base",
+              "type": "TEXT",
+              "width": 31,
+              "height": 12,
+              "opacity": 1,
+              "characters": "Base",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "264:58",
+          "name": "CArenet mobile/primary/blue/07",
+          "type": "FRAME",
+          "width": 100,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:59",
+              "name": "#003e90",
+              "type": "TEXT",
+              "width": 53,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#003e90",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:60",
+              "name": "60%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "60%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "264:66",
+          "name": "CArenet mobile/primary/blue/08",
+          "type": "FRAME",
+          "width": 100,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:67",
+              "name": "#003173",
+              "type": "TEXT",
+              "width": 51,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#003173",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:68",
+              "name": "70%",
+              "type": "TEXT",
+              "width": 24,
+              "height": 12,
+              "opacity": 1,
+              "characters": "70%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "264:74",
+          "name": "CArenet mobile/primary/blue/09",
+          "type": "FRAME",
+          "width": 100,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:75",
+              "name": "#002557",
+              "type": "TEXT",
+              "width": 52,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#002557",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:76",
+              "name": "80%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "80%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "264:82",
+          "name": "CArenet mobile/primary/blue/10",
+          "type": "FRAME",
+          "width": 100,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:83",
+              "name": "#00193a",
+              "type": "TEXT",
+              "width": 52,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#00193a",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:84",
+              "name": "90%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "90%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "264:90",
+          "name": "CArenet mobile/primary/blue/11",
+          "type": "FRAME",
+          "width": 100,
+          "height": 40,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:91",
+              "name": "#000f23",
+              "type": "TEXT",
+              "width": 53,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#000f23",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:92",
+              "name": "100%",
+              "type": "TEXT",
+              "width": 31,
+              "height": 12,
+              "opacity": 1,
+              "characters": "100%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "264:143",
+      "name": "Frame 129",
+      "type": "FRAME",
+      "width": 100,
+      "height": 446,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "264:140",
+          "name": "Carenet mobile /primary/red/01",
+          "type": "FRAME",
+          "width": 100,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:141",
+              "name": "#ffd6d6",
+              "type": "TEXT",
+              "width": 54,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#ffd6d6",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:142",
+              "name": "10%",
+              "type": "TEXT",
+              "width": 23,
+              "height": 12,
+              "opacity": 1,
+              "characters": "10%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "264:132",
+          "name": "Carenet mobile /primary/red/02",
+          "type": "FRAME",
+          "width": 100,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:133",
+              "name": "#ffbaba",
+              "type": "TEXT",
+              "width": 54,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#ffbaba",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:134",
+              "name": "20%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "20%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "264:124",
+          "name": "Carenet mobile /primary/red/03",
+          "type": "FRAME",
+          "width": 100,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:125",
+              "name": "#ff9898",
+              "type": "TEXT",
+              "width": 52,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#ff9898",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:126",
+              "name": "30%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "30%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "264:116",
+          "name": "Carenet mobile /primary/red/04",
+          "type": "FRAME",
+          "width": 100,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:117",
+              "name": "#ff7676",
+              "type": "TEXT",
+              "width": 50,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#ff7676",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:118",
+              "name": "40%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "40%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "264:108",
+          "name": "Carenet mobile /primary/red/05",
+          "type": "FRAME",
+          "width": 100,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:109",
+              "name": "#ff5353",
+              "type": "TEXT",
+              "width": 52,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#ff5353",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:110",
+              "name": "50%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "50%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "264:100",
+          "name": "Carenet mobile /primary/red/06",
+          "type": "FRAME",
+          "width": 100,
+          "height": 46,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:101",
+              "name": "#ff3131",
+              "type": "TEXT",
+              "width": 49,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#ff3131",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:102",
+              "name": "Base",
+              "type": "TEXT",
+              "width": 31,
+              "height": 12,
+              "opacity": 1,
+              "characters": "Base",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "264:104",
+          "name": "Carenet mobile /primary/red/07",
+          "type": "FRAME",
+          "width": 100,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:105",
+              "name": "#d52929",
+              "type": "TEXT",
+              "width": 54,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#d52929",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:106",
+              "name": "60%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "60%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "264:112",
+          "name": "Carenet mobile /primary/red/08",
+          "type": "FRAME",
+          "width": 100,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:113",
+              "name": "#aa2121",
+              "type": "TEXT",
+              "width": 50,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#aa2121",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:114",
+              "name": "70%",
+              "type": "TEXT",
+              "width": 24,
+              "height": 12,
+              "opacity": 1,
+              "characters": "70%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "264:120",
+          "name": "Carenet mobile /primary/red/09",
+          "type": "FRAME",
+          "width": 100,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:121",
+              "name": "#801919",
+              "type": "TEXT",
+              "width": 49,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#801919",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:122",
+              "name": "80%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "80%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "264:128",
+          "name": "Carenet mobile /primary/red/10",
+          "type": "FRAME",
+          "width": 100,
+          "height": 40,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:129",
+              "name": "#551010",
+              "type": "TEXT",
+              "width": 49,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#551010",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:130",
+              "name": "90%",
+              "type": "TEXT",
+              "width": 25,
+              "height": 12,
+              "opacity": 1,
+              "characters": "90%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "264:136",
+          "name": "Carenet mobile /primary/red/11",
+          "type": "FRAME",
+          "width": 100,
+          "height": 40,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 0,
+          "paddingTop": 14,
+          "paddingRight": 16,
+          "paddingBottom": 14,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "264:137",
+              "name": "#330a0a",
+              "type": "TEXT",
+              "width": 55,
+              "height": 12,
+              "opacity": 1,
+              "characters": "#330a0a",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "264:138",
+              "name": "100%",
+              "type": "TEXT",
+              "width": 31,
+              "height": 12,
+              "opacity": 1,
+              "characters": "100%",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,648 @@
+{
+  "id": "2936:27654",
+  "name": "inputfield",
+  "type": "FRAME",
+  "width": 642,
+  "height": 661,
+  "layoutMode": "VERTICAL",
+  "itemSpacing": 10,
+  "paddingTop": 40,
+  "paddingRight": 40,
+  "paddingBottom": 40,
+  "paddingLeft": 40,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "2936:27655",
+      "name": "Input Component",
+      "type": "FRAME",
+      "width": 563,
+      "height": 586,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 20,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2936:27656",
+          "name": "Badge",
+          "type": "INSTANCE",
+          "width": 66,
+          "height": 20,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 2,
+          "paddingRight": 10,
+          "paddingBottom": 2,
+          "paddingLeft": 10,
+          "cornerRadius": 9999,
+          "opacity": 1,
+          "componentProperties": {
+            "Label#381:7": {
+              "type": "TEXT",
+              "value": "❖ Input"
+            },
+            "Style": {
+              "value": "Default",
+              "type": "VARIANT",
+              "boundVariables": {}
+            },
+            "Variant": {
+              "value": "Outline",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "Style": "Default",
+            "Variant": "Outline"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2936:27656;26:61",
+              "name": "Badge",
+              "type": "TEXT",
+              "width": 46,
+              "height": 16,
+              "opacity": 1,
+              "characters": "❖ Input",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "2936:27657",
+          "name": "Input",
+          "type": "COMPONENT_SET",
+          "width": 563,
+          "height": 546,
+          "layoutMode": "NONE",
+          "itemSpacing": 20,
+          "paddingTop": 20,
+          "paddingRight": 20,
+          "paddingBottom": 20,
+          "paddingLeft": 20,
+          "cornerRadius": 5,
+          "opacity": 1,
+          "children": [
+            {
+              "id": "2936:27658",
+              "name": "Style=New York, Type=File, State=Disabled",
+              "type": "COMPONENT",
+              "width": 251,
+              "height": 36,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 4,
+              "paddingRight": 12,
+              "paddingBottom": 4,
+              "paddingLeft": 12,
+              "cornerRadius": 6,
+              "opacity": 0.5,
+              "variantProperties": {
+                "Style": "New York",
+                "Type": "File",
+                "State": "Disabled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27659",
+                  "name": "Button",
+                  "type": "FRAME",
+                  "width": 95,
+                  "height": 20,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 8,
+                  "paddingBottom": 0,
+                  "paddingLeft": 8,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27660",
+                      "name": "Choose File",
+                      "type": "TEXT",
+                      "width": 79,
+                      "height": 20,
+                      "opacity": 1,
+                      "characters": "Choose File",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:27661",
+                  "name": "Placeholder",
+                  "type": "TEXT",
+                  "width": 79,
+                  "height": 17,
+                  "opacity": 1,
+                  "characters": "Placeholder",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27662",
+              "name": "Style=New York, Type=File, State=Default",
+              "type": "COMPONENT",
+              "width": 251,
+              "height": 36,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 4,
+              "paddingRight": 12,
+              "paddingBottom": 4,
+              "paddingLeft": 12,
+              "cornerRadius": 6,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "New York",
+                "Type": "File",
+                "State": "Default"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27663",
+                  "name": "Button",
+                  "type": "FRAME",
+                  "width": 95,
+                  "height": 20,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 8,
+                  "paddingBottom": 0,
+                  "paddingLeft": 8,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27664",
+                      "name": "Choose File",
+                      "type": "TEXT",
+                      "width": 79,
+                      "height": 20,
+                      "opacity": 1,
+                      "characters": "Choose File",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:27665",
+                  "name": "Placeholder",
+                  "type": "TEXT",
+                  "width": 79,
+                  "height": 17,
+                  "opacity": 1,
+                  "characters": "Placeholder",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27666",
+              "name": "Style=New York, Type=Text, State=Filled",
+              "type": "COMPONENT",
+              "width": 251,
+              "height": 36,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 4,
+              "paddingRight": 12,
+              "paddingBottom": 4,
+              "paddingLeft": 12,
+              "cornerRadius": 6,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "New York",
+                "Type": "Text",
+                "State": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27667",
+                  "name": "Placeholder",
+                  "type": "TEXT",
+                  "width": 227,
+                  "height": 17,
+                  "opacity": 1,
+                  "characters": "Placeholder",
+                  "fontSize": 14,
+                  "reactions": []
+                },
+                {
+                  "id": "2936:27668",
+                  "name": "Value",
+                  "type": "TEXT",
+                  "width": 26,
+                  "height": 20,
+                  "opacity": 1,
+                  "characters": "text",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27669",
+              "name": "Style=New York, Type=Text, State=Disabled",
+              "type": "COMPONENT",
+              "width": 251,
+              "height": 36,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 4,
+              "paddingRight": 12,
+              "paddingBottom": 4,
+              "paddingLeft": 12,
+              "cornerRadius": 6,
+              "opacity": 0.5,
+              "variantProperties": {
+                "Style": "New York",
+                "Type": "Text",
+                "State": "Disabled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27670",
+                  "name": "Placeholder",
+                  "type": "TEXT",
+                  "width": 227,
+                  "height": 17,
+                  "opacity": 1,
+                  "characters": "Placeholder",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27671",
+              "name": "Style=New York, Type=Text, State=Focus Visible",
+              "type": "COMPONENT",
+              "width": 251,
+              "height": 36,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 4,
+              "paddingRight": 12,
+              "paddingBottom": 4,
+              "paddingLeft": 12,
+              "cornerRadius": 6,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "New York",
+                "Type": "Text",
+                "State": "Focus Visible"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27672",
+                  "name": "Placeholder",
+                  "type": "TEXT",
+                  "width": 227,
+                  "height": 17,
+                  "opacity": 1,
+                  "characters": "Placeholder",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27673",
+              "name": "Style=New York, Type=Text, State=Default",
+              "type": "COMPONENT",
+              "width": 251,
+              "height": 36,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 4,
+              "paddingRight": 12,
+              "paddingBottom": 4,
+              "paddingLeft": 12,
+              "cornerRadius": 6,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "New York",
+                "Type": "Text",
+                "State": "Default"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27674",
+                  "name": "Placeholder",
+                  "type": "TEXT",
+                  "width": 227,
+                  "height": 17,
+                  "opacity": 1,
+                  "characters": "Placeholder",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27675",
+              "name": "Style=Default, Type=File, State=Disabled",
+              "type": "COMPONENT",
+              "width": 251,
+              "height": 40,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 8,
+              "paddingRight": 12,
+              "paddingBottom": 8,
+              "paddingLeft": 12,
+              "cornerRadius": 6,
+              "opacity": 0.5,
+              "variantProperties": {
+                "Style": "Default",
+                "Type": "File",
+                "State": "Disabled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27676",
+                  "name": "Button",
+                  "type": "FRAME",
+                  "width": 95,
+                  "height": 20,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 8,
+                  "paddingBottom": 0,
+                  "paddingLeft": 8,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27677",
+                      "name": "Choose File",
+                      "type": "TEXT",
+                      "width": 79,
+                      "height": 20,
+                      "opacity": 1,
+                      "characters": "Choose File",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:27678",
+                  "name": "Placeholder",
+                  "type": "TEXT",
+                  "width": 79,
+                  "height": 17,
+                  "opacity": 1,
+                  "characters": "Placeholder",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27679",
+              "name": "Style=Default, Type=File, State=Default",
+              "type": "COMPONENT",
+              "width": 251,
+              "height": 40,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 8,
+              "paddingRight": 12,
+              "paddingBottom": 8,
+              "paddingLeft": 12,
+              "cornerRadius": 6,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "Default",
+                "Type": "File",
+                "State": "Default"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27680",
+                  "name": "Button",
+                  "type": "FRAME",
+                  "width": 95,
+                  "height": 17,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 8,
+                  "paddingBottom": 0,
+                  "paddingLeft": 8,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27681",
+                      "name": "Choose File",
+                      "type": "TEXT",
+                      "width": 79,
+                      "height": 17,
+                      "opacity": 1,
+                      "characters": "Choose File",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:27682",
+                  "name": "Placeholder",
+                  "type": "TEXT",
+                  "width": 79,
+                  "height": 17,
+                  "opacity": 1,
+                  "characters": "Placeholder",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27683",
+              "name": "Style=Default, Type=Text, State=Filled",
+              "type": "COMPONENT",
+              "width": 251,
+              "height": 40,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 8,
+              "paddingRight": 12,
+              "paddingBottom": 8,
+              "paddingLeft": 12,
+              "cornerRadius": 6,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "Default",
+                "Type": "Text",
+                "State": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27684",
+                  "name": "Value",
+                  "type": "TEXT",
+                  "width": 26,
+                  "height": 20,
+                  "opacity": 1,
+                  "characters": "text",
+                  "fontSize": 14,
+                  "reactions": []
+                },
+                {
+                  "id": "2936:27685",
+                  "name": "Placeholder",
+                  "type": "TEXT",
+                  "width": 227,
+                  "height": 17,
+                  "opacity": 1,
+                  "characters": "Placeholder",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27686",
+              "name": "Style=Default, Type=Text, State=Disabled",
+              "type": "COMPONENT",
+              "width": 251,
+              "height": 40,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 8,
+              "paddingRight": 12,
+              "paddingBottom": 8,
+              "paddingLeft": 12,
+              "cornerRadius": 6,
+              "opacity": 0.5,
+              "variantProperties": {
+                "Style": "Default",
+                "Type": "Text",
+                "State": "Disabled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27687",
+                  "name": "Placeholder",
+                  "type": "TEXT",
+                  "width": 227,
+                  "height": 17,
+                  "opacity": 1,
+                  "characters": "Placeholder",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27688",
+              "name": "Style=Default, Type=Text, State=Focus Visible",
+              "type": "COMPONENT",
+              "width": 251,
+              "height": 40,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 8,
+              "paddingRight": 12,
+              "paddingBottom": 8,
+              "paddingLeft": 12,
+              "cornerRadius": 6,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "Default",
+                "Type": "Text",
+                "State": "Focus Visible"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27689",
+                  "name": "Placeholder",
+                  "type": "TEXT",
+                  "width": 227,
+                  "height": 17,
+                  "opacity": 1,
+                  "characters": "Placeholder",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27690",
+              "name": "Style=Default, Type=Text, State=Default",
+              "type": "COMPONENT",
+              "width": 251,
+              "height": 40,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 8,
+              "paddingRight": 12,
+              "paddingBottom": 8,
+              "paddingLeft": 12,
+              "cornerRadius": 6,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "Default",
+                "Type": "Text",
+                "State": "Default"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27691",
+                  "name": "Placeholder",
+                  "type": "TEXT",
+                  "width": 227,
+                  "height": 17,
+                  "opacity": 1,
+                  "characters": "Placeholder",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "id": "1782:7083",
+  "name": "Frame 1376154044",
+  "type": "FRAME",
+  "width": 712,
+  "height": 240,
+  "layoutMode": "HORIZONTAL",
+  "itemSpacing": 8,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "1782:7084",
+      "name": "Cards",
+      "type": "INSTANCE",
+      "width": 394.6666564941406,
+      "height": 240,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 8,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Card 2",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Property 2": {
+          "value": "Main",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Card 2",
+        "Property 2": "Main"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "1544:6664",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "1544:6664",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I1782:7084;1544:6659",
+          "name": "Header",
+          "type": "FRAME",
+          "width": 394.6666564941406,
+          "height": 106,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 4,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 16,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I1782:7084;1544:6660",
+              "name": "Frame 1376154034",
+              "type": "FRAME",
+              "width": 118,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 4,
+              "paddingRight": 4,
+              "paddingBottom": 4,
+              "paddingLeft": 16,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1782:7084;1544:6661",
+                  "name": "TOLANI DUROJAYE",
+                  "type": "TEXT",
+                  "width": 98,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "LAGBAJA TEMEDU",
+                  "fontSize": 10,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "I1782:7084;1544:6662",
+              "name": "Unbelievably excellent service!",
+              "type": "TEXT",
+              "width": 362.6666564941406,
+              "height": 24,
+              "opacity": 1,
+              "characters": "Excellent Services",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "I1782:7084;1544:6663",
+              "name": "The services are unbelievably excellent. I strongly recommend this platform",
+              "type": "TEXT",
+              "width": 362.6666564941406,
+              "height": 32,
+              "opacity": 1,
+              "characters": "I love the services. Fast, quality and cool. Highly recommend it for everyone!",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1782:7085",
+      "name": "Cards",
+      "type": "INSTANCE",
+      "width": 394.66668701171875,
+      "height": 240,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 8,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Card 2",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Property 2": {
+          "value": "Main",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Card 2",
+        "Property 2": "Main"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "1544:6664",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "1544:6664",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I1782:7085;1544:6659",
+          "name": "Header",
+          "type": "FRAME",
+          "width": 394.66668701171875,
+          "height": 106,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 4,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 16,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I1782:7085;1544:6660",
+              "name": "Frame 1376154034",
+              "type": "FRAME",
+              "width": 125,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 4,
+              "paddingRight": 4,
+              "paddingBottom": 4,
+              "paddingLeft": 16,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1782:7085;1544:6661",
+                  "name": "TOLANI DUROJAYE",
+                  "type": "TEXT",
+                  "width": 105,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "CLAUDIA JANE DOE",
+                  "fontSize": 10,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "I1782:7085;1544:6662",
+              "name": "Unbelievably excellent service!",
+              "type": "TEXT",
+              "width": 362.66668701171875,
+              "height": 24,
+              "opacity": 1,
+              "characters": "At long last, a place to network",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "I1782:7085;1544:6663",
+              "name": "The services are unbelievably excellent. I strongly recommend this platform",
+              "type": "TEXT",
+              "width": 362.66668701171875,
+              "height": 32,
+              "opacity": 1,
+              "characters": "Finally, I find a place to network with people in my field, share ideas and get to help real people virtually!",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1782:7086",
+      "name": "Cards",
+      "type": "INSTANCE",
+      "width": 394.66668701171875,
+      "height": 240,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 8,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Card 2",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Property 2": {
+          "value": "Main",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Card 2",
+        "Property 2": "Main"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "1544:6664",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "1544:6664",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I1782:7086;1544:6659",
+          "name": "Header",
+          "type": "FRAME",
+          "width": 394.66668701171875,
+          "height": 106,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 4,
+          "paddingTop": 16,
+          "paddingRight": 16,
+          "paddingBottom": 16,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I1782:7086;1544:6660",
+              "name": "Frame 1376154034",
+              "type": "FRAME",
+              "width": 110,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 4,
+              "paddingRight": 4,
+              "paddingBottom": 4,
+              "paddingLeft": 16,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1782:7086;1544:6661",
+                  "name": "TOLANI DUROJAYE",
+                  "type": "TEXT",
+                  "width": 90,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "FATIMA FU KHYU",
+                  "fontSize": 10,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "I1782:7086;1544:6662",
+              "name": "Unbelievably excellent service!",
+              "type": "TEXT",
+              "width": 362.66668701171875,
+              "height": 24,
+              "opacity": 1,
+              "characters": "A place for health concious people",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "I1782:7086;1544:6663",
+              "name": "The services are unbelievably excellent. I strongly recommend this platform",
+              "type": "TEXT",
+              "width": 362.66668701171875,
+              "height": 32,
+              "opacity": 1,
+              "characters": "Download the app and enjoy everything it has to offer. I and my husband are always on here. Enjoy it!",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

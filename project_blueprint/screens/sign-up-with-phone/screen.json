@@ -1,0 +1,709 @@
+{
+  "id": "470:6508",
+  "name": "Sign up with phone",
+  "type": "FRAME",
+  "width": 430,
+  "height": 932,
+  "layoutMode": "NONE",
+  "itemSpacing": 0,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "470:6509",
+      "name": "Status bar",
+      "type": "INSTANCE",
+      "width": 430,
+      "height": 40,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 16,
+      "paddingBottom": 8,
+      "paddingLeft": 16,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "dark",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "dark"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I470:6509;274:2941",
+          "name": "Frame 162",
+          "type": "FRAME",
+          "width": 30,
+          "height": 24,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I470:6509;274:2939",
+              "name": "9:41",
+              "type": "TEXT",
+              "width": 30,
+              "height": 24,
+              "opacity": 1,
+              "characters": "9:41",
+              "fontSize": 16,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "I470:6509;274:2948",
+          "name": "Frame 166",
+          "type": "FRAME",
+          "width": 98,
+          "height": 24,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I470:6509;275:3131",
+              "name": "Frame 168",
+              "type": "FRAME",
+              "width": 30,
+              "height": 16,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I470:6509;275:3132",
+                  "name": "Data Bar Vertical",
+                  "type": "INSTANCE",
+                  "width": 16,
+                  "height": 16,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Size": {
+                      "value": "16",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Filled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Size": "16",
+                    "Theme": "Filled"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I470:6509;275:3132;275:3099",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 11,
+                      "height": 12,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I470:6509;275:3125",
+              "name": "Frame 167",
+              "type": "FRAME",
+              "width": 30,
+              "height": 20,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I470:6509;275:3126",
+                  "name": "WiFi",
+                  "type": "INSTANCE",
+                  "width": 20,
+                  "height": 20,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "State": {
+                      "value": "1",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Size": {
+                      "value": "20",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Filled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "State": "1",
+                    "Size": "20",
+                    "Theme": "Filled"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I470:6509;275:3126;275:3085",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 15.875829696655273,
+                      "height": 11.21227741241455,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I470:6509;274:2950",
+              "name": "Frame 166",
+              "type": "FRAME",
+              "width": 30,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I470:6509;274:2956",
+                  "name": "Battery",
+                  "type": "INSTANCE",
+                  "width": 24,
+                  "height": 24,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "State": {
+                      "value": "10",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Size": {
+                      "value": "24",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Regular",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "State": "10",
+                    "Size": "24",
+                    "Theme": "Regular"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I470:6509;274:2956;274:2961",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 20.000648498535156,
+                      "height": 12,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "470:6510",
+      "name": "Frame 184",
+      "type": "FRAME",
+      "width": 383,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "470:6511",
+          "name": "Rectangle 49",
+          "type": "RECTANGLE",
+          "width": 200,
+          "height": 8,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "470:6512",
+      "name": "ooui:previous-ltr",
+      "type": "FRAME",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "NONE",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "470:6513",
+          "name": "Vector",
+          "type": "VECTOR",
+          "width": 12.479999542236328,
+          "height": 21.60000228881836,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "470:6514",
+      "name": "Join Meeting",
+      "type": "TEXT",
+      "width": 110,
+      "height": 24,
+      "opacity": 1,
+      "characters": "Join Meeting",
+      "fontSize": 16,
+      "reactions": []
+    },
+    {
+      "id": "470:6515",
+      "name": "Join Meeting",
+      "type": "TEXT",
+      "width": 123,
+      "height": 24,
+      "opacity": 1,
+      "characters": "Join Meeting",
+      "fontSize": 18,
+      "reactions": []
+    },
+    {
+      "id": "470:6516",
+      "name": "Safe and secure video & audio conference",
+      "type": "TEXT",
+      "width": 297,
+      "height": 16,
+      "opacity": 1,
+      "characters": "Safe and secure video & audio conference",
+      "fontSize": 14,
+      "reactions": []
+    },
+    {
+      "id": "470:6517",
+      "name": "Frame 389",
+      "type": "FRAME",
+      "width": 414,
+      "height": 76,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 12,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "470:6518",
+          "name": "Meeting ID",
+          "type": "TEXT",
+          "width": 414,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Meeting ID",
+          "fontSize": 12,
+          "reactions": []
+        },
+        {
+          "id": "470:6519",
+          "name": "Text field",
+          "type": "INSTANCE",
+          "width": 414,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 8,
+          "paddingRight": 8,
+          "paddingBottom": 8,
+          "paddingLeft": 8,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "componentProperties": {
+            "Property 1": {
+              "value": "Light",
+              "type": "VARIANT",
+              "boundVariables": {}
+            },
+            "Property 2": {
+              "value": "Label only",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "Property 1": "Light",
+            "Property 2": "Label only"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "I470:6519;246:1204",
+              "name": "Search",
+              "type": "TEXT",
+              "width": 127,
+              "height": 16,
+              "opacity": 1,
+              "characters": "Enter meeting ID)",
+              "fontSize": 14,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "470:6603",
+      "name": "Frame 401",
+      "type": "FRAME",
+      "width": 414,
+      "height": 48,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 46,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "470:6561",
+          "name": "Frame 398",
+          "type": "FRAME",
+          "width": 184,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 8,
+          "paddingRight": 8,
+          "paddingBottom": 8,
+          "paddingLeft": 8,
+          "cornerRadius": 16,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "470:6562",
+              "name": "CANCEL",
+              "type": "TEXT",
+              "width": 60,
+              "height": 16,
+              "opacity": 1,
+              "characters": "CANCEL",
+              "fontSize": 14,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "470:6563",
+          "name": "Frame 399",
+          "type": "FRAME",
+          "width": 184,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 8,
+          "paddingRight": 8,
+          "paddingBottom": 8,
+          "paddingLeft": 8,
+          "cornerRadius": 16,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "470:6564",
+              "name": "START MEETING",
+              "type": "TEXT",
+              "width": 116,
+              "height": 16,
+              "opacity": 1,
+              "characters": "START MEETING",
+              "fontSize": 14,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "470:6590",
+      "name": "Frame 400",
+      "type": "FRAME",
+      "width": 239,
+      "height": 104,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 16,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "470:6591",
+          "name": "Start with? ( Select Video or Audio call)",
+          "type": "TEXT",
+          "width": 239,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Start with? ( Select Video or Audio call)",
+          "fontSize": 12,
+          "reactions": []
+        },
+        {
+          "id": "470:6592",
+          "name": "Frame 397",
+          "type": "FRAME",
+          "width": 120,
+          "height": 72,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 24,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "470:6593",
+              "name": "Frame 395",
+              "type": "FRAME",
+              "width": 48,
+              "height": 72,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "470:6594",
+                  "name": "mdi:video",
+                  "type": "FRAME",
+                  "width": 48,
+                  "height": 48,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 6,
+                  "paddingRight": 4,
+                  "paddingBottom": 6,
+                  "paddingLeft": 4,
+                  "cornerRadius": 16,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "470:6595",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 21,
+                      "height": 14.000000953674316,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "470:6596",
+                  "name": "Video",
+                  "type": "TEXT",
+                  "width": 48,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Video",
+                  "fontSize": 12,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "470:6597",
+              "name": "Frame 396",
+              "type": "FRAME",
+              "width": 48,
+              "height": 72,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "470:6598",
+                  "name": "mdi:video",
+                  "type": "FRAME",
+                  "width": 48,
+                  "height": 48,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 6,
+                  "paddingRight": 4,
+                  "paddingBottom": 6,
+                  "paddingLeft": 4,
+                  "cornerRadius": 16,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "470:6599",
+                      "name": "codicon:mic-filled",
+                      "type": "FRAME",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "470:6600",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.5,
+                          "height": 21,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "470:6601",
+                  "name": "Audio",
+                  "type": "TEXT",
+                  "width": 48,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Audio",
+                  "fontSize": 12,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

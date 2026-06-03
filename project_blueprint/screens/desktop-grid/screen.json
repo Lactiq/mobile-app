@@ -1,0 +1,167 @@
+{
+  "id": "2936:27947",
+  "name": "Desktop Grid",
+  "type": "FRAME",
+  "width": 1440,
+  "height": 1181,
+  "layoutMode": "VERTICAL",
+  "itemSpacing": 60,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "2936:27948",
+      "name": "Desktop Grid",
+      "type": "TEXT",
+      "width": 495,
+      "height": 97,
+      "opacity": 1,
+      "characters": "Desktop Grid",
+      "fontSize": 80,
+      "reactions": []
+    },
+    {
+      "id": "2936:27949",
+      "name": "Desktop",
+      "type": "FRAME",
+      "width": 1440,
+      "height": 1024,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 24,
+      "paddingTop": 0,
+      "paddingRight": 120,
+      "paddingBottom": 0,
+      "paddingLeft": 120,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2936:27950",
+          "name": "Rectangle 63",
+          "type": "RECTANGLE",
+          "width": 78,
+          "height": 1024,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "2936:27951",
+          "name": "Rectangle 64",
+          "type": "RECTANGLE",
+          "width": 78,
+          "height": 1024,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "2936:27952",
+          "name": "Rectangle 65",
+          "type": "RECTANGLE",
+          "width": 78,
+          "height": 1024,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "2936:27953",
+          "name": "Rectangle 66",
+          "type": "RECTANGLE",
+          "width": 78,
+          "height": 1024,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "2936:27954",
+          "name": "Rectangle 67",
+          "type": "RECTANGLE",
+          "width": 78,
+          "height": 1024,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "2936:27955",
+          "name": "Rectangle 68",
+          "type": "RECTANGLE",
+          "width": 78,
+          "height": 1024,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "2936:27956",
+          "name": "Rectangle 69",
+          "type": "RECTANGLE",
+          "width": 78,
+          "height": 1024,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "2936:27957",
+          "name": "Rectangle 70",
+          "type": "RECTANGLE",
+          "width": 78,
+          "height": 1024,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "2936:27958",
+          "name": "Rectangle 71",
+          "type": "RECTANGLE",
+          "width": 78,
+          "height": 1024,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "2936:27959",
+          "name": "Rectangle 72",
+          "type": "RECTANGLE",
+          "width": 78,
+          "height": 1024,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "2936:27960",
+          "name": "Rectangle 73",
+          "type": "RECTANGLE",
+          "width": 78,
+          "height": 1024,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "2936:27961",
+          "name": "Rectangle 74",
+          "type": "RECTANGLE",
+          "width": 78,
+          "height": 1024,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "id": "2936:27406",
+  "name": "Input",
+  "type": "FRAME",
+  "width": 792,
+  "height": 395,
+  "layoutMode": "VERTICAL",
+  "itemSpacing": 64,
+  "paddingTop": 32,
+  "paddingRight": 32,
+  "paddingBottom": 64,
+  "paddingLeft": 32,
+  "cornerRadius": 4,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "2936:27407",
+      "name": "Frame 8",
+      "type": "FRAME",
+      "width": 728,
+      "height": 140,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 32,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2936:27408",
+          "name": "Frame 8",
+          "type": "FRAME",
+          "width": 725,
+          "height": 108,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 45,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:27409",
+              "name": "Frame 8",
+              "type": "FRAME",
+              "width": 584,
+              "height": 108,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 16,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27410",
+                  "name": "Input",
+                  "type": "TEXT",
+                  "width": 75,
+                  "height": 36,
+                  "opacity": 1,
+                  "characters": "Input",
+                  "fontSize": 30,
+                  "reactions": []
+                },
+                {
+                  "id": "2936:27411",
+                  "name": "Displays a form input field or a component that looks like an input field.",
+                  "type": "TEXT",
+                  "width": 584,
+                  "height": 56,
+                  "opacity": 1,
+                  "characters": "Displays a form input field or a component that looks like an input field.",
+                  "fontSize": 20,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27412",
+              "name": "Group 6",
+              "type": "GROUP",
+              "width": 96,
+              "height": 40,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27413",
+                  "name": "button",
+                  "type": "INSTANCE",
+                  "width": 96,
+                  "height": 40,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 8,
+                  "paddingRight": 16,
+                  "paddingBottom": 8,
+                  "paddingLeft": 16,
+                  "cornerRadius": 6,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "type": {
+                      "value": "default",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "state": {
+                      "value": "Default",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "size": {
+                      "value": "default",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "type": "default",
+                    "state": "Default",
+                    "size": "default"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:27413;1:59",
+                      "name": "Continue",
+                      "type": "TEXT",
+                      "width": 70,
+                      "height": 24,
+                      "opacity": 1,
+                      "characters": "View docs",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:27414",
+          "name": "Line 2",
+          "type": "LINE",
+          "width": 728,
+          "height": 0,
+          "opacity": 1,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2936:27415",
+      "name": "desktop input",
+      "type": "INSTANCE",
+      "width": 342,
+      "height": 95,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 8,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "componentProperties": {
+        "Input Field#72:99": {
+          "type": "BOOLEAN",
+          "value": true
+        },
+        "Placeholder#72:126": {
+          "type": "BOOLEAN",
+          "value": true
+        },
+        "Input Icon#72:117": {
+          "type": "BOOLEAN",
+          "value": true
+        },
+        "Input Content#72:135": {
+          "type": "TEXT",
+          "value": "Belrah"
+        },
+        "Input Title#72:108": {
+          "type": "BOOLEAN",
+          "value": true
+        },
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2936:27415;302:10075",
+          "name": "Frame 105",
+          "type": "FRAME",
+          "width": 89,
+          "height": 23,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2936:27415;302:10076",
+              "name": "First Name",
+              "type": "TEXT",
+              "width": 89,
+              "height": 23,
+              "opacity": 1,
+              "characters": "First Name",
+              "fontSize": 16,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "I2936:27415;302:10077",
+          "name": "Frame 402",
+          "type": "FRAME",
+          "width": 342,
+          "height": 64,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 12,
+          "paddingTop": 20,
+          "paddingRight": 16,
+          "paddingBottom": 20,
+          "paddingLeft": 16,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2936:27415;302:10078",
+              "name": "vuesax/linear/profile-circle",
+              "type": "INSTANCE",
+              "width": 24,
+              "height": 24,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {},
+              "variantProperties": null,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:27415;302:10078;98:24758",
+                  "name": "vuesax/linear/profile-circle",
+                  "type": "GROUP",
+                  "width": 24,
+                  "height": 24,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:27415;302:10078;98:24759",
+                      "name": "profile-circle",
+                      "type": "GROUP",
+                      "width": 24,
+                      "height": 24,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27415;302:10078;98:24760",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 6.559999465942383,
+                          "height": 6.549999713897705,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        },
+                        {
+                          "id": "I2936:27415;302:10078;98:24761",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.479999542236328,
+                          "height": 6.565001010894775,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        },
+                        {
+                          "id": "I2936:27415;302:10078;98:24762",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 20,
+                          "height": 20,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        },
+                        {
+                          "id": "I2936:27415;302:10078;98:24763",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 24,
+                          "height": 24,
+                          "cornerRadius": 0,
+                          "opacity": 0,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I2936:27415;302:10079",
+              "name": "Belrah",
+              "type": "TEXT",
+              "width": 265,
+              "height": 23,
+              "opacity": 1,
+              "characters": "Belrah",
+              "fontSize": 16,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

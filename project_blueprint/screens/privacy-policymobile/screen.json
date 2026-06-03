@@ -1,0 +1,2249 @@
+{
+  "id": "1751:22479",
+  "name": "Privacy PolicyMobile",
+  "type": "FRAME",
+  "width": 430,
+  "height": 4997,
+  "layoutMode": "NONE",
+  "itemSpacing": 0,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "1751:22798",
+      "name": "Footer",
+      "type": "INSTANCE",
+      "width": 430,
+      "height": 184,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 8,
+      "paddingTop": 32,
+      "paddingRight": 64,
+      "paddingBottom": 32,
+      "paddingLeft": 64,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Mobile",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Mobile"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I1751:22798;1270:15269",
+          "name": "Frame 551",
+          "type": "FRAME",
+          "width": 302,
+          "height": 24,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I1751:22798;1270:15270",
+              "name": "Frame 549",
+              "type": "FRAME",
+              "width": 302,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 16,
+              "paddingTop": 4,
+              "paddingRight": 16,
+              "paddingBottom": 4,
+              "paddingLeft": 16,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1751:22798;1270:15271",
+                  "name": "Frame 543",
+                  "type": "FRAME",
+                  "width": 191,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 8,
+                  "paddingBottom": 0,
+                  "paddingLeft": 8,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1751:22798;1270:15272",
+                      "name": "Component 1",
+                      "type": "INSTANCE",
+                      "width": 61,
+                      "height": 16,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 8,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Property 1": {
+                          "value": "Footer",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Property 1": "Footer"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1751:22798;1270:15272;1270:15137",
+                          "name": "Who we are",
+                          "type": "TEXT",
+                          "width": 61,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "Who we are",
+                          "fontSize": 10,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1751:22798;1270:15273",
+                      "name": "Component 1",
+                      "type": "INSTANCE",
+                      "width": 56,
+                      "height": 16,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 8,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Property 1": {
+                          "value": "Footer",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Property 1": "Footer"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1751:22798;1270:15273;1270:15137",
+                          "name": "Who we are",
+                          "type": "TEXT",
+                          "width": 56,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "Contact Us",
+                          "fontSize": 10,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1751:22798;1270:15274",
+                      "name": "Component 1",
+                      "type": "INSTANCE",
+                      "width": 42,
+                      "height": 16,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 8,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Property 1": {
+                          "value": "Footer",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Property 1": "Footer"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1751:22798;1270:15274;1270:15137",
+                          "name": "Who we are",
+                          "type": "TEXT",
+                          "width": 42,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "Services",
+                          "fontSize": 10,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I1751:22798;1270:15275",
+          "name": "Frame 549",
+          "type": "FRAME",
+          "width": 302,
+          "height": 88,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 4,
+          "paddingTop": 4,
+          "paddingRight": 16,
+          "paddingBottom": 4,
+          "paddingLeft": 16,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I1751:22798;1270:15276",
+              "name": "New Button",
+              "type": "INSTANCE",
+              "width": 97,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 4,
+              "paddingRight": 8,
+              "paddingBottom": 4,
+              "paddingLeft": 8,
+              "cornerRadius": 4,
+              "opacity": 1,
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "957:917",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "957:917",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I1751:22798;1270:15276;957:836",
+                  "name": "Carenet logo",
+                  "type": "INSTANCE",
+                  "width": 16,
+                  "height": 16,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Property 1": {
+                      "value": "16",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Property 1": "16"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1751:22798;1270:15276;957:836;261:163",
+                      "name": "Clip path group",
+                      "type": "GROUP",
+                      "width": 16,
+                      "height": 15.964202880859375,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1751:22798;1270:15276;957:836;261:164",
+                          "name": "3d5cc55965",
+                          "type": "GROUP",
+                          "width": 16,
+                          "height": 15.964202880859375,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1751:22798;1270:15276;957:836;261:165",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 16,
+                              "height": 15.964202880859375,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1751:22798;1270:15276;957:836;261:166",
+                          "name": "Group",
+                          "type": "GROUP",
+                          "width": 16.03472328186035,
+                          "height": 15.998847007751465,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1751:22798;1270:15276;957:836;261:167",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 16.03472328186035,
+                              "height": 15.998847007751465,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1751:22798;1270:15276;957:836;261:168",
+                      "name": "Clip path group",
+                      "type": "GROUP",
+                      "width": 2.9155094623565674,
+                      "height": 2.9089863300323486,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1751:22798;1270:15276;957:836;261:169",
+                          "name": "7f5198f3d5",
+                          "type": "GROUP",
+                          "width": 2.9155094623565674,
+                          "height": 2.9089863300323486,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1751:22798;1270:15276;957:836;261:170",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 2.9155094623565674,
+                              "height": 2.9089863300323486,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1751:22798;1270:15276;957:836;261:171",
+                          "name": "Group",
+                          "type": "GROUP",
+                          "width": 2.9155094623565674,
+                          "height": 2.9089863300323486,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1751:22798;1270:15276;957:836;261:172",
+                              "name": "Clip path group",
+                              "type": "GROUP",
+                              "width": 2.9155094623565674,
+                              "height": 2.9089863300323486,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I1751:22798;1270:15276;957:836;261:173",
+                                  "name": "8511d6cb0b",
+                                  "type": "GROUP",
+                                  "width": 2.9155094623565674,
+                                  "height": 2.9089863300323486,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1751:22798;1270:15276;957:836;261:174",
+                                      "name": "Vector",
+                                      "type": "VECTOR",
+                                      "width": 2.9155094623565674,
+                                      "height": 2.9089863300323486,
+                                      "cornerRadius": 0,
+                                      "opacity": 1,
+                                      "reactions": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "I1751:22798;1270:15276;957:836;261:175",
+                                  "name": "Group",
+                                  "type": "GROUP",
+                                  "width": 2.9155094623565674,
+                                  "height": 2.9089863300323486,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1751:22798;1270:15276;957:836;261:176",
+                                      "name": "Vector",
+                                      "type": "VECTOR",
+                                      "width": 2.9155094623565674,
+                                      "height": 2.9089863300323486,
+                                      "cornerRadius": 0,
+                                      "opacity": 1,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "I1751:22798;1270:15276;957:837",
+                  "name": "Frame 6",
+                  "type": "FRAME",
+                  "width": 57,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1751:22798;1270:15276;957:838",
+                      "name": "Type/B/07",
+                      "type": "TEXT",
+                      "width": 57,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Carenet",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I1751:22798;1270:15277",
+              "name": "Frame 544",
+              "type": "FRAME",
+              "width": 128,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 4,
+              "paddingRight": 4,
+              "paddingBottom": 4,
+              "paddingLeft": 4,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1751:22798;1270:15278",
+                  "name": "Frame 544",
+                  "type": "FRAME",
+                  "width": 40,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1751:22798;1270:15279",
+                      "name": "Follow us",
+                      "type": "TEXT",
+                      "width": 40,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Follow us",
+                      "fontSize": 8,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I1751:22798;1270:15280",
+                  "name": "Frame 553",
+                  "type": "FRAME",
+                  "width": 72,
+                  "height": 12,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1751:22798;1270:15281",
+                      "name": "Social",
+                      "type": "INSTANCE",
+                      "width": 12,
+                      "height": 12,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Property 1": {
+                          "value": "X",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Property 2": {
+                          "value": "05",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Property 1": "X",
+                        "Property 2": "05"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1751:22798;1270:15281;102:655",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 8.996000289916992,
+                          "height": 8.800000190734863,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1751:22798;1270:15282",
+                      "name": "Social",
+                      "type": "INSTANCE",
+                      "width": 12,
+                      "height": 12,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Property 1": {
+                          "value": "Facebook",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Property 2": {
+                          "value": "05",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Property 1": "Facebook",
+                        "Property 2": "05"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1751:22798;1270:15282;102:659",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 4.896399974822998,
+                          "height": 9.600000381469727,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1751:22798;1270:15283",
+                      "name": "Social",
+                      "type": "INSTANCE",
+                      "width": 12,
+                      "height": 12,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Property 1": {
+                          "value": "Youtube",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Property 2": {
+                          "value": "05",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Property 1": "Youtube",
+                        "Property 2": "05"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1751:22798;1270:15283;102:657",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 10.399999618530273,
+                          "height": 8.80078125,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1751:22798;1270:15284",
+                      "name": "Social",
+                      "type": "INSTANCE",
+                      "width": 12,
+                      "height": 12,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Property 1": {
+                          "value": "Instagram",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Property 2": {
+                          "value": "05",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Property 1": "Instagram",
+                        "Property 2": "05"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1751:22798;1270:15284;102:661",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 10.399999618530273,
+                          "height": 10.399999618530273,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I1751:22798;1270:15285",
+              "name": "Frame 545",
+              "type": "FRAME",
+              "width": 244,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 4,
+              "paddingRight": 8,
+              "paddingBottom": 4,
+              "paddingLeft": 8,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1751:22798;1270:15286",
+                  "name": "Frame 554",
+                  "type": "FRAME",
+                  "width": 66,
+                  "height": 12,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 4,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1751:22798;1270:15287",
+                      "name": "Social",
+                      "type": "INSTANCE",
+                      "width": 12,
+                      "height": 12,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Property 1": {
+                          "value": "Copyright",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Property 2": {
+                          "value": "05",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Property 1": "Copyright",
+                        "Property 2": "05"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1751:22798;1270:15287;102:771",
+                          "name": "copyright_svgrepo.com",
+                          "type": "FRAME",
+                          "width": 12,
+                          "height": 12,
+                          "layoutMode": "NONE",
+                          "itemSpacing": 0,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1751:22798;1270:15287;102:772",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 11.99721908569336,
+                              "height": 11.997252464294434,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I1751:22798;1270:15287;102:773",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 5.972999095916748,
+                              "height": 6.889394283294678,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1751:22798;1270:15288",
+                      "name": "Footer",
+                      "type": "INSTANCE",
+                      "width": 50,
+                      "height": 8,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 8,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Property 1": {
+                          "value": "Main",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Property 1": "Main"
+                      },
+                      "reactions": [
+                        {
+                          "action": {
+                            "type": "NODE",
+                            "destinationId": "1210:12895",
+                            "navigation": "CHANGE_TO",
+                            "transition": null,
+                            "resetVideoPosition": false
+                          },
+                          "actions": [
+                            {
+                              "type": "NODE",
+                              "destinationId": "1210:12895",
+                              "navigation": "CHANGE_TO",
+                              "transition": null,
+                              "resetVideoPosition": false
+                            }
+                          ],
+                          "trigger": {
+                            "type": "ON_HOVER"
+                          }
+                        }
+                      ],
+                      "children": [
+                        {
+                          "id": "I1751:22798;1270:15288;102:369",
+                          "name": "Who we are",
+                          "type": "TEXT",
+                          "width": 50,
+                          "height": 8,
+                          "opacity": 1,
+                          "characters": "2025 Carenet",
+                          "fontSize": 8,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "I1751:22798;1270:15289",
+                  "name": "Frame 555",
+                  "type": "FRAME",
+                  "width": 154,
+                  "height": 16,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 4,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1751:22798;1270:15290",
+                      "name": "Component 1",
+                      "type": "INSTANCE",
+                      "width": 36,
+                      "height": 16,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 8,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Property 1": {
+                          "value": "Footer",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Property 1": "Footer"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1751:22798;1270:15290;1270:15137",
+                          "name": "Who we are",
+                          "type": "TEXT",
+                          "width": 36,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "Policies |",
+                          "fontSize": 8,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1751:22798;1270:15291",
+                      "name": "Component 1",
+                      "type": "INSTANCE",
+                      "width": 57,
+                      "height": 16,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 8,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Property 1": {
+                          "value": "Footer",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Property 1": "Footer"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1751:22798;1270:15291;1270:15137",
+                          "name": "Who we are",
+                          "type": "TEXT",
+                          "width": 57,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "Terms of Use |",
+                          "fontSize": 8,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1751:22798;1270:15292",
+                      "name": "Component 1",
+                      "type": "INSTANCE",
+                      "width": 53,
+                      "height": 16,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 8,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Property 1": {
+                          "value": "Footer",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Property 1": "Footer"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1751:22798;1270:15292;1270:15137",
+                          "name": "Who we are",
+                          "type": "TEXT",
+                          "width": 53,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "Terms of Use",
+                          "fontSize": 8,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1751:22481",
+      "name": "Main",
+      "type": "FRAME",
+      "width": 430,
+      "height": 4600,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 30,
+      "paddingTop": 0,
+      "paddingRight": 16,
+      "paddingBottom": 0,
+      "paddingLeft": 16,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "1751:22482",
+          "name": "Privacy Policy",
+          "type": "TEXT",
+          "width": 398,
+          "height": 40,
+          "opacity": 1,
+          "characters": "Privacy Policy",
+          "fontSize": 28,
+          "reactions": []
+        },
+        {
+          "id": "1751:22483",
+          "name": "Container",
+          "type": "FRAME",
+          "width": 398,
+          "height": 4530,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 50,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "1751:22484",
+              "name": "Intro container",
+              "type": "FRAME",
+              "width": 398,
+              "height": 240,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "1751:22485",
+                  "name": "Supporting Text",
+                  "type": "TEXT",
+                  "width": 398,
+                  "height": 240,
+                  "opacity": 1,
+                  "characters": "Our privacy policy is designed to provide greater transparency into our privacy practices and principles while processing your personal information.\n\nEffective Date: 19th July 2024\nThis privacy policy describes the treatment of certain Personal Information provided by you or collected by us on (www.*****.com) where this privacy policy is posted.\n\nBy using our Services, you are hereby consenting to collection of your information by us. The information in some cases may include Personal Information and Sensitive Personal Information too. You will be required to click on the box below, confirming your acceptance of this Privacy Policy.",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "1751:22486",
+              "name": "container",
+              "type": "FRAME",
+              "width": 398,
+              "height": 4240,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 50,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "1751:22487",
+                  "name": "Policy 1",
+                  "type": "FRAME",
+                  "width": 398,
+                  "height": 300,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 20,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "1751:22488",
+                      "name": "Frame 1618873015",
+                      "type": "FRAME",
+                      "width": 398,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22489",
+                          "name": "1. Legal basis for collecting information",
+                          "type": "TEXT",
+                          "width": 398,
+                          "height": 24,
+                          "opacity": 1,
+                          "characters": "1. Legal basis for collecting information",
+                          "fontSize": 18,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1751:22490",
+                      "name": "Frame 1618873026",
+                      "type": "FRAME",
+                      "width": 398,
+                      "height": 256,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22491",
+                          "name": "Supporting Text",
+                          "type": "TEXT",
+                          "width": 398,
+                          "height": 256,
+                          "opacity": 1,
+                          "characters": "We collect certain Information because it is essential for us to be able to provide and administer the Service and its features. We also collect certain Information to comply with specified statutory requirements.\nSuch data is processed on the basis of consent, it is for you to give such a consent and you may at any time, wholly or partly, withdraw your consent. Even if you have consented to our using your information for a specific purpose, you will have the right to change your mind at any time, but this will not affect any processing that has already taken place.\n\nPlease note that for certain Services it is essential for us to access and use certain Information and if you refuse to provide us the consent, it may result in a suspension of your account.",
+                          "fontSize": 14,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "1751:22492",
+                  "name": "Policy 2",
+                  "type": "FRAME",
+                  "width": 398,
+                  "height": 332,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 20,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "1751:22493",
+                      "name": "Frame 1618873016",
+                      "type": "FRAME",
+                      "width": 398,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22494",
+                          "name": "2. Type of information we collect",
+                          "type": "TEXT",
+                          "width": 398,
+                          "height": 24,
+                          "opacity": 1,
+                          "characters": "2. Type of information we collect ",
+                          "fontSize": 18,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1751:22495",
+                      "name": "Frame 1618873027",
+                      "type": "FRAME",
+                      "width": 398,
+                      "height": 288,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22496",
+                          "name": "We collect the following information as and when you access and use the Services as set out below: I.  Information you provide when you sign up for our Services: Registration information you provide when you create an account, including your first name and surname, country of residence, gender, age, email address, username and password, telephone number. II. The text prompts you enter to generate videos. We may anonymize or pseudonymize this data before processing for internal improvement purposes. III. Information you provide when you contact us for support: Information sent either one-to-one or within a limited group using our message, chat, post or similar functionality, where we are required by law to collect this information.",
+                          "type": "TEXT",
+                          "width": 398,
+                          "height": 288,
+                          "opacity": 1,
+                          "characters": "We collect the following information as and when you access and use the Services as set out below:\n\nI.  Information you provide when you sign up for our Services: Registration information you provide when you create an account, including your first name and surname, country of residence, gender, age, email address, username and password, telephone number.\n\nII. The text prompts you enter to generate videos. We may anonymize or pseudonymize this data before processing for internal improvement purposes.\n\nIII. Information you provide when you contact us for support: Information sent either one-to-one or within a limited group using our message, chat, post or similar functionality, where we are required by law to collect this information.",
+                          "fontSize": 14,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "1751:22497",
+                  "name": "Policy 3",
+                  "type": "FRAME",
+                  "width": 398,
+                  "height": 220,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 20,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "1751:22498",
+                      "name": "Frame 1618873017",
+                      "type": "FRAME",
+                      "width": 398,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22499",
+                          "name": "3. How we use your information",
+                          "type": "TEXT",
+                          "width": 398,
+                          "height": 24,
+                          "opacity": 1,
+                          "characters": "3. How we use your information",
+                          "fontSize": 18,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1751:22500",
+                      "name": "Frame 1618873028",
+                      "type": "FRAME",
+                      "width": 398,
+                      "height": 176,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22501",
+                          "name": "We use the information we collect for the following purposes: I. To provide and operate the App and Services, including processing your text prompts and generating videos. II. To improve and personalize the App and Services (using anonymized or fictional data). III. To send you important information about the App, Services, and updates.",
+                          "type": "TEXT",
+                          "width": 398,
+                          "height": 176,
+                          "opacity": 1,
+                          "characters": "We use the information we collect for the following purposes:\n\nI. To provide and operate the App and Services, including processing your text prompts and generating videos.\n\nII. To improve and personalize the App and Services (using anonymized or fictional data).\n\nIII. To send you important information about the App, Services, and updates.",
+                          "fontSize": 14,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "1751:22502",
+                  "name": "Policy 4",
+                  "type": "FRAME",
+                  "width": 398,
+                  "height": 684,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 20,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "1751:22503",
+                      "name": "Frame 1618873018",
+                      "type": "FRAME",
+                      "width": 398,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22504",
+                          "name": "4. Sharing with Third-Party",
+                          "type": "TEXT",
+                          "width": 398,
+                          "height": 24,
+                          "opacity": 1,
+                          "characters": "4. Sharing with Third-Party",
+                          "fontSize": 18,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1751:22505",
+                      "name": "Frame 1618873029",
+                      "type": "FRAME",
+                      "width": 398,
+                      "height": 640,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22506",
+                          "name": "AI Video Generator provides tools through the Service that enable you to import and export information, including User Content, to and from third party services, including through features that allow you to link your account here with an account on a third party service, such as YouTube or X using multiple keys project keys for their APIs. Please note: They are governed by their own policies By using one of these tools, you agree that AI Video Generator may transfer that information to and from the applicable third party service. Third party services are not under our control, and we are not responsible for any third party service’s use of your exported information. The Service may also contain links to third party websites, these linked websites are not under our control, and we are not responsible for their content. These third party services are governed by their own Terms of Service and Privacy Policies (Eg: Google Privacy Policy). If you choose to send your exported video to X, you are agreeing to be bound by the X Terms of Service, and Privacy Policy . When connecting your account to your YouTube or X channel. You may review and revoke access to your channel via the security settings page. We will not share your text prompts or any information that could be used to identify you (PII) with any third party without your consent, except in the following limited circumstances: I. With service providers who help us operate the App and Services, such as cloud storage or AI processing providers. These providers are bound by contractual obligations to keep your information confidential and secure. II. To comply with a legal obligation, such as a court order or subpoena. III. In the event of a business transfer, such as a merger or acquisition.",
+                          "type": "TEXT",
+                          "width": 398,
+                          "height": 640,
+                          "opacity": 1,
+                          "characters": "AI Video Generator provides tools through the Service that enable you to import and export information, including User Content, to and from third party services, including through features that allow you to link your account here with an account on a third party service, such as YouTube or X using multiple keys project keys for their APIs.\nPlease note: They are governed by their own policies By using one of these tools, you agree that AI Video Generator may transfer that information to and from the applicable third party service. Third party services are not under our control, and we are not responsible for any third party service’s use of your exported information. The Service may also contain links to third party websites, these linked websites are not under our control, and we are not responsible for their content. These third party services are governed by their own Terms of Service and Privacy Policies (Eg: Google Privacy Policy). If you choose to send your exported video to X, you are agreeing to be bound by the X Terms of Service, and Privacy Policy . When connecting your  account to your YouTube or X channel. You may review and revoke access to your channel via the  security settings page.\n\nWe will not share your text prompts or any information that could be used to identify you (PII) with any third party without your consent, except in the following limited circumstances:\n\nI. With service providers who help us operate the App and Services, such as cloud storage or AI processing providers. These providers are bound by contractual obligations to keep your information confidential and secure.\n\nII. To comply with a legal obligation, such as a court order or subpoena.\n\nIII. In the event of a business transfer, such as a merger or acquisition.",
+                          "fontSize": 14,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "1751:22507",
+                  "name": "Policy 5",
+                  "type": "FRAME",
+                  "width": 398,
+                  "height": 620,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 20,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "1751:22508",
+                      "name": "Frame 1618873019",
+                      "type": "FRAME",
+                      "width": 398,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22509",
+                          "name": "5. Information that cannot be uploaded",
+                          "type": "TEXT",
+                          "width": 398,
+                          "height": 24,
+                          "opacity": 1,
+                          "characters": "5. Information that cannot be uploaded",
+                          "fontSize": 18,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1751:22510",
+                      "name": "Frame 1618873030",
+                      "type": "FRAME",
+                      "width": 398,
+                      "height": 576,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22511",
+                          "name": "While using the Services, you shall not host, display, upload, modify, publish, transmit, update or share any information on to the Services that: I. belongs to another person and to which you do not have any right to. II. is grossly harmful, harassing, blasphemous defamatory, obscene, pornographic, paedophilic, libelous, invasive of another’s privacy, hateful, or racially, ethnically objectionable, disparaging, relating or encouraging money laundering or gambling, or otherwise unlawful in any manner whatever. III. harms minors in any way. IV.  infringes any patent, trademark, copyright or other proprietary rights. V. violates any law for the time being in force. VI. deceives or misleads the addressee about the origin of such messages or communicates any information which is grossly offensive or menacing in nature. VII. impersonates another person. VIII. contains software viruses or any other computer code, files or programs designed to interrupt, destroy or limit the functionality of any computer resource. IX. threatens the unity, integrity, defense, security or sovereignty of India, friendly relations with foreign states, or public order or causes incitement to the commission of any cognizable offence or prevents investigation of any offence or is insulting any other nation.",
+                          "type": "TEXT",
+                          "width": 398,
+                          "height": 576,
+                          "opacity": 1,
+                          "characters": "While using the Services, you shall not host, display, upload, modify, publish, transmit, update or share any information on to the Services that:\n\nI. belongs to another person and to which you do not have any right to.\n\nII. is grossly harmful, harassing, blasphemous defamatory, obscene, pornographic, paedophilic, libelous, invasive of another’s privacy, hateful, or racially, ethnically objectionable, disparaging, relating or encouraging money laundering or gambling, or otherwise unlawful in any manner whatever.\n\nIII. harms minors in any way.\n\nIV.  infringes any patent, trademark, copyright or other proprietary rights.\n\nV. violates any law for the time being in force.\n\nVI. deceives or misleads the addressee about the origin of such messages or communicates any information which is grossly offensive or menacing in nature.\n\nVII. impersonates another person.\n\nVIII. contains software viruses or any other computer code, files or programs designed to interrupt, destroy or limit the functionality of any computer resource.\n\nIX. threatens the unity, integrity, defense, security or sovereignty of India, friendly relations with foreign states, or public order or causes incitement to the commission of any cognizable offence or prevents investigation of any offence or is insulting any other nation.",
+                          "fontSize": 14,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "1751:22512",
+                  "name": "Policy 6",
+                  "type": "FRAME",
+                  "width": 398,
+                  "height": 524,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 20,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "1751:22513",
+                      "name": "Frame 1618873020",
+                      "type": "FRAME",
+                      "width": 398,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22514",
+                          "name": "6. Your Controls and Choices",
+                          "type": "TEXT",
+                          "width": 398,
+                          "height": 24,
+                          "opacity": 1,
+                          "characters": "6. Your Controls and Choices",
+                          "fontSize": 18,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1751:22515",
+                      "name": "Frame 1618873031",
+                      "type": "FRAME",
+                      "width": 398,
+                      "height": 480,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22516",
+                          "name": "You can control your choices regarding our collection, use and sharing of your information. In accordance with local law, your controls and choices may include: I. You may correct, update and delete your account. II. You may change your choices for subscriptions, product emails and alerts. III. You may request access to the personal information we hold about you and that we shall amend or delete it and we shall request third parties with whom we have shared the information do the same. Once you place a request to delete the personal information, we shall take all reasonable steps taking into account available technology and the means available to us, including technical measures to erase the personal information. IV. You may choose whether we share your personal information with other companies so they can send you offers and promotions about their products and services. V. You may choose whether to receive targeted advertising from many ad networks, data exchanges, marketing analytics and other service providers. In case you have any questions regarding how your personal information is processed, want to exercise any of your rights or want to know more about the rights, you may contact us as indicated below.",
+                          "type": "TEXT",
+                          "width": 398,
+                          "height": 480,
+                          "opacity": 1,
+                          "characters": "You can control your choices regarding our collection, use and sharing of your information. In accordance with local law, your controls and choices may include:\n\nI. You may correct, update and delete your account.\n\nII. You may change your choices for subscriptions, product emails and alerts.\n\nIII. You may request access to the personal information we hold about you and that we shall amend or delete it and we shall request third parties with whom we have shared the information do the same. Once you place a request to delete the personal information, we shall take all reasonable steps taking into account available technology and the means available to us, including technical measures to erase the personal information.\n\nIV. You may choose whether we share your personal information with other companies so they can send you offers and promotions about their products and services.\n\nV. You may choose whether to receive targeted advertising from many ad networks, data exchanges, marketing analytics and other service providers.\n\nIn case you have any questions regarding how your personal information is processed, want to exercise any of your rights or want to know more about the rights, you may contact us as indicated below.",
+                          "fontSize": 14,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "1751:22517",
+                  "name": "Policy 7",
+                  "type": "FRAME",
+                  "width": 398,
+                  "height": 220,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 20,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "1751:22518",
+                      "name": "Frame 1618873021",
+                      "type": "FRAME",
+                      "width": 398,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22519",
+                          "name": "7. Account Closure and Deletion",
+                          "type": "TEXT",
+                          "width": 398,
+                          "height": 24,
+                          "opacity": 1,
+                          "characters": "7. Account Closure and Deletion",
+                          "fontSize": 18,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1751:22520",
+                      "name": "Frame 1618873032",
+                      "type": "FRAME",
+                      "width": 398,
+                      "height": 176,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22521",
+                          "name": "You may delete your account at any time. If you want to delete your account and information, you can delete your account by clicking the “Delete Account” button located within you “My Account” page. Please note: AI Video Generator may retain some information described in this Privacy Policy to comply with applicable laws after your account has been deleted from the website. Please read our “Retention of Information” section for information about why AI Video Generator retains some information after an account has been deleted.",
+                          "type": "TEXT",
+                          "width": 398,
+                          "height": 176,
+                          "opacity": 1,
+                          "characters": "You may delete your account at any time. If you want to delete your account and information, you can delete your account by clicking the “Delete Account” button located within you “My Account” page.\nPlease note: AI Video Generator may retain some information described in this Privacy Policy to comply with applicable laws after your account has been deleted from the website. Please read our “Retention of Information” section for information about why AI Video Generator retains some information after an account has been deleted.",
+                          "fontSize": 14,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "1751:22522",
+                  "name": "Policy 8",
+                  "type": "FRAME",
+                  "width": 398,
+                  "height": 236,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 20,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "1751:22523",
+                      "name": "Frame 1618873022",
+                      "type": "FRAME",
+                      "width": 398,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22524",
+                          "name": "8. Retention of information",
+                          "type": "TEXT",
+                          "width": 398,
+                          "height": 24,
+                          "opacity": 1,
+                          "characters": "8. Retention of information",
+                          "fontSize": 18,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1751:22525",
+                      "name": "Frame 1618873033",
+                      "type": "FRAME",
+                      "width": 398,
+                      "height": 192,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22526",
+                          "name": "AI Video Generator may retain the data it collects for a certain period of time, depending on the purposes for which it was collected, and as described in this Privacy Policy. In addition, AI Video Generator will retain information necessary to support AI Video Generator, improve website functionality, comply with legal obligations, resolve disputes as stated earlier, and any content posted by Users during their use of AI Video Generator. Your information will be stored and processed in Nigeria and any other country in which AI Video Generator, its subsidiaries, affiliates, or service providers maintain facilities.",
+                          "type": "TEXT",
+                          "width": 398,
+                          "height": 192,
+                          "opacity": 1,
+                          "characters": "AI Video Generator may retain the data it collects for a certain period of time, depending on the purposes for which it was collected, and as described in this Privacy Policy. In addition, AI Video Generator will retain information necessary to support AI Video Generator, improve website functionality, comply with legal obligations, resolve disputes as stated earlier, and any content posted by Users during their use of AI Video Generator. Your information will be stored and processed in Nigeria and any other country in which AI Video Generator, its subsidiaries, affiliates, or service providers maintain facilities.",
+                          "fontSize": 14,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "1751:22527",
+                  "name": "Policy 9",
+                  "type": "FRAME",
+                  "width": 398,
+                  "height": 156,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 20,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "1751:22528",
+                      "name": "Frame 1618873023",
+                      "type": "FRAME",
+                      "width": 171,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22529",
+                          "name": "9. Children privacy",
+                          "type": "TEXT",
+                          "width": 171,
+                          "height": 24,
+                          "opacity": 1,
+                          "characters": "9. Children privacy",
+                          "fontSize": 18,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1751:22530",
+                      "name": "Frame 1618873034",
+                      "type": "FRAME",
+                      "width": 398,
+                      "height": 112,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22531",
+                          "name": "IF YOU ARE UNDER 13 YEARS OF AGE, DO NOT USE OR ACCESS AI VIDEO GENERATOR AT ANY TIME OR IN ANY MANNER. Our App is not directed to children under the age of 13, We do not knowingly collect personal information from children under 13.",
+                          "type": "TEXT",
+                          "width": 398,
+                          "height": 112,
+                          "opacity": 1,
+                          "characters": "IF YOU ARE UNDER 13 YEARS OF AGE, DO NOT USE OR ACCESS  AI VIDEO GENERATOR AT ANY TIME OR IN ANY MANNER.\n\nOur App is not directed to children under the age of 13, We do not knowingly collect personal information from children under 13.",
+                          "fontSize": 14,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "1751:22532",
+                  "name": "Policy 10",
+                  "type": "FRAME",
+                  "width": 398,
+                  "height": 244,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 20,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "1751:22533",
+                      "name": "Frame 1618873024",
+                      "type": "FRAME",
+                      "width": 398,
+                      "height": 48,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22534",
+                          "name": "10. Data Transfers, Storage and Processing Globally",
+                          "type": "TEXT",
+                          "width": 398,
+                          "height": 48,
+                          "opacity": 1,
+                          "characters": "10. Data Transfers, Storage and Processing Globally",
+                          "fontSize": 18,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1751:22535",
+                      "name": "Frame 1618873035",
+                      "type": "FRAME",
+                      "width": 398,
+                      "height": 176,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22536",
+                          "name": "We have plans to operate globally and may transfer your Personal Information and Sensitive Personal Information to third parties in locations around the world for the purposes described in this privacy policy. Wherever your personal information is transferred, stored or processed by us, we will take reasonable steps to safeguard the privacy of your personal information. By accepting this Privacy Policy, you hereby explicitly provide your consent and grant us the right to transfer your Personal Information and Sensitive Personal Information to third parties.",
+                          "type": "TEXT",
+                          "width": 398,
+                          "height": 176,
+                          "opacity": 1,
+                          "characters": "We have plans to operate globally and may transfer your Personal Information and Sensitive Personal Information to third parties in locations around the world for the purposes described in this privacy policy. Wherever your personal information is transferred, stored or processed by us, we will take reasonable steps to safeguard the privacy of your personal information. By accepting this Privacy Policy, you hereby explicitly provide your consent and grant us the right to transfer your Personal Information and Sensitive Personal Information to third parties.",
+                          "fontSize": 14,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "1751:22537",
+                  "name": "Policy 11",
+                  "type": "FRAME",
+                  "width": 398,
+                  "height": 204,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 20,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "1751:22538",
+                      "name": "Frame 1618873025",
+                      "type": "FRAME",
+                      "width": 398,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22539",
+                          "name": "11. Contact in case of grievances",
+                          "type": "TEXT",
+                          "width": 398,
+                          "height": 24,
+                          "opacity": 1,
+                          "characters": "11. Contact in case of grievances",
+                          "fontSize": 18,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1751:22540",
+                      "name": "Frame 1618873036",
+                      "type": "FRAME",
+                      "width": 398,
+                      "height": 160,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "1751:22541",
+                          "name": "If you have any questions about this Privacy Policy, how we collect and use your information, your choices or rights regarding such use, or wish to exercise your rights, please contact us with a thorough description and we will try to resolve the issue for you at the earliest. Phone: +2348111111111 or (***) 000-0000 Email: privacy@aivideogenerator.com Postal Address: AI Video Generator, Org.",
+                          "type": "TEXT",
+                          "width": 398,
+                          "height": 160,
+                          "opacity": 1,
+                          "characters": "If you have any questions about this Privacy Policy, how we collect and use your information, your choices or rights regarding such use, or wish to exercise your rights, please contact us with a thorough description and we will try to resolve the issue for you at the earliest.\n\nPhone: +2348111111111 or (***) 000-0000\nEmail: privacy@aivideogenerator.com\nPostal Address:\nAI Video Generator, Org.",
+                          "fontSize": 14,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1751:22542",
+      "name": "Frame 28",
+      "type": "FRAME",
+      "width": 430,
+      "height": 114,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "1751:22543",
+          "name": "Frame 2",
+          "type": "FRAME",
+          "width": 390,
+          "height": 50,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 256,
+          "paddingTop": 15,
+          "paddingRight": 24,
+          "paddingBottom": 15,
+          "paddingLeft": 24,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "1751:22544",
+              "name": "9:30",
+              "type": "TEXT",
+              "width": 32,
+              "height": 20,
+              "opacity": 1,
+              "characters": "9:30",
+              "fontSize": 15,
+              "reactions": []
+            },
+            {
+              "id": "1751:22545",
+              "name": "Frame 1",
+              "type": "FRAME",
+              "width": 65,
+              "height": 12,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 5,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "1751:22546",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 16,
+                  "height": 11,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                },
+                {
+                  "id": "1751:22547",
+                  "name": "Wifi",
+                  "type": "BOOLEAN_OPERATION",
+                  "width": 16,
+                  "height": 11,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "1751:22548",
+                      "name": "Wifi-path",
+                      "type": "VECTOR",
+                      "width": 16,
+                      "height": 4.758129596710205,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    },
+                    {
+                      "id": "1751:22549",
+                      "name": "Wifi-path",
+                      "type": "VECTOR",
+                      "width": 10.423013687133789,
+                      "height": 3.645390510559082,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    },
+                    {
+                      "id": "1751:22550",
+                      "name": "Wifi-path",
+                      "type": "VECTOR",
+                      "width": 4.846704959869385,
+                      "height": 3.3850016593933105,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "1751:22551",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 23,
+                  "height": 11,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1751:22602",
+          "name": "Navbar",
+          "type": "INSTANCE",
+          "width": 430,
+          "height": 64,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 32,
+          "paddingTop": 8,
+          "paddingRight": 8,
+          "paddingBottom": 8,
+          "paddingLeft": 8,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "componentProperties": {
+            "Property 1": {
+              "value": "Mobile",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "Property 1": "Mobile"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "I1751:22602;34:217",
+              "name": "Button",
+              "type": "INSTANCE",
+              "width": 67,
+              "height": 48,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 12,
+              "paddingRight": 0,
+              "paddingBottom": 12,
+              "paddingLeft": 0,
+              "cornerRadius": 24,
+              "opacity": 1,
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "17:313",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "17:313",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I1751:22602;34:217;17:164",
+                  "name": "Button",
+                  "type": "TEXT",
+                  "width": 67,
+                  "height": 24,
+                  "opacity": 1,
+                  "characters": "Carenet",
+                  "fontSize": 16,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "I1751:22602;957:994",
+              "name": "Frame 4",
+              "type": "FRAME",
+              "width": 163,
+              "height": 48,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 32,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1751:22602;957:995",
+                  "name": "New Button",
+                  "type": "INSTANCE",
+                  "width": 163,
+                  "height": 48,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 8,
+                  "paddingRight": 8,
+                  "paddingBottom": 8,
+                  "paddingLeft": 8,
+                  "cornerRadius": 4,
+                  "opacity": 1,
+                  "reactions": [
+                    {
+                      "action": {
+                        "type": "NODE",
+                        "destinationId": "957:863",
+                        "navigation": "CHANGE_TO",
+                        "transition": null,
+                        "resetVideoPosition": false
+                      },
+                      "actions": [
+                        {
+                          "type": "NODE",
+                          "destinationId": "957:863",
+                          "navigation": "CHANGE_TO",
+                          "transition": null,
+                          "resetVideoPosition": false
+                        }
+                      ],
+                      "trigger": {
+                        "type": "ON_HOVER"
+                      }
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "I1751:22602;957:995;957:788",
+                      "name": "Frame 6",
+                      "type": "FRAME",
+                      "width": 147,
+                      "height": 48,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 8,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1751:22602;957:995;957:789",
+                          "name": "Type/B/07",
+                          "type": "TEXT",
+                          "width": 57,
+                          "height": 48,
+                          "opacity": 1,
+                          "characters": "Download App",
+                          "fontSize": 14,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

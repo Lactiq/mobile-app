@@ -1,0 +1,432 @@
+{
+  "id": "2936:27244",
+  "name": "Text-area",
+  "type": "FRAME",
+  "width": 540,
+  "height": 940,
+  "layoutMode": "VERTICAL",
+  "itemSpacing": 0,
+  "paddingTop": 40,
+  "paddingRight": 40,
+  "paddingBottom": 40,
+  "paddingLeft": 40,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "2936:27245",
+      "name": "Textarea Component",
+      "type": "FRAME",
+      "width": 460,
+      "height": 860,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 20,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2936:27246",
+          "name": "Badge",
+          "type": "INSTANCE",
+          "width": 87,
+          "height": 20,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 2,
+          "paddingRight": 10,
+          "paddingBottom": 2,
+          "paddingLeft": 10,
+          "cornerRadius": 9999,
+          "opacity": 1,
+          "componentProperties": {
+            "Label#381:7": {
+              "type": "TEXT",
+              "value": "❖ Textarea"
+            },
+            "Style": {
+              "value": "Default",
+              "type": "VARIANT",
+              "boundVariables": {}
+            },
+            "Variant": {
+              "value": "Outline",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "Style": "Default",
+            "Variant": "Outline"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2936:27246;26:61",
+              "name": "Badge",
+              "type": "TEXT",
+              "width": 67,
+              "height": 16,
+              "opacity": 1,
+              "characters": "❖ Textarea",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "2936:27247",
+          "name": "Textarea",
+          "type": "COMPONENT_SET",
+          "width": 460,
+          "height": 820,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 20,
+          "paddingTop": 20,
+          "paddingRight": 20,
+          "paddingBottom": 20,
+          "paddingLeft": 20,
+          "cornerRadius": 5,
+          "opacity": 1,
+          "children": [
+            {
+              "id": "2936:27248",
+              "name": "Style=Default, State=Default",
+              "type": "COMPONENT",
+              "width": 420,
+              "height": 80,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 0,
+              "paddingTop": 8,
+              "paddingRight": 12,
+              "paddingBottom": 8,
+              "paddingLeft": 12,
+              "cornerRadius": 8,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "Default",
+                "State": "Default"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2936:27250",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2936:27250",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_CLICK"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "2936:27249",
+                  "name": "Placeholder",
+                  "type": "TEXT",
+                  "width": 396,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Placeholder",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27250",
+              "name": "Style=Default, State=Focus Visible",
+              "type": "COMPONENT",
+              "width": 420,
+              "height": 80,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 0,
+              "paddingTop": 8,
+              "paddingRight": 12,
+              "paddingBottom": 8,
+              "paddingLeft": 12,
+              "cornerRadius": 8,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "Default",
+                "State": "Focus Visible"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27251",
+                  "name": "Placeholder",
+                  "type": "TEXT",
+                  "width": 396,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Placeholder",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27252",
+              "name": "Style=Default, State=Disabled",
+              "type": "COMPONENT",
+              "width": 420,
+              "height": 80,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 0,
+              "paddingTop": 8,
+              "paddingRight": 12,
+              "paddingBottom": 8,
+              "paddingLeft": 12,
+              "cornerRadius": 8,
+              "opacity": 0.5,
+              "variantProperties": {
+                "Style": "Default",
+                "State": "Disabled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27253",
+                  "name": "Placeholder",
+                  "type": "TEXT",
+                  "width": 396,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Placeholder",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27254",
+              "name": "Style=Default, State=Filled",
+              "type": "COMPONENT",
+              "width": 420,
+              "height": 80,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 0,
+              "paddingTop": 8,
+              "paddingRight": 12,
+              "paddingBottom": 8,
+              "paddingLeft": 12,
+              "cornerRadius": 8,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "Default",
+                "State": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27255",
+                  "name": "text",
+                  "type": "TEXT",
+                  "width": 28,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "text",
+                  "fontSize": 14,
+                  "reactions": []
+                },
+                {
+                  "id": "2936:27256",
+                  "name": "Placeholder",
+                  "type": "TEXT",
+                  "width": 396,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Placeholder",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27257",
+              "name": "Style=New York, State=Default",
+              "type": "COMPONENT",
+              "width": 420,
+              "height": 80,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 0,
+              "paddingTop": 8,
+              "paddingRight": 12,
+              "paddingBottom": 8,
+              "paddingLeft": 12,
+              "cornerRadius": 8,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "New York",
+                "State": "Default"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2936:27259",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2936:27259",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_CLICK"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "2936:27258",
+                  "name": "Placeholder",
+                  "type": "TEXT",
+                  "width": 396,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Placeholder",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27259",
+              "name": "Style=New York, State=Focus Visible",
+              "type": "COMPONENT",
+              "width": 420,
+              "height": 80,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 0,
+              "paddingTop": 8,
+              "paddingRight": 12,
+              "paddingBottom": 8,
+              "paddingLeft": 12,
+              "cornerRadius": 8,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "New York",
+                "State": "Focus Visible"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27260",
+                  "name": "Placeholder",
+                  "type": "TEXT",
+                  "width": 396,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Placeholder",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27261",
+              "name": "Style=New York, State=Disabled",
+              "type": "COMPONENT",
+              "width": 420,
+              "height": 80,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 0,
+              "paddingTop": 8,
+              "paddingRight": 12,
+              "paddingBottom": 8,
+              "paddingLeft": 12,
+              "cornerRadius": 8,
+              "opacity": 0.5,
+              "variantProperties": {
+                "Style": "New York",
+                "State": "Disabled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27262",
+                  "name": "Placeholder",
+                  "type": "TEXT",
+                  "width": 396,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Placeholder",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27263",
+              "name": "Style=New York, State=Filled",
+              "type": "COMPONENT",
+              "width": 420,
+              "height": 80,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 0,
+              "paddingTop": 8,
+              "paddingRight": 12,
+              "paddingBottom": 8,
+              "paddingLeft": 12,
+              "cornerRadius": 8,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "New York",
+                "State": "Filled"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27264",
+                  "name": "text",
+                  "type": "TEXT",
+                  "width": 28,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "text",
+                  "fontSize": 14,
+                  "reactions": []
+                },
+                {
+                  "id": "2936:27265",
+                  "name": "Placeholder",
+                  "type": "TEXT",
+                  "width": 396,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Placeholder",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

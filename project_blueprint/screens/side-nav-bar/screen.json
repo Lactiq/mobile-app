@@ -1,0 +1,984 @@
+{
+  "id": "2936:28682",
+  "name": "Side Nav Bar",
+  "type": "SECTION",
+  "width": 1365,
+  "height": 1140,
+  "children": [
+    {
+      "id": "2936:28683",
+      "name": "Admin side bar",
+      "type": "INSTANCE",
+      "width": 240,
+      "height": 952,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 40,
+      "paddingTop": 40,
+      "paddingRight": 20,
+      "paddingBottom": 40,
+      "paddingLeft": 20,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "componentProperties": {
+        "State": {
+          "value": "Expanded",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "State": "Expanded"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2936:28683;981:19218",
+          "name": "Frame 1618873025",
+          "type": "FRAME",
+          "width": 192,
+          "height": 44,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 95,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2936:28683;981:19219",
+              "name": "Logo",
+              "type": "INSTANCE",
+              "width": 77,
+              "height": 44,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 10,
+              "paddingTop": 10,
+              "paddingRight": 10,
+              "paddingBottom": 10,
+              "paddingLeft": 10,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {},
+              "variantProperties": null,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28683;981:19219;626:1792",
+                  "name": "Logo",
+                  "type": "TEXT",
+                  "width": 57,
+                  "height": 24,
+                  "opacity": 1,
+                  "characters": "LOGO",
+                  "fontSize": 20,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "I2936:28683;981:19220",
+              "name": "icon",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Type": {
+                  "value": "arrow-down",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Type": "arrow-down"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28683;981:19220;102:2116",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 0,
+                  "height": 11.666666984558105,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                },
+                {
+                  "id": "I2936:28683;981:19220;102:2117",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 11.666666984558105,
+                  "height": 5.833333492279053,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I2936:28683;2680:86976",
+          "name": "Frame 1618873037",
+          "type": "FRAME",
+          "width": 200,
+          "height": 352,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 40,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2936:28683;2593:45575",
+              "name": "Frame 1618873036",
+              "type": "FRAME",
+              "width": 200,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 16,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28683;4295:7438",
+                  "name": "Frame 1686561272",
+                  "type": "FRAME",
+                  "width": 151,
+                  "height": 32,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28683;4295:7439",
+                      "name": "Asset 49@4x-8 2",
+                      "type": "FRAME",
+                      "width": 32,
+                      "height": 32,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28683;4295:7440",
+                          "name": "Group",
+                          "type": "GROUP",
+                          "width": 32,
+                          "height": 32,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:28683;4295:7441",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 32,
+                              "height": 32,
+                              "cornerRadius": 0,
+                              "opacity": 0.9919999837875366,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2936:28683;4295:7442",
+                      "name": "Team AIVID",
+                      "type": "TEXT",
+                      "width": 111,
+                      "height": 24,
+                      "opacity": 1,
+                      "characters": "Team AIVID",
+                      "fontSize": 20,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I2936:28683;2593:56093",
+                  "name": "icon",
+                  "type": "INSTANCE",
+                  "width": 24,
+                  "height": 24,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Type": {
+                      "value": "x",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Type": "x"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28683;2593:56093;102:5975",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 12,
+                      "height": 12,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    },
+                    {
+                      "id": "I2936:28683;2593:56093;102:5976",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 12,
+                      "height": 12,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I2936:28683;981:19196",
+              "name": "Frame 1618873024",
+              "type": "FRAME",
+              "width": 200,
+              "height": 280,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 20,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28683;981:19197",
+                  "name": "Frame 3",
+                  "type": "FRAME",
+                  "width": 204,
+                  "height": 40,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 13,
+                  "paddingTop": 10,
+                  "paddingRight": 0,
+                  "paddingBottom": 10,
+                  "paddingLeft": 12,
+                  "cornerRadius": 4,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28683;981:19198",
+                      "name": "activity",
+                      "type": "INSTANCE",
+                      "width": 20,
+                      "height": 20,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Property 1": {
+                          "value": "linear",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Property 1": "linear"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28683;981:19198;2936:48548",
+                          "name": "vuesax/linear/activity",
+                          "type": "GROUP",
+                          "width": 20,
+                          "height": 20,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:28683;981:19198;2936:48549",
+                              "name": "activity",
+                              "type": "GROUP",
+                              "width": 20,
+                              "height": 20,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I2936:28683;981:19198;2936:48550",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 16.66666603088379,
+                                  "height": 16.66666603088379,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                },
+                                {
+                                  "id": "I2936:28683;981:19198;2936:48551",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 7.7833333015441895,
+                                  "height": 4.149999618530273,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                },
+                                {
+                                  "id": "I2936:28683;981:19198;2936:48552",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 20,
+                                  "height": 20,
+                                  "cornerRadius": 0,
+                                  "opacity": 0,
+                                  "reactions": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2936:28683;981:19199",
+                      "name": "Dashboard",
+                      "type": "TEXT",
+                      "width": 84,
+                      "height": 19,
+                      "opacity": 1,
+                      "characters": "Dashboard",
+                      "fontSize": 16,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I2936:28683;981:19200",
+                  "name": "Frame 11",
+                  "type": "FRAME",
+                  "width": 40,
+                  "height": 40,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 13,
+                  "paddingTop": 10,
+                  "paddingRight": 0,
+                  "paddingBottom": 10,
+                  "paddingLeft": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28683;981:19201",
+                      "name": "video",
+                      "type": "INSTANCE",
+                      "width": 20,
+                      "height": 20,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Property 1": {
+                          "value": "linear",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Property 1": "linear"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28683;981:19201;2936:68841",
+                          "name": "vuesax/linear/video",
+                          "type": "GROUP",
+                          "width": 20,
+                          "height": 20,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:28683;981:19201;2936:68842",
+                              "name": "video",
+                              "type": "GROUP",
+                              "width": 20,
+                              "height": 20,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I2936:28683;981:19201;2936:68843",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 12.283332824707031,
+                                  "height": 14.033333778381348,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                },
+                                {
+                                  "id": "I2936:28683;981:19201;2936:68844",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 4.383333683013916,
+                                  "height": 9.275017738342285,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                },
+                                {
+                                  "id": "I2936:28683;981:19201;2936:68845",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 2.5,
+                                  "height": 2.5,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                },
+                                {
+                                  "id": "I2936:28683;981:19201;2936:68846",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 20,
+                                  "height": 20,
+                                  "cornerRadius": 0,
+                                  "opacity": 0,
+                                  "reactions": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2936:28683;981:19202",
+                      "name": "Ai Videos",
+                      "type": "TEXT",
+                      "width": 73,
+                      "height": 19,
+                      "opacity": 1,
+                      "characters": "Ai Videos",
+                      "fontSize": 16,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I2936:28683;981:21596",
+                  "name": "Frame 12",
+                  "type": "FRAME",
+                  "width": 40,
+                  "height": 40,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 13,
+                  "paddingTop": 10,
+                  "paddingRight": 0,
+                  "paddingBottom": 10,
+                  "paddingLeft": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28683;981:21597",
+                      "name": "video-play",
+                      "type": "INSTANCE",
+                      "width": 20,
+                      "height": 20,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Property 1": {
+                          "value": "linear",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Property 1": "linear"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28683;981:21597;2261:57133",
+                          "name": "vuesax/linear/video-play",
+                          "type": "GROUP",
+                          "width": 20,
+                          "height": 20,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:28683;981:21597;2261:57134",
+                              "name": "video-play",
+                              "type": "GROUP",
+                              "width": 20,
+                              "height": 20,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I2936:28683;981:21597;2261:57135",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 16.66666603088379,
+                                  "height": 16.66666603088379,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                },
+                                {
+                                  "id": "I2936:28683;981:21597;2261:57136",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 15.799999237060547,
+                                  "height": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                },
+                                {
+                                  "id": "I2936:28683;981:21597;2261:57137",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 0,
+                                  "height": 4.049999713897705,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                },
+                                {
+                                  "id": "I2936:28683;981:21597;2261:57138",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 0,
+                                  "height": 3.674999952316284,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                },
+                                {
+                                  "id": "I2936:28683;981:21597;2261:57139",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 4.581250190734863,
+                                  "height": 4.881051063537598,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                },
+                                {
+                                  "id": "I2936:28683;981:21597;2261:57140",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 20,
+                                  "height": 20,
+                                  "cornerRadius": 0,
+                                  "opacity": 0,
+                                  "reactions": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2936:28683;981:21598",
+                      "name": "Thumbnails",
+                      "type": "TEXT",
+                      "width": 89,
+                      "height": 19,
+                      "opacity": 1,
+                      "characters": "Thumbnails",
+                      "fontSize": 16,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I2936:28683;981:19203",
+                  "name": "Frame 4",
+                  "type": "FRAME",
+                  "width": 40,
+                  "height": 40,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 13,
+                  "paddingTop": 10,
+                  "paddingRight": 0,
+                  "paddingBottom": 10,
+                  "paddingLeft": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28683;981:19204",
+                      "name": "profile-2user",
+                      "type": "INSTANCE",
+                      "width": 20,
+                      "height": 20,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Property 1": {
+                          "value": "linear",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Property 1": "linear"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28683;981:19204;2261:26100",
+                          "name": "vuesax/linear/profile-2user",
+                          "type": "GROUP",
+                          "width": 20,
+                          "height": 20,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:28683;981:19204;2261:26101",
+                              "name": "profile-2user",
+                              "type": "GROUP",
+                              "width": 20,
+                              "height": 20,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I2936:28683;981:19204;2261:26102",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 7.399999141693115,
+                                  "height": 7.391666412353516,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                },
+                                {
+                                  "id": "I2936:28683;981:19204;2261:26103",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 3.0249993801116943,
+                                  "height": 5.833333492279053,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                },
+                                {
+                                  "id": "I2936:28683;981:19204;2261:26104",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 11.366666793823242,
+                                  "height": 7.185416221618652,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                },
+                                {
+                                  "id": "I2936:28683;981:19204;2261:26105",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 2.608332633972168,
+                                  "height": 5,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                },
+                                {
+                                  "id": "I2936:28683;981:19204;2261:26106",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 20,
+                                  "height": 20,
+                                  "cornerRadius": 0,
+                                  "opacity": 0,
+                                  "reactions": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2936:28683;981:19205",
+                      "name": "Users Management",
+                      "type": "TEXT",
+                      "width": 150,
+                      "height": 19,
+                      "opacity": 1,
+                      "characters": "Users Management",
+                      "fontSize": 16,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I2936:28683;981:19206",
+                  "name": "Frame 7",
+                  "type": "FRAME",
+                  "width": 40,
+                  "height": 40,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 13,
+                  "paddingTop": 10,
+                  "paddingRight": 0,
+                  "paddingBottom": 10,
+                  "paddingLeft": 12,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28683;981:19207",
+                      "name": "setting-2",
+                      "type": "INSTANCE",
+                      "width": 20,
+                      "height": 20,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Property 1": {
+                          "value": "linear",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Property 1": "linear"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28683;981:19207;2261:46634",
+                          "name": "vuesax/linear/setting-2",
+                          "type": "GROUP",
+                          "width": 20,
+                          "height": 20,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:28683;981:19207;2261:46635",
+                              "name": "setting-2",
+                              "type": "GROUP",
+                              "width": 20,
+                              "height": 20,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I2936:28683;981:19207;2261:46636",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 5,
+                                  "height": 5,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                },
+                                {
+                                  "id": "I2936:28683;981:19207;2261:46637",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 16.674999237060547,
+                                  "height": 15.731501579284668,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                },
+                                {
+                                  "id": "I2936:28683;981:19207;2261:46638",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 20,
+                                  "height": 20,
+                                  "cornerRadius": 0,
+                                  "opacity": 0,
+                                  "reactions": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2936:28683;981:19208",
+                      "name": "Settings",
+                      "type": "TEXT",
+                      "width": 64,
+                      "height": 19,
+                      "opacity": 1,
+                      "characters": "Settings",
+                      "fontSize": 16,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I2936:28683;981:19293",
+          "name": "Frame 1618873028",
+          "type": "FRAME",
+          "width": 200,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 12,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2936:28683;981:19276",
+              "name": "Frame 6",
+              "type": "FRAME",
+              "width": 48,
+              "height": 48,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 100,
+              "opacity": 1,
+              "reactions": [],
+              "children": []
+            },
+            {
+              "id": "I2936:28683;981:19292",
+              "name": "Frame 1618873027",
+              "type": "FRAME",
+              "width": 116,
+              "height": 37,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 4,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:28683;981:19278",
+                  "name": "@admin",
+                  "type": "TEXT",
+                  "width": 114,
+                  "height": 17,
+                  "opacity": 1,
+                  "characters": "@admin",
+                  "fontSize": 14,
+                  "reactions": []
+                },
+                {
+                  "id": "I2936:28683;981:19279",
+                  "name": "admin@example.com",
+                  "type": "TEXT",
+                  "width": 123,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "admin@example.com",
+                  "fontSize": 11,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

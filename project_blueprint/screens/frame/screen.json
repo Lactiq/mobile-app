@@ -1,0 +1,331 @@
+{
+  "id": "1095:13080",
+  "name": "Frame",
+  "type": "FRAME",
+  "width": 441,
+  "height": 389,
+  "layoutMode": "VERTICAL",
+  "itemSpacing": 48,
+  "paddingTop": 64,
+  "paddingRight": 64,
+  "paddingBottom": 64,
+  "paddingLeft": 64,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "1095:13081",
+      "name": "Frame",
+      "type": "FRAME",
+      "width": 246,
+      "height": 15,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 12,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 96,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "1095:13082",
+          "name": "Base Value: 8",
+          "type": "TEXT",
+          "width": 77,
+          "height": 15,
+          "opacity": 0.4000000059604645,
+          "characters": "Base Value: 8",
+          "fontSize": 12,
+          "reactions": []
+        },
+        {
+          "id": "1095:13083",
+          "name": "Scale: 1.25",
+          "type": "TEXT",
+          "width": 61,
+          "height": 15,
+          "opacity": 0.4000000059604645,
+          "characters": "Scale: 1.25",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "1095:13085",
+      "name": "Frame",
+      "type": "FRAME",
+      "width": 313,
+      "height": 34,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 32,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "1095:13086",
+          "name": "Frame",
+          "type": "FRAME",
+          "width": 64,
+          "height": 34,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "1095:13087",
+              "name": "8px",
+              "type": "TEXT",
+              "width": 21,
+              "height": 15,
+              "opacity": 0.4000000059604645,
+              "characters": "8px",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "1095:13088",
+              "name": "1.000rem",
+              "type": "TEXT",
+              "width": 53,
+              "height": 15,
+              "opacity": 0.4000000059604645,
+              "characters": "1.000rem",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "1095:13084",
+          "name": "Small/Regular/01",
+          "type": "TEXT",
+          "width": 50,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Blood Sugar",
+          "fontSize": 8,
+          "reactions": []
+        },
+        {
+          "id": "1095:13105",
+          "name": "Small/Medium/01",
+          "type": "TEXT",
+          "width": 51,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Blood Sugar",
+          "fontSize": 8,
+          "reactions": []
+        },
+        {
+          "id": "1095:13108",
+          "name": "Small/Bold/01",
+          "type": "TEXT",
+          "width": 52,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Blood Sugar",
+          "fontSize": 8,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "1095:13090",
+      "name": "Frame",
+      "type": "FRAME",
+      "width": 275,
+      "height": 34,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 32,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "1095:13091",
+          "name": "Frame",
+          "type": "FRAME",
+          "width": 64,
+          "height": 34,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "1095:13092",
+              "name": "6px",
+              "type": "TEXT",
+              "width": 22,
+              "height": 15,
+              "opacity": 0.4000000059604645,
+              "characters": "6px",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "1095:13093",
+              "name": "0.750rem",
+              "type": "TEXT",
+              "width": 54,
+              "height": 15,
+              "opacity": 0.4000000059604645,
+              "characters": "0.750rem",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "1095:13089",
+          "name": "Small/Regular/02",
+          "type": "TEXT",
+          "width": 38,
+          "height": 8,
+          "opacity": 1,
+          "characters": "Blood Sugar",
+          "fontSize": 6,
+          "reactions": []
+        },
+        {
+          "id": "1095:13106",
+          "name": "Small/Medium/02",
+          "type": "TEXT",
+          "width": 38,
+          "height": 10,
+          "opacity": 1,
+          "characters": "Blood Sugar",
+          "fontSize": 6,
+          "reactions": []
+        },
+        {
+          "id": "1095:13109",
+          "name": "Small/Bold/02",
+          "type": "TEXT",
+          "width": 39,
+          "height": 12,
+          "opacity": 1,
+          "characters": "Blood Sugar",
+          "fontSize": 6,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "1095:13100",
+      "name": "Frame",
+      "type": "FRAME",
+      "width": 237,
+      "height": 34,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 32,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "1095:13101",
+          "name": "Frame",
+          "type": "FRAME",
+          "width": 64,
+          "height": 34,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "1095:13102",
+              "name": "4px",
+              "type": "TEXT",
+              "width": 22,
+              "height": 15,
+              "opacity": 0.4000000059604645,
+              "characters": "4px",
+              "fontSize": 12,
+              "reactions": []
+            },
+            {
+              "id": "1095:13103",
+              "name": "0.500rem",
+              "type": "TEXT",
+              "width": 55,
+              "height": 15,
+              "opacity": 0.4000000059604645,
+              "characters": "0.500rem",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "1095:13099",
+          "name": "Small/Regular/03",
+          "type": "TEXT",
+          "width": 25,
+          "height": 8,
+          "opacity": 1,
+          "characters": "Blood Sugar",
+          "fontSize": 4,
+          "reactions": []
+        },
+        {
+          "id": "1095:13104",
+          "name": "Small/Medium/03",
+          "type": "TEXT",
+          "width": 26,
+          "height": 8,
+          "opacity": 1,
+          "characters": "Blood Sugar",
+          "fontSize": 4,
+          "reactions": []
+        },
+        {
+          "id": "1095:13107",
+          "name": "Small/Bold/03",
+          "type": "TEXT",
+          "width": 26,
+          "height": 8,
+          "opacity": 1,
+          "characters": "Blood Sugar",
+          "fontSize": 4,
+          "reactions": []
+        }
+      ]
+    }
+  ]
+}

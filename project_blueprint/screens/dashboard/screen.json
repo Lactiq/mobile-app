@@ -1,0 +1,918 @@
+{
+  "id": "246:645",
+  "name": "Dashboard",
+  "type": "FRAME",
+  "width": 440,
+  "height": 956,
+  "layoutMode": "NONE",
+  "itemSpacing": 0,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "246:646",
+      "name": "Ellipse 1",
+      "type": "ELLIPSE",
+      "width": 44,
+      "height": 44,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": []
+    },
+    {
+      "id": "246:647",
+      "name": "placerat",
+      "type": "TEXT",
+      "width": 49,
+      "height": 15,
+      "opacity": 1,
+      "characters": "placerat ",
+      "fontSize": 12,
+      "reactions": []
+    },
+    {
+      "id": "246:648",
+      "name": "placerat facilisis",
+      "type": "TEXT",
+      "width": 95,
+      "height": 15,
+      "opacity": 1,
+      "characters": "placerat facilisis",
+      "fontSize": 12,
+      "reactions": []
+    },
+    {
+      "id": "246:649",
+      "name": "placerat facilisis",
+      "type": "TEXT",
+      "width": 132,
+      "height": 19,
+      "opacity": 1,
+      "characters": "placerat facilisis",
+      "fontSize": 16,
+      "reactions": []
+    },
+    {
+      "id": "246:650",
+      "name": "mi:notification",
+      "type": "FRAME",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "NONE",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "246:651",
+          "name": "Vector",
+          "type": "VECTOR",
+          "width": 18.00029945373535,
+          "height": 20.00210189819336,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "246:652",
+      "name": "Frame 33",
+      "type": "FRAME",
+      "width": 101,
+      "height": 120,
+      "layoutMode": "NONE",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "246:653",
+          "name": "Rectangle 13",
+          "type": "RECTANGLE",
+          "width": 101,
+          "height": 120,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "246:654",
+          "name": "Rectangle 14",
+          "type": "RECTANGLE",
+          "width": 48,
+          "height": 42,
+          "cornerRadius": 16,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "246:655",
+          "name": "Collaboration on case studies",
+          "type": "TEXT",
+          "width": 89,
+          "height": 24,
+          "opacity": 1,
+          "characters": "Collaboration on case studies",
+          "fontSize": 10,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "246:656",
+      "name": "Frame 34",
+      "type": "FRAME",
+      "width": 101,
+      "height": 120,
+      "layoutMode": "NONE",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "246:657",
+          "name": "Rectangle 13",
+          "type": "RECTANGLE",
+          "width": 101,
+          "height": 120,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "246:658",
+          "name": "Rectangle 14",
+          "type": "RECTANGLE",
+          "width": 48,
+          "height": 42,
+          "cornerRadius": 16,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "246:659",
+          "name": "Mentorship program",
+          "type": "TEXT",
+          "width": 89,
+          "height": 24,
+          "opacity": 1,
+          "characters": "Mentorship program",
+          "fontSize": 10,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "246:660",
+      "name": "Frame 35",
+      "type": "FRAME",
+      "width": 101,
+      "height": 120,
+      "layoutMode": "NONE",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "246:661",
+          "name": "Rectangle 13",
+          "type": "RECTANGLE",
+          "width": 101,
+          "height": 120,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "246:662",
+          "name": "Rectangle 14",
+          "type": "RECTANGLE",
+          "width": 48,
+          "height": 42,
+          "cornerRadius": 16,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "246:663",
+          "name": "Professional development",
+          "type": "TEXT",
+          "width": 89,
+          "height": 24,
+          "opacity": 1,
+          "characters": "Professional development",
+          "fontSize": 10,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "246:664",
+      "name": "Frame 36",
+      "type": "FRAME",
+      "width": 392,
+      "height": 40,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "246:665",
+          "name": "Search",
+          "type": "TEXT",
+          "width": 40,
+          "height": 15,
+          "opacity": 1,
+          "characters": "Search",
+          "fontSize": 12,
+          "reactions": []
+        },
+        {
+          "id": "246:666",
+          "name": "ri:search-line",
+          "type": "FRAME",
+          "width": 24,
+          "height": 24,
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "246:667",
+              "name": "Vector",
+              "type": "VECTOR",
+              "width": 20.31399917602539,
+              "height": 20.31399917602539,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "246:668",
+      "name": "Frame 38",
+      "type": "FRAME",
+      "width": 214,
+      "height": 94,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 14,
+      "paddingTop": 8,
+      "paddingRight": 16,
+      "paddingBottom": 8,
+      "paddingLeft": 16,
+      "cornerRadius": 8,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "246:669",
+          "name": "placerat facilisis ?",
+          "type": "TEXT",
+          "width": 182,
+          "height": 19,
+          "opacity": 1,
+          "characters": "placerat facilisis ?",
+          "fontSize": 16,
+          "reactions": []
+        },
+        {
+          "id": "246:670",
+          "name": "Frame 37",
+          "type": "FRAME",
+          "width": 182,
+          "height": 45,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "246:671",
+              "name": "Line 1",
+              "type": "LINE",
+              "width": 40,
+              "height": 0,
+              "opacity": 1,
+              "reactions": []
+            },
+            {
+              "id": "246:672",
+              "name": "placerat facilisis laoreet enim. elit odio vel ipsum laoreet elementum Quisque dignissim",
+              "type": "TEXT",
+              "width": 182,
+              "height": 45,
+              "opacity": 1,
+              "characters": "placerat facilisis laoreet enim. elit odio vel ipsum laoreet elementum Quisque dignissim",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "246:673",
+          "name": "Frame 39",
+          "type": "FRAME",
+          "width": 43,
+          "height": 20,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 8,
+          "paddingRight": 8,
+          "paddingBottom": 8,
+          "paddingLeft": 8,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "246:674",
+              "name": "Premium",
+              "type": "TEXT",
+              "width": 34,
+              "height": 10,
+              "opacity": 1,
+              "characters": "Premium",
+              "fontSize": 8,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "246:675",
+      "name": "Frame 42",
+      "type": "FRAME",
+      "width": 214,
+      "height": 94,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 14,
+      "paddingTop": 8,
+      "paddingRight": 16,
+      "paddingBottom": 8,
+      "paddingLeft": 16,
+      "cornerRadius": 8,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "246:676",
+          "name": "placerat facilisis ?",
+          "type": "TEXT",
+          "width": 182,
+          "height": 19,
+          "opacity": 1,
+          "characters": "placerat facilisis ?",
+          "fontSize": 16,
+          "reactions": []
+        },
+        {
+          "id": "246:677",
+          "name": "Frame 37",
+          "type": "FRAME",
+          "width": 182,
+          "height": 45,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "246:678",
+              "name": "Line 1",
+              "type": "LINE",
+              "width": 40,
+              "height": 0,
+              "opacity": 1,
+              "reactions": []
+            },
+            {
+              "id": "246:679",
+              "name": "placerat facilisis laoreet enim. elit odio vel ipsum laoreet elementum Quisque dignissim",
+              "type": "TEXT",
+              "width": 182,
+              "height": 45,
+              "opacity": 1,
+              "characters": "placerat facilisis laoreet enim. elit odio vel ipsum laoreet elementum Quisque dignissim",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "246:680",
+          "name": "Frame 39",
+          "type": "FRAME",
+          "width": 43,
+          "height": 20,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 8,
+          "paddingRight": 8,
+          "paddingBottom": 8,
+          "paddingLeft": 8,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "246:681",
+              "name": "Free",
+              "type": "TEXT",
+              "width": 17,
+              "height": 10,
+              "opacity": 1,
+              "characters": "Free",
+              "fontSize": 8,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "246:682",
+      "name": "Frame 47",
+      "type": "FRAME",
+      "width": 127,
+      "height": 184,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 8,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 8,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "246:683",
+          "name": "Frame 44",
+          "type": "FRAME",
+          "width": 111,
+          "height": 100,
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "246:684",
+              "name": "Frame 45",
+              "type": "FRAME",
+              "width": 111,
+              "height": 100,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "246:685",
+                  "name": "Rectangle 15",
+                  "type": "RECTANGLE",
+                  "width": 111,
+                  "height": 100,
+                  "cornerRadius": 16,
+                  "opacity": 1,
+                  "reactions": []
+                },
+                {
+                  "id": "246:686",
+                  "name": "Line 2",
+                  "type": "LINE",
+                  "width": 134.71450805664062,
+                  "height": 0,
+                  "opacity": 1,
+                  "reactions": []
+                },
+                {
+                  "id": "246:687",
+                  "name": "Line 3",
+                  "type": "LINE",
+                  "width": 135.47323608398438,
+                  "height": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "246:688",
+          "name": "Frame 46",
+          "type": "FRAME",
+          "width": 107,
+          "height": 38,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "246:689",
+              "name": "Placerat facil",
+              "type": "TEXT",
+              "width": 107,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Placerat facil ",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "246:690",
+              "name": "Doctor",
+              "type": "TEXT",
+              "width": 107,
+              "height": 15,
+              "opacity": 1,
+              "characters": "Doctor",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "246:691",
+      "name": "Frame 50",
+      "type": "FRAME",
+      "width": 127,
+      "height": 184,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 8,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 8,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "246:692",
+          "name": "Frame 44",
+          "type": "FRAME",
+          "width": 111,
+          "height": 100,
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "246:693",
+              "name": "Frame 45",
+              "type": "FRAME",
+              "width": 111,
+              "height": 100,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "246:694",
+                  "name": "Rectangle 15",
+                  "type": "RECTANGLE",
+                  "width": 111,
+                  "height": 100,
+                  "cornerRadius": 16,
+                  "opacity": 1,
+                  "reactions": []
+                },
+                {
+                  "id": "246:695",
+                  "name": "Line 2",
+                  "type": "LINE",
+                  "width": 134.71450805664062,
+                  "height": 0,
+                  "opacity": 1,
+                  "reactions": []
+                },
+                {
+                  "id": "246:696",
+                  "name": "Line 3",
+                  "type": "LINE",
+                  "width": 135.47323608398438,
+                  "height": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "246:697",
+          "name": "Frame 46",
+          "type": "FRAME",
+          "width": 107,
+          "height": 38,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "246:698",
+              "name": "Placerat facil",
+              "type": "TEXT",
+              "width": 107,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Placerat facil ",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "246:699",
+              "name": "Doctor",
+              "type": "TEXT",
+              "width": 107,
+              "height": 15,
+              "opacity": 1,
+              "characters": "Doctor",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "246:700",
+      "name": "Frame 51",
+      "type": "FRAME",
+      "width": 127,
+      "height": 184,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 8,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 8,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "246:701",
+          "name": "Frame 44",
+          "type": "FRAME",
+          "width": 111,
+          "height": 100,
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "246:702",
+              "name": "Frame 45",
+              "type": "FRAME",
+              "width": 111,
+              "height": 100,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "246:703",
+                  "name": "Rectangle 15",
+                  "type": "RECTANGLE",
+                  "width": 111,
+                  "height": 100,
+                  "cornerRadius": 16,
+                  "opacity": 1,
+                  "reactions": []
+                },
+                {
+                  "id": "246:704",
+                  "name": "Line 2",
+                  "type": "LINE",
+                  "width": 134.71450805664062,
+                  "height": 0,
+                  "opacity": 1,
+                  "reactions": []
+                },
+                {
+                  "id": "246:705",
+                  "name": "Line 3",
+                  "type": "LINE",
+                  "width": 135.47323608398438,
+                  "height": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "246:706",
+          "name": "Frame 46",
+          "type": "FRAME",
+          "width": 107,
+          "height": 38,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "246:707",
+              "name": "Placerat facil",
+              "type": "TEXT",
+              "width": 107,
+              "height": 19,
+              "opacity": 1,
+              "characters": "Placerat facil ",
+              "fontSize": 16,
+              "reactions": []
+            },
+            {
+              "id": "246:708",
+              "name": "Doctor",
+              "type": "TEXT",
+              "width": 107,
+              "height": 15,
+              "opacity": 1,
+              "characters": "Doctor",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "246:709",
+      "name": "Frame 52",
+      "type": "FRAME",
+      "width": 392,
+      "height": 92,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 32,
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16,
+      "cornerRadius": 16,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "246:710",
+          "name": "Rectangle 16",
+          "type": "RECTANGLE",
+          "width": 60,
+          "height": 60,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "246:711",
+          "name": "Rectangle 17",
+          "type": "RECTANGLE",
+          "width": 60,
+          "height": 60,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "246:712",
+          "name": "Rectangle 18",
+          "type": "RECTANGLE",
+          "width": 60,
+          "height": 60,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "246:713",
+          "name": "Rectangle 19",
+          "type": "RECTANGLE",
+          "width": 60,
+          "height": 60,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "246:714",
+      "name": "placerat facilisis",
+      "type": "TEXT",
+      "width": 132,
+      "height": 19,
+      "opacity": 1,
+      "characters": "placerat facilisis",
+      "fontSize": 16,
+      "reactions": []
+    }
+  ]
+}

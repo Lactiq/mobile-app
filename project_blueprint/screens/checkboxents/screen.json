@@ -1,0 +1,740 @@
+{
+  "id": "2936:27061",
+  "name": "checkboxents",
+  "type": "FRAME",
+  "width": 452,
+  "height": 488,
+  "layoutMode": "VERTICAL",
+  "itemSpacing": 10,
+  "paddingTop": 40,
+  "paddingRight": 40,
+  "paddingBottom": 40,
+  "paddingLeft": 40,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "2936:27062",
+      "name": "Checkbox Component",
+      "type": "FRAME",
+      "width": 372,
+      "height": 408,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 20,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2936:27063",
+          "name": "Badge",
+          "type": "INSTANCE",
+          "width": 95,
+          "height": 20,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 2,
+          "paddingRight": 10,
+          "paddingBottom": 2,
+          "paddingLeft": 10,
+          "cornerRadius": 9999,
+          "opacity": 1,
+          "componentProperties": {
+            "Label#381:7": {
+              "type": "TEXT",
+              "value": "❖ Checkbox"
+            },
+            "Style": {
+              "value": "Default",
+              "type": "VARIANT",
+              "boundVariables": {}
+            },
+            "Variant": {
+              "value": "Outline",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "Style": "Default",
+            "Variant": "Outline"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2936:27063;26:61",
+              "name": "Badge",
+              "type": "TEXT",
+              "width": 75,
+              "height": 16,
+              "opacity": 1,
+              "characters": "❖ Checkbox",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "2936:27064",
+          "name": "Checkbox",
+          "type": "COMPONENT_SET",
+          "width": 372,
+          "height": 368,
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 5,
+          "opacity": 1,
+          "children": [
+            {
+              "id": "2936:27065",
+              "name": "Style=New York, State=Checked",
+              "type": "COMPONENT",
+              "width": 61,
+              "height": 17,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "New York",
+                "State": "Checked"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27066",
+                  "name": "checkbox",
+                  "type": "GROUP",
+                  "width": 16,
+                  "height": 16,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27067",
+                      "name": "background",
+                      "type": "RECTANGLE",
+                      "width": 16,
+                      "height": 16,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "reactions": []
+                    },
+                    {
+                      "id": "2936:27068",
+                      "name": "check",
+                      "type": "INSTANCE",
+                      "width": 14,
+                      "height": 14,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27068;1979:4641",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 7.700073719024658,
+                          "height": 7.233390808105469,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:27069",
+                  "name": "Label",
+                  "type": "TEXT",
+                  "width": 37,
+                  "height": 17,
+                  "opacity": 1,
+                  "characters": "Label",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27070",
+              "name": "Style=New York, State=Checked-SmallText",
+              "type": "COMPONENT",
+              "width": 332,
+              "height": 36,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "New York",
+                "State": "Checked-SmallText"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27071",
+                  "name": "checkbox",
+                  "type": "GROUP",
+                  "width": 16,
+                  "height": 16,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27072",
+                      "name": "background",
+                      "type": "RECTANGLE",
+                      "width": 16,
+                      "height": 16,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "reactions": []
+                    },
+                    {
+                      "id": "2936:27073",
+                      "name": "check",
+                      "type": "INSTANCE",
+                      "width": 14,
+                      "height": 14,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27073;1979:4641",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 7.700073719024658,
+                          "height": 7.233390808105469,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:27074",
+                  "name": "Text",
+                  "type": "FRAME",
+                  "width": 308,
+                  "height": 36,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 4,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27075",
+                      "name": "Label",
+                      "type": "TEXT",
+                      "width": 308,
+                      "height": 17,
+                      "opacity": 1,
+                      "characters": "Label",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "2936:27076",
+                      "name": "You agree to our Terms of Service and Privacy Policy.",
+                      "type": "TEXT",
+                      "width": 308,
+                      "height": 15,
+                      "opacity": 1,
+                      "characters": "You agree to our Terms of Service and Privacy Policy.",
+                      "fontSize": 12,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2936:27077",
+              "name": "Style=New York, State=Uncheck",
+              "type": "COMPONENT",
+              "width": 61,
+              "height": 17,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "New York",
+                "State": "Uncheck"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27078",
+                  "name": "checkbox",
+                  "type": "RECTANGLE",
+                  "width": 16,
+                  "height": 16,
+                  "cornerRadius": 4,
+                  "opacity": 1,
+                  "reactions": []
+                },
+                {
+                  "id": "2936:27079",
+                  "name": "Label",
+                  "type": "TEXT",
+                  "width": 37,
+                  "height": 17,
+                  "opacity": 1,
+                  "characters": "Label",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27080",
+              "name": "Style=New York, State=Uncheck-SmallText",
+              "type": "COMPONENT",
+              "width": 332,
+              "height": 36,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "New York",
+                "State": "Uncheck-SmallText"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27081",
+                  "name": "checkbox",
+                  "type": "RECTANGLE",
+                  "width": 16,
+                  "height": 16,
+                  "cornerRadius": 4,
+                  "opacity": 1,
+                  "reactions": []
+                },
+                {
+                  "id": "2936:27082",
+                  "name": "Text",
+                  "type": "FRAME",
+                  "width": 308,
+                  "height": 36,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 4,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27083",
+                      "name": "Label",
+                      "type": "TEXT",
+                      "width": 308,
+                      "height": 17,
+                      "opacity": 1,
+                      "characters": "Label",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "2936:27084",
+                      "name": "You agree to our Terms of Service and Privacy Policy.",
+                      "type": "TEXT",
+                      "width": 308,
+                      "height": 15,
+                      "opacity": 1,
+                      "characters": "You agree to our Terms of Service and Privacy Policy.",
+                      "fontSize": 12,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2936:27085",
+              "name": "Style=Default, State=Checked",
+              "type": "COMPONENT",
+              "width": 61,
+              "height": 17,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "Default",
+                "State": "Checked"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27086",
+                  "name": "checkbox",
+                  "type": "FRAME",
+                  "width": 16,
+                  "height": 16,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 2,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27087",
+                      "name": "background",
+                      "type": "RECTANGLE",
+                      "width": 16,
+                      "height": 16,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "reactions": []
+                    },
+                    {
+                      "id": "2936:27088",
+                      "name": "check",
+                      "type": "INSTANCE",
+                      "width": 14,
+                      "height": 14,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27088;22:4460",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 9.333333969116211,
+                          "height": 6.4166669845581055,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:27089",
+                  "name": "Label",
+                  "type": "TEXT",
+                  "width": 37,
+                  "height": 17,
+                  "opacity": 1,
+                  "characters": "Label",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27090",
+              "name": "Style=Default, State=Checked-SmallText",
+              "type": "COMPONENT",
+              "width": 332,
+              "height": 36,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "Default",
+                "State": "Checked-SmallText"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27091",
+                  "name": "checkbox",
+                  "type": "FRAME",
+                  "width": 16,
+                  "height": 16,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 2,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27092",
+                      "name": "background",
+                      "type": "RECTANGLE",
+                      "width": 16,
+                      "height": 16,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "reactions": []
+                    },
+                    {
+                      "id": "2936:27093",
+                      "name": "check",
+                      "type": "INSTANCE",
+                      "width": 14,
+                      "height": 14,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27093;22:4460",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 9.333333969116211,
+                          "height": 6.4166669845581055,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:27094",
+                  "name": "Text",
+                  "type": "FRAME",
+                  "width": 308,
+                  "height": 36,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 4,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27095",
+                      "name": "Label",
+                      "type": "TEXT",
+                      "width": 308,
+                      "height": 17,
+                      "opacity": 1,
+                      "characters": "Label",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "2936:27096",
+                      "name": "You agree to our Terms of Service and Privacy Policy.",
+                      "type": "TEXT",
+                      "width": 308,
+                      "height": 15,
+                      "opacity": 1,
+                      "characters": "You agree to our Terms of Service and Privacy Policy.",
+                      "fontSize": 12,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2936:27097",
+              "name": "Style=Default, State=Uncheck",
+              "type": "COMPONENT",
+              "width": 61,
+              "height": 17,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "Default",
+                "State": "Uncheck"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27098",
+                  "name": "checkbox",
+                  "type": "RECTANGLE",
+                  "width": 16,
+                  "height": 16,
+                  "cornerRadius": 4,
+                  "opacity": 1,
+                  "reactions": []
+                },
+                {
+                  "id": "2936:27099",
+                  "name": "Label",
+                  "type": "TEXT",
+                  "width": 37,
+                  "height": 17,
+                  "opacity": 1,
+                  "characters": "Label",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27100",
+              "name": "Style=Default, State=Uncheck-SmallText",
+              "type": "COMPONENT",
+              "width": 332,
+              "height": 36,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "Default",
+                "State": "Uncheck-SmallText"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27101",
+                  "name": "checkbox",
+                  "type": "RECTANGLE",
+                  "width": 16,
+                  "height": 16,
+                  "cornerRadius": 4,
+                  "opacity": 1,
+                  "reactions": []
+                },
+                {
+                  "id": "2936:27102",
+                  "name": "Text",
+                  "type": "FRAME",
+                  "width": 308,
+                  "height": 36,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 4,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27103",
+                      "name": "Label",
+                      "type": "TEXT",
+                      "width": 308,
+                      "height": 17,
+                      "opacity": 1,
+                      "characters": "Label",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "2936:27104",
+                      "name": "You agree to our Terms of Service and Privacy Policy.",
+                      "type": "TEXT",
+                      "width": 308,
+                      "height": 15,
+                      "opacity": 1,
+                      "characters": "You agree to our Terms of Service and Privacy Policy.",
+                      "fontSize": 12,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

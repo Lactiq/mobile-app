@@ -1,0 +1,139 @@
+{
+  "id": "11:2",
+  "name": "Section 1",
+  "type": "SECTION",
+  "width": 435,
+  "height": 257,
+  "children": [
+    {
+      "id": "10:104",
+      "name": "Color",
+      "type": "FRAME",
+      "width": 368,
+      "height": 81,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 28,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "10:105",
+          "name": "Blue/04",
+          "type": "FRAME",
+          "width": 71,
+          "height": 81,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "10:101",
+              "name": "Blue/04",
+              "type": "RECTANGLE",
+              "width": 71,
+              "height": 81,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "10:106",
+          "name": "Blue/03",
+          "type": "FRAME",
+          "width": 71,
+          "height": 81,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "10:100",
+              "name": "Blue/03",
+              "type": "RECTANGLE",
+              "width": 71,
+              "height": 81,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "10:107",
+          "name": "Blue/02",
+          "type": "FRAME",
+          "width": 71,
+          "height": 81,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "10:99",
+              "name": "Blue/02",
+              "type": "RECTANGLE",
+              "width": 71,
+              "height": 81,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "10:108",
+          "name": "Blue/01",
+          "type": "FRAME",
+          "width": 71,
+          "height": 81,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "10:98",
+              "name": "Blue/01",
+              "type": "RECTANGLE",
+              "width": 71,
+              "height": 81,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

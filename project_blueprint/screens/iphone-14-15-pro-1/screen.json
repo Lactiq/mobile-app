@@ -1,0 +1,343 @@
+{
+  "id": "246:720",
+  "name": "iPhone 14 & 15 Pro - 1",
+  "type": "FRAME",
+  "width": 393,
+  "height": 852,
+  "layoutMode": "NONE",
+  "itemSpacing": 0,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "246:721",
+      "name": "Ellipse 1",
+      "type": "ELLIPSE",
+      "width": 64,
+      "height": 64,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": []
+    },
+    {
+      "id": "246:723",
+      "name": "John Thomas",
+      "type": "TEXT",
+      "width": 113,
+      "height": 24,
+      "opacity": 1,
+      "characters": "John Thomas",
+      "fontSize": 16,
+      "reactions": []
+    },
+    {
+      "id": "246:734",
+      "name": "Medical Doctor",
+      "type": "TEXT",
+      "width": 93,
+      "height": 16,
+      "opacity": 1,
+      "characters": "Medical Doctor",
+      "fontSize": 12,
+      "reactions": []
+    },
+    {
+      "id": "246:735",
+      "name": "mi:notification",
+      "type": "FRAME",
+      "width": 32,
+      "height": 32,
+      "layoutMode": "NONE",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "246:736",
+          "name": "Vector",
+          "type": "VECTOR",
+          "width": 24.00040626525879,
+          "height": 26.669475555419922,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "246:1151",
+      "name": "Button",
+      "type": "INSTANCE",
+      "width": 137,
+      "height": 48,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 12,
+      "paddingRight": 40,
+      "paddingBottom": 12,
+      "paddingLeft": 40,
+      "cornerRadius": 24,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Primary",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Property 2": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Property 3": {
+          "value": "No icon",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Primary",
+        "Property 2": "Default",
+        "Property 3": "No icon"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I246:1151;17:49",
+          "name": "Button",
+          "type": "TEXT",
+          "width": 57,
+          "height": 24,
+          "opacity": 1,
+          "characters": "Button",
+          "fontSize": 16,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "246:1216",
+      "name": "search/Icon/Default",
+      "type": "INSTANCE",
+      "width": 345,
+      "height": 48,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "cornerRadius": 16,
+      "opacity": 1,
+      "componentProperties": {},
+      "variantProperties": null,
+      "reactions": [],
+      "children": [
+        {
+          "id": "I246:1216;246:1206",
+          "name": "Search",
+          "type": "TEXT",
+          "width": 55,
+          "height": 24,
+          "opacity": 1,
+          "characters": "Search",
+          "fontSize": 16,
+          "reactions": []
+        },
+        {
+          "id": "I246:1216;273:2915",
+          "name": "Placeholder",
+          "type": "INSTANCE",
+          "width": 20,
+          "height": 20,
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "componentProperties": {
+            "Size": {
+              "value": "20",
+              "type": "VARIANT",
+              "boundVariables": {}
+            },
+            "Theme": {
+              "value": "Regular",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "Size": "20",
+            "Theme": "Regular"
+          },
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "17:82",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "DISSOLVE",
+                  "easing": {
+                    "type": "EASE_OUT"
+                  },
+                  "duration": 0.30000001192092896
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "17:82",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "DISSOLVE",
+                    "easing": {
+                      "type": "EASE_OUT"
+                    },
+                    "duration": 0.30000001192092896
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "I246:1216;273:2915;17:81",
+              "name": "Shape",
+              "type": "VECTOR",
+              "width": 16,
+              "height": 16,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "246:1221",
+      "name": "John Thomas",
+      "type": "TEXT",
+      "width": 113,
+      "height": 24,
+      "opacity": 1,
+      "characters": "John Thomas",
+      "fontSize": 16,
+      "reactions": []
+    },
+    {
+      "id": "246:1225",
+      "name": "simple-icons:codementor",
+      "type": "FRAME",
+      "width": 48,
+      "height": 48,
+      "layoutMode": "NONE",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "246:1226",
+          "name": "Vector",
+          "type": "VECTOR",
+          "width": 48,
+          "height": 32.099998474121094,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "246:1227",
+      "name": "carbon:development",
+      "type": "FRAME",
+      "width": 48,
+      "height": 48,
+      "layoutMode": "NONE",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "246:1228",
+          "name": "Vector",
+          "type": "VECTOR",
+          "width": 27,
+          "height": 30,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        },
+        {
+          "id": "246:1229",
+          "name": "Vector",
+          "type": "VECTOR",
+          "width": 30,
+          "height": 30,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "246:1230",
+      "name": "octicon:discussion-closed-16",
+      "type": "FRAME",
+      "width": 48,
+      "height": 48,
+      "layoutMode": "NONE",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "246:1231",
+          "name": "Vector",
+          "type": "VECTOR",
+          "width": 48,
+          "height": 41.998477935791016,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": []
+        }
+      ]
+    }
+  ]
+}

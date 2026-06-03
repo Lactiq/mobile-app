@@ -1,0 +1,3876 @@
+{
+  "id": "1125:13534",
+  "name": "Reminder",
+  "type": "FRAME",
+  "width": 430,
+  "height": 932,
+  "layoutMode": "NONE",
+  "itemSpacing": 0,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "1125:13535",
+      "name": "Status bar",
+      "type": "INSTANCE",
+      "width": 430,
+      "height": 40,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 16,
+      "paddingBottom": 8,
+      "paddingLeft": 16,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "dark",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "dark"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I1125:13535;274:2941",
+          "name": "Frame 162",
+          "type": "FRAME",
+          "width": 30,
+          "height": 24,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I1125:13535;274:2939",
+              "name": "9:41",
+              "type": "TEXT",
+              "width": 30,
+              "height": 24,
+              "opacity": 1,
+              "characters": "9:41",
+              "fontSize": 16,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "I1125:13535;274:2948",
+          "name": "Frame 166",
+          "type": "FRAME",
+          "width": 98,
+          "height": 24,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I1125:13535;275:3131",
+              "name": "Frame 168",
+              "type": "FRAME",
+              "width": 30,
+              "height": 16,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1125:13535;275:3132",
+                  "name": "Data Bar Vertical",
+                  "type": "INSTANCE",
+                  "width": 16,
+                  "height": 16,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Size": {
+                      "value": "16",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Filled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Size": "16",
+                    "Theme": "Filled"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1125:13535;275:3132;275:3099",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 11,
+                      "height": 12,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I1125:13535;275:3125",
+              "name": "Frame 167",
+              "type": "FRAME",
+              "width": 30,
+              "height": 20,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1125:13535;275:3126",
+                  "name": "WiFi",
+                  "type": "INSTANCE",
+                  "width": 20,
+                  "height": 20,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "State": {
+                      "value": "1",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Size": {
+                      "value": "20",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Filled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "State": "1",
+                    "Size": "20",
+                    "Theme": "Filled"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1125:13535;275:3126;275:3085",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 15.875829696655273,
+                      "height": 11.21227741241455,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I1125:13535;274:2950",
+              "name": "Frame 166",
+              "type": "FRAME",
+              "width": 30,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1125:13535;274:2956",
+                  "name": "Battery",
+                  "type": "INSTANCE",
+                  "width": 24,
+                  "height": 24,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "State": {
+                      "value": "10",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Size": {
+                      "value": "24",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Regular",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "State": "10",
+                    "Size": "24",
+                    "Theme": "Regular"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1125:13535;274:2956;274:2961",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 20.000648498535156,
+                      "height": 12,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1125:13536",
+      "name": "Menu",
+      "type": "INSTANCE",
+      "width": 430,
+      "height": 44,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 16,
+      "paddingBottom": 8,
+      "paddingLeft": 16,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "I1125:13536;1114:15407",
+          "name": "New Button",
+          "type": "INSTANCE",
+          "width": 36,
+          "height": 36,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 8,
+          "paddingRight": 8,
+          "paddingBottom": 8,
+          "paddingLeft": 8,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "957:935",
+                "navigation": "CHANGE_TO",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "957:935",
+                  "navigation": "CHANGE_TO",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            },
+            {
+              "action": {
+                "type": "BACK"
+              },
+              "actions": [
+                {
+                  "type": "BACK"
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "I1125:13536;1114:15407;957:854",
+              "name": "Arrow Right",
+              "type": "INSTANCE",
+              "width": 20,
+              "height": 20,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Size": {
+                  "value": "20",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "Theme": {
+                  "value": "Regular",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Size": "20",
+                "Theme": "Regular"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1125:13536;1114:15407;957:854;70:85",
+                  "name": "Shape",
+                  "type": "VECTOR",
+                  "width": 16,
+                  "height": 13.997360229492188,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I1125:13536;1114:15408",
+          "name": "New Button",
+          "type": "INSTANCE",
+          "width": 61,
+          "height": 16,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "957:869",
+                "navigation": "CHANGE_TO",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "957:869",
+                  "navigation": "CHANGE_TO",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "I1125:13536;1114:15408;957:794",
+              "name": "Frame 6",
+              "type": "FRAME",
+              "width": 61,
+              "height": 16,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1125:13536;1114:15408;957:795",
+                  "name": "Type/B/07",
+                  "type": "TEXT",
+                  "width": 61,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Reminder",
+                  "fontSize": 12,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I1125:13536;1114:15409",
+          "name": "Grid Dots",
+          "type": "INSTANCE",
+          "width": 24,
+          "height": 28,
+          "layoutMode": "NONE",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 2,
+          "paddingBottom": 0,
+          "paddingLeft": 2,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "componentProperties": {
+            "Size": {
+              "value": "20",
+              "type": "VARIANT",
+              "boundVariables": {}
+            },
+            "Theme": {
+              "value": "Filled",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "Size": "20",
+            "Theme": "Filled"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "I1125:13536;1114:15409;1115:15672",
+              "name": "Shape",
+              "type": "VECTOR",
+              "width": 15.5,
+              "height": 15.5,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1125:13545",
+      "name": "Frame 184",
+      "type": "FRAME",
+      "width": 430,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 115,
+      "paddingBottom": 8,
+      "paddingLeft": 115,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "1125:13546",
+          "name": "Rectangle 49",
+          "type": "RECTANGLE",
+          "width": 200,
+          "height": 8,
+          "cornerRadius": 8,
+          "opacity": 1,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "1126:17147",
+      "name": "Frame 513",
+      "type": "FRAME",
+      "width": 430,
+      "height": 252,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "1126:17022",
+          "name": "Month / 2025 / 02 February",
+          "type": "INSTANCE",
+          "width": 398,
+          "height": 220,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "componentProperties": {},
+          "variantProperties": null,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I1126:17022;1125:13749",
+              "name": "Header",
+              "type": "FRAME",
+              "width": 398,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 4,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1126:17022;1125:13751",
+                  "name": "Atoms / Mouth",
+                  "type": "INSTANCE",
+                  "width": 398,
+                  "height": 20,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 0,
+                  "paddingTop": 2,
+                  "paddingRight": 8,
+                  "paddingBottom": 2,
+                  "paddingLeft": 8,
+                  "cornerRadius": 4,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Fill": {
+                      "value": "Yes",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Fill": "Yes"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1126:17022;1125:13751;1125:13615",
+                      "name": "Text",
+                      "type": "TEXT",
+                      "width": 175,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Friday, February, 07, 2025",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I1126:17022;1125:13750",
+              "name": "Grid",
+              "type": "FRAME",
+              "width": 398,
+              "height": 196,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1126:17022;1125:13753",
+                  "name": "Line",
+                  "type": "FRAME",
+                  "width": 398,
+                  "height": 24,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1126:17022;1125:13760",
+                      "name": "Atoms / Month namber",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Active": "Yes"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13760;1125:13600",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 15,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "02",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13762",
+                      "name": "Atoms / Week dey",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13762;1125:13608",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 19,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "Mo",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13764",
+                      "name": "Atoms / Week dey",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13764;1125:13608",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 15,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "Tu",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13766",
+                      "name": "Atoms / Week dey",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13766;1125:13608",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 20,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "We",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13768",
+                      "name": "Atoms / Week dey",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13768;1125:13608",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 15,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "Th",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13770",
+                      "name": "Atoms / Week dey",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13770;1125:13608",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 13,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "Fr",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13772",
+                      "name": "Atoms / Week dey",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "Yes"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13772;1125:13610",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 15,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "Sa",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13774",
+                      "name": "Atoms / Week dey",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "Yes"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13774;1125:13610",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 16,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "Su",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "I1126:17022;1125:13754",
+                  "name": "Line",
+                  "type": "FRAME",
+                  "width": 398,
+                  "height": 24,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1126:17022;1125:13776",
+                      "name": "Atoms / Week namber",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Active": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Active": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13776;1125:13603",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 7,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "5",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13778",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "No",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13778;1125:13585",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 14,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "27",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13780",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "No",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13780;1125:13585",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 15,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "28",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13782",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "No",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13782;1125:13585",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 15,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "29",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13784",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "No",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13784;1125:13585",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 15,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "30",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13786",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "No",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13786;1125:13585",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 12,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "31",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13788",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "Yes",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13788;1125:13583",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 5,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "1",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13790",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "Yes",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13790;1125:13583",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 7,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "2",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "I1126:17022;1125:13755",
+                  "name": "Line",
+                  "type": "FRAME",
+                  "width": 398,
+                  "height": 24,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1126:17022;1125:13792",
+                      "name": "Atoms / Week namber",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Active": "Yes"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13792;1125:13605",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 8,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "6",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13794",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13794;1125:13581",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 7,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "3",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13796",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13796;1125:13581",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 8,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "4",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13798",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13798;1125:13581",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 7,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "5",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13800",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13800;1125:13581",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 8,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "6",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13802",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "Yes",
+                        "Fill": "Yes",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13802;1125:13593",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 8,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "7",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13804",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "Yes",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13804;1125:13583",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 8,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "8",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13806",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "Yes",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13806;1125:13583",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 8,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "9",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "I1126:17022;1125:13756",
+                  "name": "Line",
+                  "type": "FRAME",
+                  "width": 398,
+                  "height": 24,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1126:17022;1125:13808",
+                      "name": "Atoms / Week namber",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Active": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Active": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13808;1125:13603",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 8,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "7",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13810",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13810;1125:13581",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 13,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "10",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13812",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13812;1125:13581",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 9,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "11",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13814",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13814;1125:13581",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 12,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "12",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13816",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13816;1125:13581",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 12,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "13",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13818",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13818;1125:13581",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 13,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "14",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13820",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "Yes",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13820;1125:13583",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 12,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "15",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13822",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "Yes",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13822;1125:13583",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 12,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "16",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "I1126:17022;1125:13757",
+                  "name": "Line",
+                  "type": "FRAME",
+                  "width": 398,
+                  "height": 24,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1126:17022;1125:13824",
+                      "name": "Atoms / Week namber",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Active": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Active": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13824;1125:13603",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 8,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "8",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13826",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13826;1125:13581",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 12,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "17",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13828",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13828;1125:13581",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 12,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "18",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13830",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13830;1125:13581",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 12,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "19",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13832",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13832;1125:13581",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 15,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "20",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13834",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13834;1125:13581",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 12,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "21",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13836",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "Yes",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13836;1125:13583",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 14,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "22",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13838",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "Yes",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13838;1125:13583",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 14,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "23",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "I1126:17022;1125:13758",
+                  "name": "Line",
+                  "type": "FRAME",
+                  "width": 398,
+                  "height": 24,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1126:17022;1125:13840",
+                      "name": "Atoms / Week namber",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Active": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Active": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13840;1125:13603",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 8,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "9",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13842",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13842;1125:13581",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 15,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "24",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13844",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13844;1125:13581",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 14,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "25",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13846",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13846;1125:13581",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 15,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "26",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13848",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13848;1125:13581",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 14,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "27",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13850",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "Yes",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13850;1125:13581",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 15,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "28",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13852",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "Yes",
+                        "Active": "No",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13852;1125:13589",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 5,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "1",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13854",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "Yes",
+                        "Active": "No",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13854;1125:13589",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 7,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "2",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "I1126:17022;1125:13759",
+                  "name": "Line",
+                  "type": "FRAME",
+                  "width": 398,
+                  "height": 24,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1126:17022;1125:13856",
+                      "name": "Atoms / Week namber",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Active": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Active": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13856;1125:13603",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 13,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "10",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13858",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "No",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13858;1125:13585",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 7,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "3",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13860",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "No",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13860;1125:13585",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 8,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "4",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13862",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "No",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13862;1125:13585",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 7,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "5",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13864",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "No",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13864;1125:13585",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 8,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "6",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13866",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "No",
+                        "Active": "No",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13866;1125:13585",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 8,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "7",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13868",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "Yes",
+                        "Active": "No",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13868;1125:13589",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 8,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "8",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1126:17022;1125:13870",
+                      "name": "Atoms / Dey number",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 4,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Weekend": {
+                          "value": "Yes",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Active": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Fill": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        },
+                        "Strok": {
+                          "value": "No",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Weekend": "Yes",
+                        "Active": "No",
+                        "Fill": "No",
+                        "Strok": "No"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1126:17022;1125:13870;1125:13589",
+                          "name": "Text",
+                          "type": "TEXT",
+                          "width": 8,
+                          "height": 16,
+                          "opacity": 1,
+                          "characters": "9",
+                          "fontSize": 12,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1127:17172",
+      "name": "Text field",
+      "type": "INSTANCE",
+      "width": 414,
+      "height": 170,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "cornerRadius": 8,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Light",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Property 2": {
+          "value": "Label only",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Light",
+        "Property 2": "Label only"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I1127:17172;246:1204",
+          "name": "Search",
+          "type": "TEXT",
+          "width": 398,
+          "height": 16,
+          "opacity": 1,
+          "characters": "You have no reminders. Add reminders now",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "1127:17178",
+      "name": "New Button",
+      "type": "INSTANCE",
+      "width": 36,
+      "height": 36,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "cornerRadius": 8,
+      "opacity": 1,
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "957:933",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "957:933",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "1127:17381",
+            "navigation": "NAVIGATE",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "1127:17381",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I1127:17178;957:852",
+          "name": "Add",
+          "type": "INSTANCE",
+          "width": 20,
+          "height": 20,
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "componentProperties": {
+            "Size": {
+              "value": "20",
+              "type": "VARIANT",
+              "boundVariables": {}
+            },
+            "Theme": {
+              "value": "Regular",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "Size": "20",
+            "Theme": "Regular"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "I1127:17178;957:852;280:4590",
+              "name": "Shape",
+              "type": "VECTOR",
+              "width": 15,
+              "height": 15,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

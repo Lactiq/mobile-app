@@ -1,0 +1,3384 @@
+{
+  "id": "2884:10620",
+  "name": "November",
+  "type": "FRAME",
+  "width": 235,
+  "height": 264,
+  "layoutMode": "NONE",
+  "itemSpacing": 0,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "2884:10621",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10621;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 20,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Sun",
+          "fontSize": 10,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10622",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10622;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 20,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Sun",
+          "fontSize": 10,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10623",
+      "name": "Date Button",
+      "type": "FRAME",
+      "width": 198,
+      "height": 24,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 0,
+      "paddingBottom": 2,
+      "paddingLeft": 0,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2884:10624",
+          "name": "Button",
+          "type": "FRAME",
+          "width": 16,
+          "height": 20,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 2,
+          "paddingRight": 2,
+          "paddingBottom": 2,
+          "paddingLeft": 2,
+          "cornerRadius": 2,
+          "opacity": 1,
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "2884:10519",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "2884:10519",
+                  "navigation": "NAVIGATE",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "2884:10625",
+              "name": "Chevron",
+              "type": "INSTANCE",
+              "width": 12,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 260,
+              "opacity": 1,
+              "componentProperties": {
+                "Direction": {
+                  "value": "Left",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "Size": {
+                  "value": "12",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "Theme": {
+                  "value": "Regular",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Direction": "Left",
+                "Size": "12",
+                "Theme": "Regular"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2884:10625;24:136",
+                  "name": "Shape",
+                  "type": "VECTOR",
+                  "width": 4.500000476837158,
+                  "height": 8,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2884:10626",
+          "name": "Frame 1618873223",
+          "type": "FRAME",
+          "width": 134,
+          "height": 20,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "2884:10627",
+              "name": "Month",
+              "type": "INSTANCE",
+              "width": 65,
+              "height": 20,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 10,
+              "paddingTop": 2,
+              "paddingRight": 4,
+              "paddingBottom": 2,
+              "paddingLeft": 4,
+              "cornerRadius": 2,
+              "opacity": 1,
+              "componentProperties": {
+                "Property 1": {
+                  "value": "Month",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Property 1": "Month"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2883:10138",
+                    "navigation": "NAVIGATE",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2883:10138",
+                      "navigation": "NAVIGATE",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_CLICK"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I2884:10627;2883:10100",
+                  "name": "1",
+                  "type": "TEXT",
+                  "width": 53,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "November",
+                  "fontSize": 10,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2884:10628",
+              "name": "Month",
+              "type": "INSTANCE",
+              "width": 65,
+              "height": 20,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 10,
+              "paddingTop": 2,
+              "paddingRight": 4,
+              "paddingBottom": 2,
+              "paddingLeft": 4,
+              "cornerRadius": 2,
+              "opacity": 1,
+              "componentProperties": {
+                "Property 1": {
+                  "value": "Year",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Property 1": "Year"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2883:10139",
+                    "navigation": "NAVIGATE",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2883:10139",
+                      "navigation": "NAVIGATE",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_CLICK"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I2884:10628;2883:10105",
+                  "name": "2025",
+                  "type": "TEXT",
+                  "width": 26,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "2000",
+                  "fontSize": 10,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2884:10629",
+          "name": "Button",
+          "type": "FRAME",
+          "width": 16,
+          "height": 20,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 2,
+          "paddingRight": 2,
+          "paddingBottom": 2,
+          "paddingLeft": 2,
+          "cornerRadius": 2,
+          "opacity": 1,
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "2884:10721",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "2884:10721",
+                  "navigation": "NAVIGATE",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "2884:10630",
+              "name": "Chevron",
+              "type": "INSTANCE",
+              "width": 12,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 260,
+              "opacity": 1,
+              "componentProperties": {
+                "Direction": {
+                  "value": "Right",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "Size": {
+                  "value": "12",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "Theme": {
+                  "value": "Regular",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Direction": "Right",
+                "Size": "12",
+                "Theme": "Regular"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2884:10630;24:112",
+                  "name": "Shape",
+                  "type": "VECTOR",
+                  "width": 4.500000476837158,
+                  "height": 8,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2884:10631",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10631;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 23,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Mon",
+          "fontSize": 10,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10632",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10632;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 23,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Mon",
+          "fontSize": 10,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10633",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10633;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 19,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Tue",
+          "fontSize": 10,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10634",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10634;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 24,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Wed",
+          "fontSize": 10,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10635",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10635;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 20,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Thu",
+          "fontSize": 10,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10636",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10636;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 13,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Fri",
+          "fontSize": 10,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10637",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10637;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 17,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Sat",
+          "fontSize": 10,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10638",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Sunday",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Sunday"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2884:10638;2881:9588",
+          "name": "1",
+          "type": "TEXT",
+          "width": 5,
+          "height": 16,
+          "opacity": 1,
+          "characters": "1",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10639",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Sunday",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Sunday"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2884:10639;2881:9588",
+          "name": "1",
+          "type": "TEXT",
+          "width": 12,
+          "height": 16,
+          "opacity": 1,
+          "characters": "15",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10640",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Sunday",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Sunday"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2884:10640;2881:9588",
+          "name": "1",
+          "type": "TEXT",
+          "width": 8,
+          "height": 16,
+          "opacity": 1,
+          "characters": "8",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10641",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Sunday",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Sunday"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2884:10641;2881:9588",
+          "name": "1",
+          "type": "TEXT",
+          "width": 14,
+          "height": 16,
+          "opacity": 1,
+          "characters": "22",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10642",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Sunday",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Sunday"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2884:10642;2881:9588",
+          "name": "1",
+          "type": "TEXT",
+          "width": 15,
+          "height": 16,
+          "opacity": 1,
+          "characters": "29",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10643",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10643;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 7,
+          "height": 16,
+          "opacity": 1,
+          "characters": "2",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10644",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10644;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 12,
+          "height": 16,
+          "opacity": 1,
+          "characters": "16",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10645",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10645;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 8,
+          "height": 16,
+          "opacity": 1,
+          "characters": "9",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10646",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10646;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 14,
+          "height": 16,
+          "opacity": 1,
+          "characters": "23",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10647",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10647;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 15,
+          "height": 16,
+          "opacity": 1,
+          "characters": "30",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10648",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10648;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 7,
+          "height": 16,
+          "opacity": 1,
+          "characters": "3",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10649",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Event Deafult",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Event Deafult"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10649;2882:9670",
+          "name": "1",
+          "type": "TEXT",
+          "width": 12,
+          "height": 16,
+          "opacity": 1,
+          "characters": "17",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10650",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10650;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 13,
+          "height": 16,
+          "opacity": 1,
+          "characters": "10",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10651",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10651;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 15,
+          "height": 16,
+          "opacity": 1,
+          "characters": "24",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10652",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10652;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 12,
+          "height": 16,
+          "opacity": 1,
+          "characters": "31",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10653",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10653;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 9,
+          "height": 16,
+          "opacity": 1,
+          "characters": "4",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10654",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10654;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 13,
+          "height": 16,
+          "opacity": 1,
+          "characters": "18",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10655",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10655;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 9,
+          "height": 16,
+          "opacity": 1,
+          "characters": "11",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10656",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10656;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 14,
+          "height": 16,
+          "opacity": 1,
+          "characters": "25",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10657",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Inactive",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Inactive"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2884:10657;2882:9668",
+          "name": "1",
+          "type": "TEXT",
+          "width": 4,
+          "height": 16,
+          "opacity": 1,
+          "characters": "1",
+          "fontSize": 10,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10658",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10658;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 8,
+          "height": 16,
+          "opacity": 1,
+          "characters": "6",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10659",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10659;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 15,
+          "height": 16,
+          "opacity": 1,
+          "characters": "20",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10660",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10660;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 12,
+          "height": 16,
+          "opacity": 1,
+          "characters": "13",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10661",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10661;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 15,
+          "height": 16,
+          "opacity": 1,
+          "characters": "27",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10662",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Inactive",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Inactive"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2884:10662;2882:9668",
+          "name": "1",
+          "type": "TEXT",
+          "width": 4,
+          "height": 16,
+          "opacity": 1,
+          "characters": "3",
+          "fontSize": 10,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10663",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10663;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 7,
+          "height": 16,
+          "opacity": 1,
+          "characters": "5",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10664",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10664;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 12,
+          "height": 16,
+          "opacity": 1,
+          "characters": "19",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10665",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10665;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 12,
+          "height": 16,
+          "opacity": 1,
+          "characters": "12",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10666",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Default",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Default"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9570",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9570",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_HOVER"
+          }
+        },
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2881:9569",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2881:9569",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2884:10666;2881:9562",
+          "name": "1",
+          "type": "TEXT",
+          "width": 15,
+          "height": 16,
+          "opacity": 1,
+          "characters": "26",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10667",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Inactive",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Inactive"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2884:10667;2882:9668",
+          "name": "1",
+          "type": "TEXT",
+          "width": 4,
+          "height": 16,
+          "opacity": 1,
+          "characters": "2",
+          "fontSize": 10,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10668",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Saturday",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Saturday"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2884:10668;2881:9590",
+          "name": "1",
+          "type": "TEXT",
+          "width": 8,
+          "height": 16,
+          "opacity": 1,
+          "characters": "7",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10669",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Saturday",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Saturday"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2884:10669;2881:9590",
+          "name": "1",
+          "type": "TEXT",
+          "width": 12,
+          "height": 16,
+          "opacity": 1,
+          "characters": "21",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10670",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Saturday",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Saturday"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2884:10670;2881:9590",
+          "name": "1",
+          "type": "TEXT",
+          "width": 13,
+          "height": 16,
+          "opacity": 1,
+          "characters": "14",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10671",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Saturday",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Saturday"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2884:10671;2881:9590",
+          "name": "1",
+          "type": "TEXT",
+          "width": 15,
+          "height": 16,
+          "opacity": 1,
+          "characters": "28",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2884:10672",
+      "name": "Date Button",
+      "type": "INSTANCE",
+      "width": 24,
+      "height": 24,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 10,
+      "paddingTop": 2,
+      "paddingRight": 10,
+      "paddingBottom": 2,
+      "paddingLeft": 10,
+      "cornerRadius": 2,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Event inactive",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Event inactive"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2884:10672;2882:9674",
+          "name": "1",
+          "type": "TEXT",
+          "width": 7,
+          "height": 16,
+          "opacity": 1,
+          "characters": "4",
+          "fontSize": 10,
+          "reactions": []
+        }
+      ]
+    }
+  ]
+}

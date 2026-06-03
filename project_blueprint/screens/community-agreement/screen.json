@@ -1,0 +1,1208 @@
+{
+  "id": "2343:40309",
+  "name": "Community agreement",
+  "type": "FRAME",
+  "width": 430,
+  "height": 1400,
+  "layoutMode": "VERTICAL",
+  "itemSpacing": 8,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "2343:40328",
+      "name": "Status bar",
+      "type": "INSTANCE",
+      "width": 430,
+      "height": 40,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "dark",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "dark"
+      },
+      "reactions": [],
+      "children": [
+        {
+          "id": "I2343:40328;274:2941",
+          "name": "Frame 162",
+          "type": "FRAME",
+          "width": 30,
+          "height": 24,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2343:40328;274:2939",
+              "name": "9:41",
+              "type": "TEXT",
+              "width": 30,
+              "height": 24,
+              "opacity": 1,
+              "characters": "9:41",
+              "fontSize": 16,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "I2343:40328;274:2948",
+          "name": "Frame 166",
+          "type": "FRAME",
+          "width": 98,
+          "height": 24,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 4,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2343:40328;275:3131",
+              "name": "Frame 168",
+              "type": "FRAME",
+              "width": 30,
+              "height": 16,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2343:40328;275:3132",
+                  "name": "Data Bar Vertical",
+                  "type": "INSTANCE",
+                  "width": 16,
+                  "height": 16,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Size": {
+                      "value": "16",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Filled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Size": "16",
+                    "Theme": "Filled"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2343:40328;275:3132;275:3099",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 11,
+                      "height": 12,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I2343:40328;275:3125",
+              "name": "Frame 167",
+              "type": "FRAME",
+              "width": 30,
+              "height": 20,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2343:40328;275:3126",
+                  "name": "WiFi",
+                  "type": "INSTANCE",
+                  "width": 20,
+                  "height": 20,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "State": {
+                      "value": "1",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Size": {
+                      "value": "20",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Filled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "State": "1",
+                    "Size": "20",
+                    "Theme": "Filled"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2343:40328;275:3126;275:3085",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 15.875829696655273,
+                      "height": 11.21227741241455,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I2343:40328;274:2950",
+              "name": "Frame 166",
+              "type": "FRAME",
+              "width": 30,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2343:40328;274:2956",
+                  "name": "Battery",
+                  "type": "INSTANCE",
+                  "width": 24,
+                  "height": 24,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "State": {
+                      "value": "10",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Size": {
+                      "value": "24",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Regular",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "State": "10",
+                    "Size": "24",
+                    "Theme": "Regular"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2343:40328;274:2956;274:2961",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 20.000648498535156,
+                      "height": 12,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2343:40310",
+      "name": "Frame 188",
+      "type": "FRAME",
+      "width": 80,
+      "height": 80,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2343:40311",
+          "name": "Carenet logo",
+          "type": "INSTANCE",
+          "width": 64,
+          "height": 64,
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "componentProperties": {
+            "Property 1": {
+              "value": "64",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "Property 1": "64"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2343:40311;261:118",
+              "name": "Clip path group",
+              "type": "GROUP",
+              "width": 64,
+              "height": 63.8568115234375,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2343:40311;261:119",
+                  "name": "3d5cc55965",
+                  "type": "GROUP",
+                  "width": 64,
+                  "height": 63.8568115234375,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2343:40311;261:120",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 64,
+                      "height": 63.8568115234375,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I2343:40311;261:121",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 64.1388931274414,
+                  "height": 63.99538803100586,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2343:40311;261:122",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 64.1388931274414,
+                      "height": 63.99538803100586,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I2343:40311;261:123",
+              "name": "Clip path group",
+              "type": "GROUP",
+              "width": 11.66203784942627,
+              "height": 11.635946273803711,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2343:40311;261:124",
+                  "name": "7f5198f3d5",
+                  "type": "GROUP",
+                  "width": 11.66203784942627,
+                  "height": 11.635946273803711,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2343:40311;261:125",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 11.66203784942627,
+                      "height": 11.635946273803711,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I2343:40311;261:126",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 11.66203784942627,
+                  "height": 11.635946273803711,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2343:40311;261:127",
+                      "name": "Clip path group",
+                      "type": "GROUP",
+                      "width": 11.66203784942627,
+                      "height": 11.635946273803711,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2343:40311;261:128",
+                          "name": "8511d6cb0b",
+                          "type": "GROUP",
+                          "width": 11.66203784942627,
+                          "height": 11.635946273803711,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2343:40311;261:129",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 11.66203784942627,
+                              "height": 11.635946273803711,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I2343:40311;261:130",
+                          "name": "Group",
+                          "type": "GROUP",
+                          "width": 11.66203784942627,
+                          "height": 11.635946273803711,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2343:40311;261:131",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 11.66203784942627,
+                              "height": 11.635946273803711,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2343:40312",
+      "name": "Frame 177",
+      "type": "FRAME",
+      "width": 430,
+      "height": 1092,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 8,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2343:40313",
+          "name": "Frame 172",
+          "type": "FRAME",
+          "width": 382,
+          "height": 120,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 8,
+          "paddingRight": 8,
+          "paddingBottom": 8,
+          "paddingLeft": 8,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "2343:40314",
+              "name": "Frame 185",
+              "type": "FRAME",
+              "width": 366,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:40315",
+                  "name": "Carenet Health Services and Telemedicine",
+                  "type": "TEXT",
+                  "width": 366,
+                  "height": 24,
+                  "opacity": 1,
+                  "characters": "Carenet Health Services and Telemedicine",
+                  "fontSize": 16,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2343:40316",
+              "name": "Frame 186",
+              "type": "FRAME",
+              "width": 366,
+              "height": 72,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:40317",
+                  "name": "Want to enjoy more of Carenet? You will be able to publish articles, consult for a fee or free, and be eligible for share revenue!",
+                  "type": "TEXT",
+                  "width": 366,
+                  "height": 72,
+                  "opacity": 1,
+                  "characters": "Want to enjoy more of Carenet? You will be able to publish articles, consult for a fee or free, and be eligible for share revenue!",
+                  "fontSize": 16,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2343:40318",
+          "name": "Frame 183",
+          "type": "FRAME",
+          "width": 382,
+          "height": 384,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 8,
+          "paddingRight": 8,
+          "paddingBottom": 8,
+          "paddingLeft": 8,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "2343:40319",
+              "name": "Frame 185",
+              "type": "FRAME",
+              "width": 366,
+              "height": 192,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:40320",
+                  "name": "As a healthcare provider on Carenet Platform, your consent is required for the collection, use, and secure handling of your personal and professional data. Please acknowledge and provide accurate data which will be collected and stored securely for verification purposes, regulation approval, maintenance of trust and enhancement of service delivery",
+                  "type": "TEXT",
+                  "width": 366,
+                  "height": 192,
+                  "opacity": 1,
+                  "characters": "As a healthcare provider on Carenet Platform, your consent is required for the collection, use, and secure handling of your personal and professional data. Please acknowledge and provide accurate data which will be collected and stored securely for verification purposes, regulation approval, maintenance of trust and enhancement of service delivery  ",
+                  "fontSize": 16,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2343:40321",
+              "name": "Frame 187",
+              "type": "FRAME",
+              "width": 366,
+              "height": 168,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:40322",
+                  "name": "Personal details: Name, email, contact details, KYC data Professional details: Medical license, qualifications, specialty, certifications, professional experience Session details: Consultation history, medical notes and session logs.",
+                  "type": "TEXT",
+                  "width": 366,
+                  "height": 168,
+                  "opacity": 1,
+                  "characters": "Personal details: Name, email, contact details, KYC data\nProfessional details: Medical license, qualifications, specialty, certifications, professional experience\nSession details: Consultation history, medical notes and session logs.",
+                  "fontSize": 16,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2343:40369",
+          "name": "Frame 1618873192",
+          "type": "FRAME",
+          "width": 382,
+          "height": 216,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 8,
+          "paddingRight": 8,
+          "paddingBottom": 8,
+          "paddingLeft": 8,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "2343:40370",
+              "name": "Frame 185",
+              "type": "FRAME",
+              "width": 366,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:40371",
+                  "name": "You have the right at anytime, to",
+                  "type": "TEXT",
+                  "width": 366,
+                  "height": 24,
+                  "opacity": 1,
+                  "characters": "You have the right at anytime, to",
+                  "fontSize": 16,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2343:40372",
+              "name": "Frame 187",
+              "type": "FRAME",
+              "width": 366,
+              "height": 168,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:40373",
+                  "name": "Access and review your data Request corrections or update to the data Withdraw consent or delete personal data Be informed of any data sharing arrangemet with third-party vendors eg. payment processors, pharmacy service etc.",
+                  "type": "TEXT",
+                  "width": 366,
+                  "height": 168,
+                  "opacity": 1,
+                  "characters": "Access and review your data\nRequest corrections or update to the data\nWithdraw consent or delete personal data\nBe informed of any data sharing arrangemet with third-party vendors eg. payment processors, pharmacy service etc. ",
+                  "fontSize": 16,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2343:40374",
+          "name": "Frame 1618873193",
+          "type": "FRAME",
+          "width": 382,
+          "height": 264,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 8,
+          "paddingRight": 8,
+          "paddingBottom": 8,
+          "paddingLeft": 8,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "2343:40375",
+              "name": "Frame 185",
+              "type": "FRAME",
+              "width": 366,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:40376",
+                  "name": "By continuing, you consent to:",
+                  "type": "TEXT",
+                  "width": 366,
+                  "height": 24,
+                  "opacity": 1,
+                  "characters": "By continuing, you consent to:",
+                  "fontSize": 16,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2343:40377",
+              "name": "Frame 187",
+              "type": "FRAME",
+              "width": 366,
+              "height": 216,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:40378",
+                  "name": "The collection, secure storage, and processing of your personal and professional data by Carenet. The sharing of your profile information with patients as needed to facilitate consultations The use of session data for audit, regulatory and billing compliance, where applicable.",
+                  "type": "TEXT",
+                  "width": 366,
+                  "height": 216,
+                  "opacity": 1,
+                  "characters": "The collection, secure storage, and processing of your personal and professional data by Carenet.\nThe sharing of your profile information with patients as needed to facilitate consultations\nThe use of session data for audit, regulatory and billing compliance, where applicable.",
+                  "fontSize": 16,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2343:40323",
+          "name": "Frame 1618873191",
+          "type": "FRAME",
+          "width": 430,
+          "height": 76,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 32,
+          "paddingBottom": 0,
+          "paddingLeft": 32,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "2343:40324",
+              "name": "Button",
+              "type": "INSTANCE",
+              "width": 366,
+              "height": 48,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 12,
+              "paddingRight": 0,
+              "paddingBottom": 12,
+              "paddingLeft": 0,
+              "cornerRadius": 8,
+              "opacity": 1,
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "17:313",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "17:313",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I2343:40324;17:164",
+                  "name": "Button",
+                  "type": "TEXT",
+                  "width": 94,
+                  "height": 24,
+                  "opacity": 1,
+                  "characters": "Learn more",
+                  "fontSize": 16,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2343:40325",
+              "name": "Button",
+              "type": "FRAME",
+              "width": 366,
+              "height": 28,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 4,
+              "paddingRight": 0,
+              "paddingBottom": 4,
+              "paddingLeft": 0,
+              "cornerRadius": 8,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:40326",
+                  "name": "Placeholder",
+                  "type": "INSTANCE",
+                  "width": 20,
+                  "height": 20,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Size": {
+                      "value": "20",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Theme": {
+                      "value": "Regular",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Size": "20",
+                    "Theme": "Regular"
+                  },
+                  "reactions": [
+                    {
+                      "action": {
+                        "type": "NODE",
+                        "destinationId": "17:82",
+                        "navigation": "CHANGE_TO",
+                        "transition": {
+                          "type": "DISSOLVE",
+                          "easing": {
+                            "type": "EASE_OUT"
+                          },
+                          "duration": 0.30000001192092896
+                        },
+                        "resetVideoPosition": false
+                      },
+                      "actions": [
+                        {
+                          "type": "NODE",
+                          "destinationId": "17:82",
+                          "navigation": "CHANGE_TO",
+                          "transition": {
+                            "type": "DISSOLVE",
+                            "easing": {
+                              "type": "EASE_OUT"
+                            },
+                            "duration": 0.30000001192092896
+                          },
+                          "resetVideoPosition": false
+                        }
+                      ],
+                      "trigger": {
+                        "type": "ON_CLICK"
+                      }
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "I2343:40326;17:81",
+                      "name": "Shape",
+                      "type": "VECTOR",
+                      "width": 16,
+                      "height": 16,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2343:40327",
+                  "name": "Agree to consent form.",
+                  "type": "TEXT",
+                  "width": 140,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Agree to consent form.",
+                  "fontSize": 12,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2343:40329",
+      "name": "Frame 1618873193",
+      "type": "FRAME",
+      "width": 430,
+      "height": 164,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 36,
+      "paddingTop": 0,
+      "paddingRight": 32,
+      "paddingBottom": 0,
+      "paddingLeft": 32,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2343:40330",
+          "name": "Frame 1618873192",
+          "type": "FRAME",
+          "width": 366,
+          "height": 104,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "2343:40331",
+              "name": "Frame 183",
+              "type": "FRAME",
+              "width": 366,
+              "height": 48,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "279:3914",
+                    "navigation": "NAVIGATE",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "279:3914",
+                      "navigation": "NAVIGATE",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_CLICK"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "2343:40332",
+                  "name": "Button",
+                  "type": "INSTANCE",
+                  "width": 366,
+                  "height": 48,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 12,
+                  "paddingRight": 40,
+                  "paddingBottom": 12,
+                  "paddingLeft": 40,
+                  "cornerRadius": 8,
+                  "opacity": 1,
+                  "reactions": [
+                    {
+                      "action": {
+                        "type": "NODE",
+                        "destinationId": "17:321",
+                        "navigation": "CHANGE_TO",
+                        "transition": null,
+                        "resetVideoPosition": false
+                      },
+                      "actions": [
+                        {
+                          "type": "NODE",
+                          "destinationId": "17:321",
+                          "navigation": "CHANGE_TO",
+                          "transition": null,
+                          "resetVideoPosition": false
+                        }
+                      ],
+                      "trigger": {
+                        "type": "ON_HOVER"
+                      }
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "I2343:40332;17:276",
+                      "name": "Button",
+                      "type": "TEXT",
+                      "width": 75,
+                      "height": 24,
+                      "opacity": 1,
+                      "characters": "Continue",
+                      "fontSize": 16,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2343:40333",
+              "name": "Frame 189",
+              "type": "FRAME",
+              "width": 366,
+              "height": 48,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2343:40334",
+                  "name": "Button",
+                  "type": "INSTANCE",
+                  "width": 366,
+                  "height": 48,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 12,
+                  "paddingRight": 40,
+                  "paddingBottom": 12,
+                  "paddingLeft": 40,
+                  "cornerRadius": 8,
+                  "opacity": 1,
+                  "reactions": [
+                    {
+                      "action": {
+                        "type": "NODE",
+                        "destinationId": "17:316",
+                        "navigation": "CHANGE_TO",
+                        "transition": null,
+                        "resetVideoPosition": false
+                      },
+                      "actions": [
+                        {
+                          "type": "NODE",
+                          "destinationId": "17:316",
+                          "navigation": "CHANGE_TO",
+                          "transition": null,
+                          "resetVideoPosition": false
+                        }
+                      ],
+                      "trigger": {
+                        "type": "ON_HOVER"
+                      }
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "I2343:40334;17:274",
+                      "name": "Button",
+                      "type": "TEXT",
+                      "width": 56,
+                      "height": 24,
+                      "opacity": 1,
+                      "characters": "Cancel",
+                      "fontSize": 16,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2343:40335",
+          "name": "Frame 184",
+          "type": "FRAME",
+          "width": 366,
+          "height": 24,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 8,
+          "paddingRight": 8,
+          "paddingBottom": 8,
+          "paddingLeft": 8,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "2343:40336",
+              "name": "Rectangle 49",
+              "type": "RECTANGLE",
+              "width": 200,
+              "height": 8,
+              "cornerRadius": 8,
+              "opacity": 1,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

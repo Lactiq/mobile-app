@@ -1,0 +1,1105 @@
+{
+  "id": "2936:27266",
+  "name": "Combobox",
+  "type": "FRAME",
+  "width": 289,
+  "height": 855,
+  "layoutMode": "VERTICAL",
+  "itemSpacing": 10,
+  "paddingTop": 40,
+  "paddingRight": 40,
+  "paddingBottom": 40,
+  "paddingLeft": 40,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "2936:27267",
+      "name": "Combobox Component",
+      "type": "FRAME",
+      "width": 209,
+      "height": 775,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 20,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2936:27268",
+          "name": "Badge",
+          "type": "INSTANCE",
+          "width": 99,
+          "height": 20,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 2,
+          "paddingRight": 10,
+          "paddingBottom": 2,
+          "paddingLeft": 10,
+          "cornerRadius": 9999,
+          "opacity": 1,
+          "componentProperties": {
+            "Label#381:7": {
+              "type": "TEXT",
+              "value": "❖ Combobox"
+            },
+            "Style": {
+              "value": "Default",
+              "type": "VARIANT",
+              "boundVariables": {}
+            },
+            "Variant": {
+              "value": "Outline",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "Style": "Default",
+            "Variant": "Outline"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "I2936:27268;26:61",
+              "name": "Badge",
+              "type": "TEXT",
+              "width": 79,
+              "height": 16,
+              "opacity": 1,
+              "characters": "❖ Combobox",
+              "fontSize": 12,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "2936:27269",
+          "name": "Combobox",
+          "type": "COMPONENT_SET",
+          "width": 209,
+          "height": 735,
+          "layoutMode": "NONE",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 5,
+          "opacity": 1,
+          "children": [
+            {
+              "id": "2936:27270",
+              "name": "Style=New York, State=Open",
+              "type": "COMPONENT",
+              "width": 169,
+              "height": 36,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 3,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "New York",
+                "State": "Open"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2936:27278",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2936:27278",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_CLICK"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "2936:27271",
+                  "name": "Trigger",
+                  "type": "FRAME",
+                  "width": 169,
+                  "height": 36,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 8,
+                  "paddingRight": 16,
+                  "paddingBottom": 8,
+                  "paddingLeft": 16,
+                  "cornerRadius": 6,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27272",
+                      "name": "Select option...",
+                      "type": "TEXT",
+                      "width": 113,
+                      "height": 20,
+                      "opacity": 1,
+                      "characters": "Select option...",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "2936:27273",
+                      "name": "caret-sort",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 0.5,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27273;1979:4627",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 5.759989261627197,
+                          "height": 9.493317604064941,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:27274",
+                  "name": "Popover",
+                  "type": "FRAME",
+                  "width": 169,
+                  "height": 84,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 6,
+                  "opacity": 1,
+                  "reactions": [
+                    {
+                      "action": {
+                        "type": "NODE",
+                        "destinationId": "2936:27278",
+                        "navigation": "CHANGE_TO",
+                        "transition": null,
+                        "resetVideoPosition": false
+                      },
+                      "actions": [
+                        {
+                          "type": "NODE",
+                          "destinationId": "2936:27278",
+                          "navigation": "CHANGE_TO",
+                          "transition": null,
+                          "resetVideoPosition": false
+                        }
+                      ],
+                      "trigger": {
+                        "type": "ON_CLICK"
+                      }
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "2936:27275",
+                      "name": "Input Search",
+                      "type": "INSTANCE",
+                      "width": 169,
+                      "height": 36,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 8,
+                      "paddingTop": 0,
+                      "paddingRight": 12,
+                      "paddingBottom": 0,
+                      "paddingLeft": 12,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Placeholder#2473:4": {
+                          "type": "TEXT",
+                          "value": "Search Project"
+                        },
+                        "Style": {
+                          "value": "New York",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "New York"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27275;2936:27362",
+                          "name": "magnifying-glass",
+                          "type": "INSTANCE",
+                          "width": 16,
+                          "height": 16,
+                          "layoutMode": "NONE",
+                          "itemSpacing": 0,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 0.5,
+                          "componentProperties": {},
+                          "variantProperties": null,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:27275;2936:27362;1979:4979",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 11.733333587646484,
+                              "height": 11.733333587646484,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I2936:27275;2936:27363",
+                          "name": "Input",
+                          "type": "FRAME",
+                          "width": 97,
+                          "height": 36,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 10,
+                          "paddingTop": 8,
+                          "paddingRight": 0,
+                          "paddingBottom": 8,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:27275;2936:27364",
+                              "name": "Search Project",
+                              "type": "TEXT",
+                              "width": 97,
+                              "height": 20,
+                              "opacity": 1,
+                              "characters": "Search Project",
+                              "fontSize": 14,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "2936:27276",
+                      "name": "Content",
+                      "type": "FRAME",
+                      "width": 169,
+                      "height": 48,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 4,
+                      "paddingRight": 4,
+                      "paddingBottom": 4,
+                      "paddingLeft": 4,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "2936:27277",
+                          "name": "Slot",
+                          "type": "INSTANCE",
+                          "width": 161,
+                          "height": 40,
+                          "layoutMode": "NONE",
+                          "itemSpacing": 0,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "componentProperties": {},
+                          "variantProperties": null,
+                          "reactions": [],
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2936:27278",
+              "name": "Style=New York, State=Default",
+              "type": "COMPONENT",
+              "width": 169,
+              "height": 36,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 3,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "New York",
+                "State": "Default"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2936:27270",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2936:27270",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_CLICK"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "2936:27279",
+                  "name": "Trigger",
+                  "type": "FRAME",
+                  "width": 169,
+                  "height": 36,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 8,
+                  "paddingRight": 16,
+                  "paddingBottom": 8,
+                  "paddingLeft": 16,
+                  "cornerRadius": 6,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27280",
+                      "name": "Select option...",
+                      "type": "TEXT",
+                      "width": 113,
+                      "height": 20,
+                      "opacity": 1,
+                      "characters": "Select option...",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "2936:27281",
+                      "name": "caret-sort",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 0.5,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27281;1979:4627",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 5.759989261627197,
+                          "height": 9.493317604064941,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:27282",
+                  "name": "Popover",
+                  "type": "FRAME",
+                  "width": 169,
+                  "height": 92,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 6,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27283",
+                      "name": "Input Search",
+                      "type": "INSTANCE",
+                      "width": 169,
+                      "height": 44,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 8,
+                      "paddingTop": 0,
+                      "paddingRight": 12,
+                      "paddingBottom": 0,
+                      "paddingLeft": 12,
+                      "cornerRadius": 8,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Placeholder#2473:4": {
+                          "type": "TEXT",
+                          "value": "Search Project"
+                        },
+                        "Style": {
+                          "value": "Default",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Default"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27283;2936:27366",
+                          "name": "search",
+                          "type": "INSTANCE",
+                          "width": 16,
+                          "height": 16,
+                          "layoutMode": "NONE",
+                          "itemSpacing": 0,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 0.5,
+                          "componentProperties": {},
+                          "variantProperties": null,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:27283;2936:27366;36:48",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 12,
+                              "height": 12,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I2936:27283;2936:27367",
+                          "name": "Input",
+                          "type": "FRAME",
+                          "width": 97,
+                          "height": 44,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 10,
+                          "paddingTop": 12,
+                          "paddingRight": 0,
+                          "paddingBottom": 12,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:27283;2936:27368",
+                              "name": "Search Project",
+                              "type": "TEXT",
+                              "width": 97,
+                              "height": 20,
+                              "opacity": 1,
+                              "characters": "Search Project",
+                              "fontSize": 14,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "2936:27284",
+                      "name": "Content",
+                      "type": "FRAME",
+                      "width": 169,
+                      "height": 48,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 4,
+                      "paddingRight": 4,
+                      "paddingBottom": 4,
+                      "paddingLeft": 4,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "2936:27285",
+                          "name": "Slot",
+                          "type": "INSTANCE",
+                          "width": 161,
+                          "height": 40,
+                          "layoutMode": "NONE",
+                          "itemSpacing": 0,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "componentProperties": {},
+                          "variantProperties": null,
+                          "reactions": [],
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2936:27286",
+              "name": "Style=Default, State=Open",
+              "type": "COMPONENT",
+              "width": 169,
+              "height": 40,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 3,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "Default",
+                "State": "Open"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2936:27292",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2936:27292",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_CLICK"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "2936:27287",
+                  "name": "Trigger",
+                  "type": "FRAME",
+                  "width": 169,
+                  "height": 40,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 8,
+                  "paddingRight": 16,
+                  "paddingBottom": 8,
+                  "paddingLeft": 16,
+                  "cornerRadius": 6,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27288",
+                      "name": "Select option...",
+                      "type": "TEXT",
+                      "width": 113,
+                      "height": 20,
+                      "opacity": 1,
+                      "characters": "Select option...",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "2936:27289",
+                      "name": "chevrons-up-down",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27289;34:398",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 6.666666507720947,
+                          "height": 10.666666984558105,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:27290",
+                  "name": "Popover",
+                  "type": "FRAME",
+                  "width": 169,
+                  "height": 36,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 6,
+                  "opacity": 1,
+                  "reactions": [
+                    {
+                      "action": {
+                        "type": "NODE",
+                        "destinationId": "2936:27292",
+                        "navigation": "CHANGE_TO",
+                        "transition": null,
+                        "resetVideoPosition": false
+                      },
+                      "actions": [
+                        {
+                          "type": "NODE",
+                          "destinationId": "2936:27292",
+                          "navigation": "CHANGE_TO",
+                          "transition": null,
+                          "resetVideoPosition": false
+                        }
+                      ],
+                      "trigger": {
+                        "type": "ON_CLICK"
+                      }
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "2936:27291",
+                      "name": "Input Search",
+                      "type": "INSTANCE",
+                      "width": 169,
+                      "height": 36,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 8,
+                      "paddingTop": 0,
+                      "paddingRight": 12,
+                      "paddingBottom": 0,
+                      "paddingLeft": 12,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Placeholder#2473:4": {
+                          "type": "TEXT",
+                          "value": "Search Project"
+                        },
+                        "Style": {
+                          "value": "New York",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "New York"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27291;2936:27362",
+                          "name": "magnifying-glass",
+                          "type": "INSTANCE",
+                          "width": 16,
+                          "height": 16,
+                          "layoutMode": "NONE",
+                          "itemSpacing": 0,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 0.5,
+                          "componentProperties": {},
+                          "variantProperties": null,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:27291;2936:27362;1979:4979",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 11.733333587646484,
+                              "height": 11.733333587646484,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I2936:27291;2936:27363",
+                          "name": "Input",
+                          "type": "FRAME",
+                          "width": 97,
+                          "height": 36,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 10,
+                          "paddingTop": 8,
+                          "paddingRight": 0,
+                          "paddingBottom": 8,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:27291;2936:27364",
+                              "name": "Search Project",
+                              "type": "TEXT",
+                              "width": 97,
+                              "height": 20,
+                              "opacity": 1,
+                              "characters": "Search Project",
+                              "fontSize": 14,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2936:27292",
+              "name": "Style=Default, State=Default",
+              "type": "COMPONENT",
+              "width": 169,
+              "height": 40,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 3,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "variantProperties": {
+                "Style": "Default",
+                "State": "Default"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2936:27286",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2936:27286",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_CLICK"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "2936:27293",
+                  "name": "Trigger",
+                  "type": "FRAME",
+                  "width": 169,
+                  "height": 40,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 8,
+                  "paddingRight": 16,
+                  "paddingBottom": 8,
+                  "paddingLeft": 16,
+                  "cornerRadius": 6,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27294",
+                      "name": "Select option...",
+                      "type": "TEXT",
+                      "width": 113,
+                      "height": 20,
+                      "opacity": 1,
+                      "characters": "Select option...",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "2936:27295",
+                      "name": "chevrons-up-down",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27295;34:398",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 6.666666507720947,
+                          "height": 10.666666984558105,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:27296",
+                  "name": "Popover",
+                  "type": "FRAME",
+                  "width": 169,
+                  "height": 92,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 6,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27297",
+                      "name": "Input Search",
+                      "type": "INSTANCE",
+                      "width": 169,
+                      "height": 44,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 8,
+                      "paddingTop": 0,
+                      "paddingRight": 12,
+                      "paddingBottom": 0,
+                      "paddingLeft": 12,
+                      "cornerRadius": 8,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Placeholder#2473:4": {
+                          "type": "TEXT",
+                          "value": "Search Project"
+                        },
+                        "Style": {
+                          "value": "Default",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Default"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27297;2936:27366",
+                          "name": "search",
+                          "type": "INSTANCE",
+                          "width": 16,
+                          "height": 16,
+                          "layoutMode": "NONE",
+                          "itemSpacing": 0,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 0.5,
+                          "componentProperties": {},
+                          "variantProperties": null,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:27297;2936:27366;36:48",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 12,
+                              "height": 12,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I2936:27297;2936:27367",
+                          "name": "Input",
+                          "type": "FRAME",
+                          "width": 97,
+                          "height": 44,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 10,
+                          "paddingTop": 12,
+                          "paddingRight": 0,
+                          "paddingBottom": 12,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:27297;2936:27368",
+                              "name": "Search Project",
+                              "type": "TEXT",
+                              "width": 97,
+                              "height": 20,
+                              "opacity": 1,
+                              "characters": "Search Project",
+                              "fontSize": 14,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "2936:27298",
+                      "name": "Content",
+                      "type": "FRAME",
+                      "width": 169,
+                      "height": 48,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 0,
+                      "paddingTop": 4,
+                      "paddingRight": 4,
+                      "paddingBottom": 4,
+                      "paddingLeft": 4,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "2936:27299",
+                          "name": "Slot",
+                          "type": "INSTANCE",
+                          "width": 161,
+                          "height": 40,
+                          "layoutMode": "NONE",
+                          "itemSpacing": 0,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "componentProperties": {},
+                          "variantProperties": null,
+                          "reactions": [],
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1104 @@
+{
+  "id": "226:272",
+  "name": "splash screen",
+  "type": "FRAME",
+  "width": 430,
+  "height": 932,
+  "layoutMode": "NONE",
+  "itemSpacing": 0,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [
+    {
+      "action": {
+        "type": "NODE",
+        "destinationId": "261:2",
+        "navigation": "NAVIGATE",
+        "transition": null,
+        "resetVideoPosition": false
+      },
+      "actions": [
+        {
+          "type": "NODE",
+          "destinationId": "261:2",
+          "navigation": "NAVIGATE",
+          "transition": null,
+          "resetVideoPosition": false
+        }
+      ],
+      "trigger": {
+        "type": "AFTER_TIMEOUT",
+        "timeout": 0.8
+      }
+    }
+  ],
+  "children": [
+    {
+      "id": "260:783",
+      "name": "Carenet logo",
+      "type": "GROUP",
+      "width": 210.8324432373047,
+      "height": 224.95968627929688,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "260:685",
+          "name": "Clip path group",
+          "type": "GROUP",
+          "width": 144,
+          "height": 144,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:683",
+              "name": "3d5cc55965",
+              "type": "GROUP",
+              "width": 144,
+              "height": 144,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:684",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 144,
+                  "height": 144,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "260:681",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 144.3125,
+              "height": 144.3125,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:682",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 144.3125,
+                  "height": 144.3125,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:694",
+          "name": "Clip path group",
+          "type": "GROUP",
+          "width": 26.23958396911621,
+          "height": 26.23958396911621,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:692",
+              "name": "7f5198f3d5",
+              "type": "GROUP",
+              "width": 26.23958396911621,
+              "height": 26.23958396911621,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:693",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 26.23958396911621,
+                  "height": 26.23958396911621,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "260:686",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 26.23958396911621,
+              "height": 26.23958396911621,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:691",
+                  "name": "Clip path group",
+                  "type": "GROUP",
+                  "width": 26.23958396911621,
+                  "height": 26.23958396911621,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:689",
+                      "name": "8511d6cb0b",
+                      "type": "GROUP",
+                      "width": 26.23958396911621,
+                      "height": 26.23958396911621,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "260:690",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 26.23958396911621,
+                          "height": 26.23958396911621,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "260:687",
+                      "name": "Group",
+                      "type": "GROUP",
+                      "width": 26.23958396911621,
+                      "height": 26.23958396911621,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "260:688",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 26.23958396911621,
+                          "height": 26.23958396911621,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:695",
+          "name": "Group",
+          "type": "GROUP",
+          "width": 31.729167938232422,
+          "height": 31.89583396911621,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:696",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 31.729167938232422,
+              "height": 31.89583396911621,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:697",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 31.729167938232422,
+                  "height": 31.89583396911621,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:698",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 31.729167938232422,
+                      "height": 31.89583396911621,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:699",
+          "name": "Group",
+          "type": "GROUP",
+          "width": 31.1875,
+          "height": 30.666667938232422,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:700",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 31.1875,
+              "height": 30.666667938232422,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:701",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 31.1875,
+                  "height": 30.666667938232422,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:702",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 31.1875,
+                      "height": 30.666667938232422,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:703",
+          "name": "Group",
+          "type": "GROUP",
+          "width": 25.104167938232422,
+          "height": 30.666667938232422,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:704",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 25.104167938232422,
+              "height": 30.666667938232422,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:705",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 25.104167938232422,
+                  "height": 30.666667938232422,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:706",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 25.104167938232422,
+                      "height": 30.666667938232422,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:707",
+          "name": "Group",
+          "type": "GROUP",
+          "width": 20.625,
+          "height": 30.666667938232422,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:708",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 20.625,
+              "height": 30.666667938232422,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:709",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 20.625,
+                  "height": 30.666667938232422,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:710",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 20.625,
+                      "height": 30.666667938232422,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:711",
+          "name": "Group",
+          "type": "GROUP",
+          "width": 26.375,
+          "height": 30.666667938232422,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:712",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 26.375,
+              "height": 30.666667938232422,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:713",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 26.375,
+                  "height": 30.666667938232422,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:714",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 26.375,
+                      "height": 30.666667938232422,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:715",
+          "name": "Group",
+          "type": "GROUP",
+          "width": 20.625,
+          "height": 30.666667938232422,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:716",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 20.625,
+              "height": 30.666667938232422,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:717",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 20.625,
+                  "height": 30.666667938232422,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:718",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 20.625,
+                      "height": 30.666667938232422,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:719",
+          "name": "Group",
+          "type": "GROUP",
+          "width": 26.416667938232422,
+          "height": 30.666667938232422,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:720",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 26.416667938232422,
+              "height": 30.666667938232422,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:721",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 26.416667938232422,
+                  "height": 30.666667938232422,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:722",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 26.416667938232422,
+                      "height": 30.666667938232422,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:723",
+          "name": "Group",
+          "type": "GROUP",
+          "width": 7.0625,
+          "height": 9.375,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:724",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 7.0625,
+              "height": 9.375,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:725",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 7.0625,
+                  "height": 9.375,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:726",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 7.0625,
+                      "height": 9.375,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:727",
+          "name": "Group",
+          "type": "GROUP",
+          "width": 5.875,
+          "height": 9.375,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:728",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 5.875,
+              "height": 9.375,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:729",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 5.875,
+                  "height": 9.375,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:730",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 5.875,
+                      "height": 9.375,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:731",
+          "name": "Group",
+          "type": "GROUP",
+          "width": 8.0625,
+          "height": 9.375,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:732",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 8.0625,
+              "height": 9.375,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:733",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 8.0625,
+                  "height": 9.375,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:734",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 8.0625,
+                      "height": 9.375,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:735",
+          "name": "Group",
+          "type": "GROUP",
+          "width": 5.6041669845581055,
+          "height": 9.375,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:736",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 5.6041669845581055,
+              "height": 9.375,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:737",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 5.6041669845581055,
+                  "height": 9.375,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:738",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 5.6041669845581055,
+                      "height": 9.375,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:739",
+          "name": "Group",
+          "type": "GROUP",
+          "width": 6.958333492279053,
+          "height": 9.375,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:740",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 6.958333492279053,
+              "height": 9.375,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:741",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 6.958333492279053,
+                  "height": 9.375,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:742",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 6.958333492279053,
+                      "height": 9.375,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:743",
+          "name": "Group",
+          "type": "GROUP",
+          "width": 7.0625,
+          "height": 9.375,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:744",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 7.0625,
+              "height": 9.375,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:745",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 7.0625,
+                  "height": 9.375,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:746",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 7.0625,
+                      "height": 9.375,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:750",
+          "name": "Group",
+          "type": "GROUP",
+          "width": 6.6666669845581055,
+          "height": 9.625,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:751",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 6.6666669845581055,
+              "height": 9.625,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:752",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 6.6666669845581055,
+                  "height": 9.625,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:753",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 6.6666669845581055,
+                      "height": 9.625,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:754",
+          "name": "Group",
+          "type": "GROUP",
+          "width": 5.875,
+          "height": 9.375,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:755",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 5.875,
+              "height": 9.375,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:756",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 5.875,
+                  "height": 9.375,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:757",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 5.875,
+                      "height": 9.375,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:758",
+          "name": "Group",
+          "type": "GROUP",
+          "width": 6.6041669845581055,
+          "height": 9.375,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:759",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 6.6041669845581055,
+              "height": 9.375,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:760",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 6.6041669845581055,
+                  "height": 9.375,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:761",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 6.6041669845581055,
+                      "height": 9.375,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:762",
+          "name": "Group",
+          "type": "GROUP",
+          "width": 7.958333492279053,
+          "height": 9.375,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:763",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 7.958333492279053,
+              "height": 9.375,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:764",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 7.958333492279053,
+                  "height": 9.375,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:765",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 7.958333492279053,
+                      "height": 9.375,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:766",
+          "name": "Group",
+          "type": "GROUP",
+          "width": 1.1041667461395264,
+          "height": 9.375,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:767",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 1.1041667461395264,
+              "height": 9.375,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:768",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 1.1041667461395264,
+                  "height": 9.375,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:769",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 1.1041667461395264,
+                      "height": 9.375,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:770",
+          "name": "Group",
+          "type": "GROUP",
+          "width": 7.770833492279053,
+          "height": 9.625,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:771",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 7.770833492279053,
+              "height": 9.625,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:772",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 7.770833492279053,
+                  "height": 9.625,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:773",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 7.770833492279053,
+                      "height": 9.625,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:774",
+          "name": "Group",
+          "type": "GROUP",
+          "width": 5.875,
+          "height": 9.375,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:775",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 5.875,
+              "height": 9.375,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:776",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 5.875,
+                  "height": 9.375,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:777",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 5.875,
+                      "height": 9.375,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "260:778",
+          "name": "Group",
+          "type": "GROUP",
+          "width": 6.6666669845581055,
+          "height": 9.625,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "260:779",
+              "name": "Group",
+              "type": "GROUP",
+              "width": 6.6666669845581055,
+              "height": 9.625,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "260:780",
+                  "name": "Group",
+                  "type": "GROUP",
+                  "width": 6.6666669845581055,
+                  "height": 9.625,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "260:781",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 6.6666669845581055,
+                      "height": 9.625,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

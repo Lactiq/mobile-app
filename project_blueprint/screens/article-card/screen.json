@@ -1,0 +1,1526 @@
+{
+  "id": "1085:14942",
+  "name": "Article Card",
+  "type": "FRAME",
+  "width": 430,
+  "height": 278,
+  "layoutMode": "VERTICAL",
+  "itemSpacing": 8,
+  "paddingTop": 16,
+  "paddingRight": 16,
+  "paddingBottom": 16,
+  "paddingLeft": 16,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "1088:12723",
+      "name": "Frame 347",
+      "type": "FRAME",
+      "width": 414,
+      "height": 16,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 13,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "1088:12724",
+          "name": "Explore article & case studies",
+          "type": "TEXT",
+          "width": 219,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Explore article & case studies",
+          "fontSize": 14,
+          "reactions": []
+        },
+        {
+          "id": "1088:12732",
+          "name": "New Button",
+          "type": "INSTANCE",
+          "width": 68,
+          "height": 16,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "957:888",
+                "navigation": "CHANGE_TO",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "957:888",
+                  "navigation": "CHANGE_TO",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "I1088:12732;957:809",
+              "name": "Frame 6",
+              "type": "FRAME",
+              "width": 56,
+              "height": 16,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1088:12732;957:810",
+                  "name": "Type/B/07",
+                  "type": "TEXT",
+                  "width": 56,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Read more",
+                  "fontSize": 10,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "I1088:12732;957:811",
+              "name": "Arrow Right",
+              "type": "INSTANCE",
+              "width": 12,
+              "height": 12,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Size": {
+                  "value": "12",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "Theme": {
+                  "value": "Regular",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Size": "12",
+                "Theme": "Regular"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1088:12732;957:811;70:101",
+                  "name": "Shape",
+                  "type": "VECTOR",
+                  "width": 9,
+                  "height": 8,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1088:12722",
+      "name": "Frame 468",
+      "type": "FRAME",
+      "width": 408,
+      "height": 222,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "1087:13166",
+          "name": "Component 20",
+          "type": "INSTANCE",
+          "width": 200,
+          "height": 222,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 6,
+          "paddingTop": 8,
+          "paddingRight": 8,
+          "paddingBottom": 8,
+          "paddingLeft": 8,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "componentProperties": {
+            "Property 1": {
+              "value": "Light",
+              "type": "VARIANT",
+              "boundVariables": {}
+            },
+            "Property 2": {
+              "value": "Card",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "Property 1": "Light",
+            "Property 2": "Card"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "I1087:13166;1085:14968",
+              "name": "Frame 139",
+              "type": "FRAME",
+              "width": 184,
+              "height": 94,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "paddingLeft": 8,
+              "cornerRadius": 4,
+              "opacity": 1,
+              "reactions": [],
+              "children": []
+            },
+            {
+              "id": "I1087:13166;1085:14979",
+              "name": "Frame 463",
+              "type": "FRAME",
+              "width": 184,
+              "height": 106,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1087:13166;1085:14969",
+                  "name": "Frame 378",
+                  "type": "FRAME",
+                  "width": 184,
+                  "height": 106,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1087:13166;1085:14970",
+                      "name": "Frame 377",
+                      "type": "FRAME",
+                      "width": 184,
+                      "height": 82,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 2,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1087:13166;1085:14984",
+                          "name": "Frame 464",
+                          "type": "FRAME",
+                          "width": 184,
+                          "height": 32,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 8,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1087:13166;1085:14971",
+                              "name": "The Future of Healthcare: AI & Robiotics in Medicine",
+                              "type": "TEXT",
+                              "width": 186,
+                              "height": 32,
+                              "opacity": 1,
+                              "characters": "The Future of Healthcare: AI & Robiotics in Medicine",
+                              "fontSize": 12,
+                              "reactions": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1087:13166;1085:14972",
+                          "name": "Frame 375",
+                          "type": "FRAME",
+                          "width": 184,
+                          "height": 48,
+                          "layoutMode": "VERTICAL",
+                          "itemSpacing": 0,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1087:13166;1085:14973",
+                              "name": "Explore how AI and robotics are revolutionizing medicine—transforming diagnosticsjughfeiuyhiyhnu8i7n8rhn 87hy h",
+                              "type": "TEXT",
+                              "width": 184,
+                              "height": 32,
+                              "opacity": 1,
+                              "characters": "Explore how AI and robotics are revolutionizing medicine—transforming diagnosticsjughfeiuyhiyhnu8i7n8rhn 87hy h",
+                              "fontSize": 10,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I1087:13166;1085:14974",
+                              "name": "New Button",
+                              "type": "INSTANCE",
+                              "width": 56,
+                              "height": 16,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 0,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 4,
+                              "opacity": 1,
+                              "reactions": [
+                                {
+                                  "action": {
+                                    "type": "NODE",
+                                    "destinationId": "957:869",
+                                    "navigation": "CHANGE_TO",
+                                    "transition": null,
+                                    "resetVideoPosition": false
+                                  },
+                                  "actions": [
+                                    {
+                                      "type": "NODE",
+                                      "destinationId": "957:869",
+                                      "navigation": "CHANGE_TO",
+                                      "transition": null,
+                                      "resetVideoPosition": false
+                                    }
+                                  ],
+                                  "trigger": {
+                                    "type": "ON_HOVER"
+                                  }
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "id": "I1087:13166;1085:14974;957:794",
+                                  "name": "Frame 6",
+                                  "type": "FRAME",
+                                  "width": 56,
+                                  "height": 16,
+                                  "layoutMode": "HORIZONTAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1087:13166;1085:14974;957:795",
+                                      "name": "Type/B/07",
+                                      "type": "TEXT",
+                                      "width": 56,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Read more",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1087:13166;1085:14975",
+                      "name": "Frame 376",
+                      "type": "FRAME",
+                      "width": 184,
+                      "height": 16,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 13,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1087:13166;1085:14998",
+                          "name": "Frame 465",
+                          "type": "FRAME",
+                          "width": 63,
+                          "height": 16,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 8,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1087:13166;1085:14976",
+                              "name": "Nov. 16, 2024",
+                              "type": "TEXT",
+                              "width": 63,
+                              "height": 16,
+                              "opacity": 1,
+                              "characters": "Nov. 16, 2024",
+                              "fontSize": 10,
+                              "reactions": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1087:13166;1087:13141",
+                          "name": "Frame 466",
+                          "type": "FRAME",
+                          "width": 43,
+                          "height": 16,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 8,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1087:13166;1087:13142",
+                              "name": "Dr. Chris",
+                              "type": "TEXT",
+                              "width": 43,
+                              "height": 16,
+                              "opacity": 1,
+                              "characters": "Dr. Chris",
+                              "fontSize": 10,
+                              "reactions": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1087:13166;1087:13143",
+                          "name": "Frame 467",
+                          "type": "FRAME",
+                          "width": 61,
+                          "height": 16,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 8,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1087:13166;1085:14977",
+                              "name": "7 mins. read",
+                              "type": "TEXT",
+                              "width": 61,
+                              "height": 16,
+                              "opacity": 1,
+                              "characters": "7 mins. read",
+                              "fontSize": 10,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1087:13186",
+          "name": "Component 21",
+          "type": "INSTANCE",
+          "width": 200,
+          "height": 222,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 6,
+          "paddingTop": 8,
+          "paddingRight": 8,
+          "paddingBottom": 8,
+          "paddingLeft": 8,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "componentProperties": {
+            "Property 1": {
+              "value": "Light",
+              "type": "VARIANT",
+              "boundVariables": {}
+            },
+            "Property 2": {
+              "value": "Card",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "Property 1": "Light",
+            "Property 2": "Card"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "I1087:13186;1085:14968",
+              "name": "Frame 139",
+              "type": "FRAME",
+              "width": 184,
+              "height": 94,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "paddingLeft": 8,
+              "cornerRadius": 4,
+              "opacity": 1,
+              "reactions": [],
+              "children": []
+            },
+            {
+              "id": "I1087:13186;1085:14979",
+              "name": "Frame 463",
+              "type": "FRAME",
+              "width": 184,
+              "height": 106,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1087:13186;1085:14969",
+                  "name": "Frame 378",
+                  "type": "FRAME",
+                  "width": 184,
+                  "height": 106,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1087:13186;1085:14970",
+                      "name": "Frame 377",
+                      "type": "FRAME",
+                      "width": 184,
+                      "height": 82,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 2,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1087:13186;1085:14984",
+                          "name": "Frame 464",
+                          "type": "FRAME",
+                          "width": 184,
+                          "height": 32,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 8,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1087:13186;1085:14971",
+                              "name": "The Future of Healthcare: AI & Robiotics in Medicine",
+                              "type": "TEXT",
+                              "width": 186,
+                              "height": 32,
+                              "opacity": 1,
+                              "characters": "Mental Health and Emotional Well-Being",
+                              "fontSize": 12,
+                              "reactions": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1087:13186;1085:14972",
+                          "name": "Frame 375",
+                          "type": "FRAME",
+                          "width": 184,
+                          "height": 48,
+                          "layoutMode": "VERTICAL",
+                          "itemSpacing": 0,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1087:13186;1085:14973",
+                              "name": "Explore how AI and robotics are revolutionizing medicine—transforming diagnosticsjughfeiuyhiyhnu8i7n8rhn 87hy h",
+                              "type": "TEXT",
+                              "width": 184,
+                              "height": 32,
+                              "opacity": 1,
+                              "characters": "Stress Management Techniques Backed by Science, Understanding Anxiety.......",
+                              "fontSize": 10,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I1087:13186;1085:14974",
+                              "name": "New Button",
+                              "type": "INSTANCE",
+                              "width": 56,
+                              "height": 16,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 0,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 4,
+                              "opacity": 1,
+                              "reactions": [
+                                {
+                                  "action": {
+                                    "type": "NODE",
+                                    "destinationId": "957:869",
+                                    "navigation": "CHANGE_TO",
+                                    "transition": null,
+                                    "resetVideoPosition": false
+                                  },
+                                  "actions": [
+                                    {
+                                      "type": "NODE",
+                                      "destinationId": "957:869",
+                                      "navigation": "CHANGE_TO",
+                                      "transition": null,
+                                      "resetVideoPosition": false
+                                    }
+                                  ],
+                                  "trigger": {
+                                    "type": "ON_HOVER"
+                                  }
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "id": "I1087:13186;1085:14974;957:794",
+                                  "name": "Frame 6",
+                                  "type": "FRAME",
+                                  "width": 56,
+                                  "height": 16,
+                                  "layoutMode": "HORIZONTAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1087:13186;1085:14974;957:795",
+                                      "name": "Type/B/07",
+                                      "type": "TEXT",
+                                      "width": 56,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Read more",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1087:13186;1085:14975",
+                      "name": "Frame 376",
+                      "type": "FRAME",
+                      "width": 184,
+                      "height": 16,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 13,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1087:13186;1085:14998",
+                          "name": "Frame 465",
+                          "type": "FRAME",
+                          "width": 63,
+                          "height": 16,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 8,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1087:13186;1085:14976",
+                              "name": "Nov. 16, 2024",
+                              "type": "TEXT",
+                              "width": 63,
+                              "height": 16,
+                              "opacity": 1,
+                              "characters": "Nov. 16, 2024",
+                              "fontSize": 10,
+                              "reactions": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1087:13186;1087:13141",
+                          "name": "Frame 466",
+                          "type": "FRAME",
+                          "width": 43,
+                          "height": 16,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 8,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1087:13186;1087:13142",
+                              "name": "Dr. Chris",
+                              "type": "TEXT",
+                              "width": 43,
+                              "height": 16,
+                              "opacity": 1,
+                              "characters": "Dr. Chris",
+                              "fontSize": 10,
+                              "reactions": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1087:13186;1087:13143",
+                          "name": "Frame 467",
+                          "type": "FRAME",
+                          "width": 61,
+                          "height": 16,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 8,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1087:13186;1085:14977",
+                              "name": "7 mins. read",
+                              "type": "TEXT",
+                              "width": 61,
+                              "height": 16,
+                              "opacity": 1,
+                              "characters": "7 mins. read",
+                              "fontSize": 10,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1087:13210",
+          "name": "Component 22",
+          "type": "INSTANCE",
+          "width": 200,
+          "height": 222,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 6,
+          "paddingTop": 8,
+          "paddingRight": 8,
+          "paddingBottom": 8,
+          "paddingLeft": 8,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "componentProperties": {
+            "Property 1": {
+              "value": "Light",
+              "type": "VARIANT",
+              "boundVariables": {}
+            },
+            "Property 2": {
+              "value": "Card",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "Property 1": "Light",
+            "Property 2": "Card"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "I1087:13210;1085:14968",
+              "name": "Frame 139",
+              "type": "FRAME",
+              "width": 184,
+              "height": 94,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "paddingLeft": 8,
+              "cornerRadius": 4,
+              "opacity": 1,
+              "reactions": [],
+              "children": []
+            },
+            {
+              "id": "I1087:13210;1085:14979",
+              "name": "Frame 463",
+              "type": "FRAME",
+              "width": 184,
+              "height": 106,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1087:13210;1085:14969",
+                  "name": "Frame 378",
+                  "type": "FRAME",
+                  "width": 184,
+                  "height": 106,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1087:13210;1085:14970",
+                      "name": "Frame 377",
+                      "type": "FRAME",
+                      "width": 184,
+                      "height": 82,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 2,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1087:13210;1085:14984",
+                          "name": "Frame 464",
+                          "type": "FRAME",
+                          "width": 184,
+                          "height": 32,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 8,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1087:13210;1085:14971",
+                              "name": "The Future of Healthcare: AI & Robiotics in Medicine",
+                              "type": "TEXT",
+                              "width": 186,
+                              "height": 32,
+                              "opacity": 1,
+                              "characters": "Why you should breastfeed for 6 months exclusively",
+                              "fontSize": 12,
+                              "reactions": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1087:13210;1085:14972",
+                          "name": "Frame 375",
+                          "type": "FRAME",
+                          "width": 184,
+                          "height": 48,
+                          "layoutMode": "VERTICAL",
+                          "itemSpacing": 0,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1087:13210;1085:14973",
+                              "name": "Explore how AI and robotics are revolutionizing medicine—transforming diagnosticsjughfeiuyhiyhnu8i7n8rhn 87hy h",
+                              "type": "TEXT",
+                              "width": 184,
+                              "height": 32,
+                              "opacity": 1,
+                              "characters": "New borns need all the micronutrients in their mothers breast milk and ",
+                              "fontSize": 10,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I1087:13210;1085:14974",
+                              "name": "New Button",
+                              "type": "INSTANCE",
+                              "width": 56,
+                              "height": 16,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 0,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 4,
+                              "opacity": 1,
+                              "reactions": [
+                                {
+                                  "action": {
+                                    "type": "NODE",
+                                    "destinationId": "957:869",
+                                    "navigation": "CHANGE_TO",
+                                    "transition": null,
+                                    "resetVideoPosition": false
+                                  },
+                                  "actions": [
+                                    {
+                                      "type": "NODE",
+                                      "destinationId": "957:869",
+                                      "navigation": "CHANGE_TO",
+                                      "transition": null,
+                                      "resetVideoPosition": false
+                                    }
+                                  ],
+                                  "trigger": {
+                                    "type": "ON_HOVER"
+                                  }
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "id": "I1087:13210;1085:14974;957:794",
+                                  "name": "Frame 6",
+                                  "type": "FRAME",
+                                  "width": 56,
+                                  "height": 16,
+                                  "layoutMode": "HORIZONTAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1087:13210;1085:14974;957:795",
+                                      "name": "Type/B/07",
+                                      "type": "TEXT",
+                                      "width": 56,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Read more",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1087:13210;1085:14975",
+                      "name": "Frame 376",
+                      "type": "FRAME",
+                      "width": 184,
+                      "height": 16,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 13,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1087:13210;1085:14998",
+                          "name": "Frame 465",
+                          "type": "FRAME",
+                          "width": 63,
+                          "height": 16,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 8,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1087:13210;1085:14976",
+                              "name": "Nov. 16, 2024",
+                              "type": "TEXT",
+                              "width": 63,
+                              "height": 16,
+                              "opacity": 1,
+                              "characters": "Nov. 16, 2024",
+                              "fontSize": 10,
+                              "reactions": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1087:13210;1087:13141",
+                          "name": "Frame 466",
+                          "type": "FRAME",
+                          "width": 43,
+                          "height": 16,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 8,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1087:13210;1087:13142",
+                              "name": "Dr. Chris",
+                              "type": "TEXT",
+                              "width": 43,
+                              "height": 16,
+                              "opacity": 1,
+                              "characters": "Dr. Chris",
+                              "fontSize": 10,
+                              "reactions": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1087:13210;1087:13143",
+                          "name": "Frame 467",
+                          "type": "FRAME",
+                          "width": 61,
+                          "height": 16,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 8,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1087:13210;1085:14977",
+                              "name": "7 mins. read",
+                              "type": "TEXT",
+                              "width": 61,
+                              "height": 16,
+                              "opacity": 1,
+                              "characters": "7 mins. read",
+                              "fontSize": 10,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1087:13229",
+          "name": "Component 23",
+          "type": "INSTANCE",
+          "width": 200,
+          "height": 222,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 6,
+          "paddingTop": 8,
+          "paddingRight": 8,
+          "paddingBottom": 8,
+          "paddingLeft": 8,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "componentProperties": {
+            "Property 1": {
+              "value": "Light",
+              "type": "VARIANT",
+              "boundVariables": {}
+            },
+            "Property 2": {
+              "value": "Card",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "Property 1": "Light",
+            "Property 2": "Card"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "I1087:13229;1085:14968",
+              "name": "Frame 139",
+              "type": "FRAME",
+              "width": 184,
+              "height": 94,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "paddingLeft": 8,
+              "cornerRadius": 4,
+              "opacity": 1,
+              "reactions": [],
+              "children": []
+            },
+            {
+              "id": "I1087:13229;1085:14979",
+              "name": "Frame 463",
+              "type": "FRAME",
+              "width": 184,
+              "height": 106,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1087:13229;1085:14969",
+                  "name": "Frame 378",
+                  "type": "FRAME",
+                  "width": 184,
+                  "height": 106,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1087:13229;1085:14970",
+                      "name": "Frame 377",
+                      "type": "FRAME",
+                      "width": 184,
+                      "height": 82,
+                      "layoutMode": "VERTICAL",
+                      "itemSpacing": 2,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1087:13229;1085:14984",
+                          "name": "Frame 464",
+                          "type": "FRAME",
+                          "width": 184,
+                          "height": 32,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 8,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1087:13229;1085:14971",
+                              "name": "The Future of Healthcare: AI & Robiotics in Medicine",
+                              "type": "TEXT",
+                              "width": 186,
+                              "height": 32,
+                              "opacity": 1,
+                              "characters": "Six signs you might be your food is harming you",
+                              "fontSize": 12,
+                              "reactions": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1087:13229;1085:14972",
+                          "name": "Frame 375",
+                          "type": "FRAME",
+                          "width": 184,
+                          "height": 48,
+                          "layoutMode": "VERTICAL",
+                          "itemSpacing": 0,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1087:13229;1085:14973",
+                              "name": "Explore how AI and robotics are revolutionizing medicine—transforming diagnosticsjughfeiuyhiyhnu8i7n8rhn 87hy h",
+                              "type": "TEXT",
+                              "width": 184,
+                              "height": 32,
+                              "opacity": 1,
+                              "characters": "If you eat these food, there are signs that you are harming your body. You sh",
+                              "fontSize": 10,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I1087:13229;1085:14974",
+                              "name": "New Button",
+                              "type": "INSTANCE",
+                              "width": 56,
+                              "height": 16,
+                              "layoutMode": "HORIZONTAL",
+                              "itemSpacing": 0,
+                              "paddingTop": 0,
+                              "paddingRight": 0,
+                              "paddingBottom": 0,
+                              "paddingLeft": 0,
+                              "cornerRadius": 4,
+                              "opacity": 1,
+                              "reactions": [
+                                {
+                                  "action": {
+                                    "type": "NODE",
+                                    "destinationId": "957:869",
+                                    "navigation": "CHANGE_TO",
+                                    "transition": null,
+                                    "resetVideoPosition": false
+                                  },
+                                  "actions": [
+                                    {
+                                      "type": "NODE",
+                                      "destinationId": "957:869",
+                                      "navigation": "CHANGE_TO",
+                                      "transition": null,
+                                      "resetVideoPosition": false
+                                    }
+                                  ],
+                                  "trigger": {
+                                    "type": "ON_HOVER"
+                                  }
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "id": "I1087:13229;1085:14974;957:794",
+                                  "name": "Frame 6",
+                                  "type": "FRAME",
+                                  "width": 56,
+                                  "height": 16,
+                                  "layoutMode": "HORIZONTAL",
+                                  "itemSpacing": 0,
+                                  "paddingTop": 0,
+                                  "paddingRight": 0,
+                                  "paddingBottom": 0,
+                                  "paddingLeft": 0,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": [],
+                                  "children": [
+                                    {
+                                      "id": "I1087:13229;1085:14974;957:795",
+                                      "name": "Type/B/07",
+                                      "type": "TEXT",
+                                      "width": 56,
+                                      "height": 16,
+                                      "opacity": 1,
+                                      "characters": "Read more",
+                                      "fontSize": 10,
+                                      "reactions": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1087:13229;1085:14975",
+                      "name": "Frame 376",
+                      "type": "FRAME",
+                      "width": 184,
+                      "height": 16,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 13,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1087:13229;1085:14998",
+                          "name": "Frame 465",
+                          "type": "FRAME",
+                          "width": 63,
+                          "height": 16,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 8,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1087:13229;1085:14976",
+                              "name": "Nov. 16, 2024",
+                              "type": "TEXT",
+                              "width": 63,
+                              "height": 16,
+                              "opacity": 1,
+                              "characters": "Nov. 16, 2024",
+                              "fontSize": 10,
+                              "reactions": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1087:13229;1087:13141",
+                          "name": "Frame 466",
+                          "type": "FRAME",
+                          "width": 43,
+                          "height": 16,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 8,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1087:13229;1087:13142",
+                              "name": "Dr. Chris",
+                              "type": "TEXT",
+                              "width": 43,
+                              "height": 16,
+                              "opacity": 1,
+                              "characters": "Dr. Chris",
+                              "fontSize": 10,
+                              "reactions": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I1087:13229;1087:13143",
+                          "name": "Frame 467",
+                          "type": "FRAME",
+                          "width": 61,
+                          "height": 16,
+                          "layoutMode": "HORIZONTAL",
+                          "itemSpacing": 8,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I1087:13229;1085:14977",
+                              "name": "7 mins. read",
+                              "type": "TEXT",
+                              "width": 61,
+                              "height": 16,
+                              "opacity": 1,
+                              "characters": "7 mins. read",
+                              "fontSize": 10,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

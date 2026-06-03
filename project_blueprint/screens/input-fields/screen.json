@@ -1,0 +1,1476 @@
+{
+  "id": "2936:27579",
+  "name": "Input Fields",
+  "type": "FRAME",
+  "width": 763,
+  "height": 961,
+  "layoutMode": "HORIZONTAL",
+  "itemSpacing": 27,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "2936:27580",
+      "name": "Frame 401",
+      "type": "FRAME",
+      "width": 58,
+      "height": 808,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 96,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "2936:27581",
+          "name": "Default",
+          "type": "TEXT",
+          "width": 48,
+          "height": 17,
+          "opacity": 1,
+          "characters": "Default",
+          "fontSize": 14,
+          "reactions": []
+        },
+        {
+          "id": "2936:27582",
+          "name": "Hover",
+          "type": "TEXT",
+          "width": 40,
+          "height": 17,
+          "opacity": 1,
+          "characters": "Hover",
+          "fontSize": 14,
+          "reactions": []
+        },
+        {
+          "id": "2936:27583",
+          "name": "Focus",
+          "type": "TEXT",
+          "width": 40,
+          "height": 17,
+          "opacity": 1,
+          "characters": "Focus",
+          "fontSize": 14,
+          "reactions": []
+        },
+        {
+          "id": "2936:27584",
+          "name": "Active",
+          "type": "TEXT",
+          "width": 42,
+          "height": 17,
+          "opacity": 1,
+          "characters": "Active",
+          "fontSize": 14,
+          "reactions": []
+        },
+        {
+          "id": "2936:27585",
+          "name": "Entered",
+          "type": "TEXT",
+          "width": 52,
+          "height": 17,
+          "opacity": 1,
+          "characters": "Entered",
+          "fontSize": 14,
+          "reactions": []
+        },
+        {
+          "id": "2936:27586",
+          "name": "Disabled",
+          "type": "TEXT",
+          "width": 58,
+          "height": 17,
+          "opacity": 1,
+          "characters": "Disabled",
+          "fontSize": 14,
+          "reactions": []
+        },
+        {
+          "id": "2936:27587",
+          "name": "Valid",
+          "type": "TEXT",
+          "width": 33,
+          "height": 17,
+          "opacity": 1,
+          "characters": "Valid",
+          "fontSize": 14,
+          "reactions": []
+        },
+        {
+          "id": "2936:27588",
+          "name": "Invalid",
+          "type": "TEXT",
+          "width": 43,
+          "height": 17,
+          "opacity": 1,
+          "characters": "Invalid",
+          "fontSize": 14,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2936:27589",
+      "name": "desktop input",
+      "type": "COMPONENT_SET",
+      "width": 678,
+      "height": 961,
+      "layoutMode": "NONE",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 5,
+      "opacity": 1,
+      "children": [
+        {
+          "id": "2936:27590",
+          "name": "Property 1=Default",
+          "type": "COMPONENT",
+          "width": 420,
+          "height": 80,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "variantProperties": {
+            "Property 1": "Default"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:27591",
+              "name": "Frame 105",
+              "type": "FRAME",
+              "width": 83,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27592",
+                  "name": "First Name",
+                  "type": "TEXT",
+                  "width": 83,
+                  "height": 24,
+                  "opacity": 1,
+                  "characters": "First Name",
+                  "fontSize": 16,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27593",
+              "name": "Frame 402",
+              "type": "FRAME",
+              "width": 420,
+              "height": 48,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 12,
+              "paddingRight": 16,
+              "paddingBottom": 12,
+              "paddingLeft": 16,
+              "cornerRadius": 6,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27594",
+                  "name": "Belrah",
+                  "type": "TEXT",
+                  "width": 356,
+                  "height": 23,
+                  "opacity": 1,
+                  "characters": "Belrah",
+                  "fontSize": 16,
+                  "reactions": []
+                },
+                {
+                  "id": "2936:27595",
+                  "name": "vuesax/linear/profile-circle",
+                  "type": "INSTANCE",
+                  "width": 24,
+                  "height": 24,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {},
+                  "variantProperties": null,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:27595;98:24758",
+                      "name": "vuesax/linear/profile-circle",
+                      "type": "GROUP",
+                      "width": 24,
+                      "height": 24,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27595;98:24759",
+                          "name": "profile-circle",
+                          "type": "GROUP",
+                          "width": 24,
+                          "height": 24,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:27595;98:24760",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 6.559999465942383,
+                              "height": 6.549999713897705,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I2936:27595;98:24761",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 13.479999542236328,
+                              "height": 6.565001010894775,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I2936:27595;98:24762",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 20,
+                              "height": 20,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I2936:27595;98:24763",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 24,
+                              "height": 24,
+                              "cornerRadius": 0,
+                              "opacity": 0,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:27596",
+          "name": "Property 1=Hover",
+          "type": "COMPONENT",
+          "width": 420,
+          "height": 80,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "variantProperties": {
+            "Property 1": "Hover"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:27597",
+              "name": "Frame 105",
+              "type": "FRAME",
+              "width": 83,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27598",
+                  "name": "First Name",
+                  "type": "TEXT",
+                  "width": 83,
+                  "height": 24,
+                  "opacity": 1,
+                  "characters": "First Name",
+                  "fontSize": 16,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27599",
+              "name": "Frame 402",
+              "type": "FRAME",
+              "width": 420,
+              "height": 48,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 12,
+              "paddingRight": 16,
+              "paddingBottom": 12,
+              "paddingLeft": 16,
+              "cornerRadius": 6,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27600",
+                  "name": "Belrah",
+                  "type": "TEXT",
+                  "width": 356,
+                  "height": 23,
+                  "opacity": 1,
+                  "characters": "Belrah",
+                  "fontSize": 16,
+                  "reactions": []
+                },
+                {
+                  "id": "2936:27601",
+                  "name": "vuesax/linear/profile-circle",
+                  "type": "INSTANCE",
+                  "width": 24,
+                  "height": 24,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {},
+                  "variantProperties": null,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:27601;98:24758",
+                      "name": "vuesax/linear/profile-circle",
+                      "type": "GROUP",
+                      "width": 24,
+                      "height": 24,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27601;98:24759",
+                          "name": "profile-circle",
+                          "type": "GROUP",
+                          "width": 24,
+                          "height": 24,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:27601;98:24760",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 6.559999465942383,
+                              "height": 6.549999713897705,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I2936:27601;98:24761",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 13.479999542236328,
+                              "height": 6.565001010894775,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I2936:27601;98:24762",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 20,
+                              "height": 20,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I2936:27601;98:24763",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 24,
+                              "height": 24,
+                              "cornerRadius": 0,
+                              "opacity": 0,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:27602",
+          "name": "Property 1=Focus",
+          "type": "COMPONENT",
+          "width": 420,
+          "height": 80,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "variantProperties": {
+            "Property 1": "Focus"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:27603",
+              "name": "Frame 105",
+              "type": "FRAME",
+              "width": 83,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27604",
+                  "name": "First Name",
+                  "type": "TEXT",
+                  "width": 83,
+                  "height": 24,
+                  "opacity": 1,
+                  "characters": "First Name",
+                  "fontSize": 16,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27605",
+              "name": "Frame 402",
+              "type": "FRAME",
+              "width": 420,
+              "height": 48,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 12,
+              "paddingTop": 12,
+              "paddingRight": 16,
+              "paddingBottom": 12,
+              "paddingLeft": 16,
+              "cornerRadius": 6,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27606",
+                  "name": "Belrah",
+                  "type": "TEXT",
+                  "width": 352,
+                  "height": 23,
+                  "opacity": 1,
+                  "characters": "Belrah",
+                  "fontSize": 16,
+                  "reactions": []
+                },
+                {
+                  "id": "2936:27607",
+                  "name": "account_circle",
+                  "type": "FRAME",
+                  "width": 24,
+                  "height": 24,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:27608",
+                      "name": "vuesax/linear/profile-circle",
+                      "type": "INSTANCE",
+                      "width": 24,
+                      "height": 24,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27608;98:24758",
+                          "name": "vuesax/linear/profile-circle",
+                          "type": "GROUP",
+                          "width": 24,
+                          "height": 24,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:27608;98:24759",
+                              "name": "profile-circle",
+                              "type": "GROUP",
+                              "width": 24,
+                              "height": 24,
+                              "opacity": 1,
+                              "reactions": [],
+                              "children": [
+                                {
+                                  "id": "I2936:27608;98:24760",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 6.559999465942383,
+                                  "height": 6.549999713897705,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                },
+                                {
+                                  "id": "I2936:27608;98:24761",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 13.479999542236328,
+                                  "height": 6.565001010894775,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                },
+                                {
+                                  "id": "I2936:27608;98:24762",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 20,
+                                  "height": 20,
+                                  "cornerRadius": 0,
+                                  "opacity": 1,
+                                  "reactions": []
+                                },
+                                {
+                                  "id": "I2936:27608;98:24763",
+                                  "name": "Vector",
+                                  "type": "VECTOR",
+                                  "width": 24,
+                                  "height": 24,
+                                  "cornerRadius": 0,
+                                  "opacity": 0,
+                                  "reactions": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:27609",
+          "name": "Property 1=Active",
+          "type": "COMPONENT",
+          "width": 420,
+          "height": 80,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "variantProperties": {
+            "Property 1": "Active"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:27610",
+              "name": "Frame 105",
+              "type": "FRAME",
+              "width": 83,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27611",
+                  "name": "First Name",
+                  "type": "TEXT",
+                  "width": 83,
+                  "height": 24,
+                  "opacity": 1,
+                  "characters": "First Name",
+                  "fontSize": 16,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27612",
+              "name": "Frame 402",
+              "type": "FRAME",
+              "width": 420,
+              "height": 48,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 12,
+              "paddingRight": 16,
+              "paddingBottom": 12,
+              "paddingLeft": 16,
+              "cornerRadius": 6,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27613",
+                  "name": "|",
+                  "type": "TEXT",
+                  "width": 356,
+                  "height": 24,
+                  "opacity": 1,
+                  "characters": "|",
+                  "fontSize": 16,
+                  "reactions": []
+                },
+                {
+                  "id": "2936:27614",
+                  "name": "vuesax/linear/profile-circle",
+                  "type": "INSTANCE",
+                  "width": 24,
+                  "height": 24,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {},
+                  "variantProperties": null,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:27614;98:24758",
+                      "name": "vuesax/linear/profile-circle",
+                      "type": "GROUP",
+                      "width": 24,
+                      "height": 24,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27614;98:24759",
+                          "name": "profile-circle",
+                          "type": "GROUP",
+                          "width": 24,
+                          "height": 24,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:27614;98:24760",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 6.559999465942383,
+                              "height": 6.549999713897705,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I2936:27614;98:24761",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 13.479999542236328,
+                              "height": 6.565001010894775,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I2936:27614;98:24762",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 20,
+                              "height": 20,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I2936:27614;98:24763",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 24,
+                              "height": 24,
+                              "cornerRadius": 0,
+                              "opacity": 0,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:27615",
+          "name": "Property 1=Entered",
+          "type": "COMPONENT",
+          "width": 420,
+          "height": 80,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "variantProperties": {
+            "Property 1": "Entered"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:27616",
+              "name": "Frame 105",
+              "type": "FRAME",
+              "width": 83,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27617",
+                  "name": "First Name",
+                  "type": "TEXT",
+                  "width": 83,
+                  "height": 24,
+                  "opacity": 1,
+                  "characters": "First Name",
+                  "fontSize": 16,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27618",
+              "name": "Frame 402",
+              "type": "FRAME",
+              "width": 420,
+              "height": 48,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 12,
+              "paddingRight": 16,
+              "paddingBottom": 12,
+              "paddingLeft": 16,
+              "cornerRadius": 6,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27619",
+                  "name": "Belrah",
+                  "type": "TEXT",
+                  "width": 356,
+                  "height": 23,
+                  "opacity": 1,
+                  "characters": "Belrah",
+                  "fontSize": 16,
+                  "reactions": []
+                },
+                {
+                  "id": "2936:27620",
+                  "name": "vuesax/linear/profile-circle",
+                  "type": "INSTANCE",
+                  "width": 24,
+                  "height": 24,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {},
+                  "variantProperties": null,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:27620;98:24758",
+                      "name": "vuesax/linear/profile-circle",
+                      "type": "GROUP",
+                      "width": 24,
+                      "height": 24,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27620;98:24759",
+                          "name": "profile-circle",
+                          "type": "GROUP",
+                          "width": 24,
+                          "height": 24,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:27620;98:24760",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 6.559999465942383,
+                              "height": 6.549999713897705,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I2936:27620;98:24761",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 13.479999542236328,
+                              "height": 6.565001010894775,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I2936:27620;98:24762",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 20,
+                              "height": 20,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I2936:27620;98:24763",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 24,
+                              "height": 24,
+                              "cornerRadius": 0,
+                              "opacity": 0,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:27621",
+          "name": "Property 1=Disabled",
+          "type": "COMPONENT",
+          "width": 420,
+          "height": 80,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "variantProperties": {
+            "Property 1": "Disabled"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:27622",
+              "name": "Frame 105",
+              "type": "FRAME",
+              "width": 83,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27623",
+                  "name": "First Name",
+                  "type": "TEXT",
+                  "width": 83,
+                  "height": 24,
+                  "opacity": 1,
+                  "characters": "First Name",
+                  "fontSize": 16,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27624",
+              "name": "Frame 402",
+              "type": "FRAME",
+              "width": 420,
+              "height": 48,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 12,
+              "paddingRight": 16,
+              "paddingBottom": 12,
+              "paddingLeft": 16,
+              "cornerRadius": 6,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27625",
+                  "name": "Belrah",
+                  "type": "TEXT",
+                  "width": 356,
+                  "height": 23,
+                  "opacity": 1,
+                  "characters": "Belrah",
+                  "fontSize": 16,
+                  "reactions": []
+                },
+                {
+                  "id": "2936:27626",
+                  "name": "vuesax/linear/profile-circle",
+                  "type": "INSTANCE",
+                  "width": 24,
+                  "height": 24,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {},
+                  "variantProperties": null,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:27626;98:24758",
+                      "name": "vuesax/linear/profile-circle",
+                      "type": "GROUP",
+                      "width": 24,
+                      "height": 24,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27626;98:24759",
+                          "name": "profile-circle",
+                          "type": "GROUP",
+                          "width": 24,
+                          "height": 24,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:27626;98:24760",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 6.559999465942383,
+                              "height": 6.549999713897705,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I2936:27626;98:24761",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 13.479999542236328,
+                              "height": 6.565001010894775,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I2936:27626;98:24762",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 20,
+                              "height": 20,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I2936:27626;98:24763",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 24,
+                              "height": 24,
+                              "cornerRadius": 0,
+                              "opacity": 0,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:27627",
+          "name": "Property 1=Valid",
+          "type": "COMPONENT",
+          "width": 420,
+          "height": 80,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "variantProperties": {
+            "Property 1": "Valid"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:27628",
+              "name": "Frame 105",
+              "type": "FRAME",
+              "width": 83,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27629",
+                  "name": "First Name",
+                  "type": "TEXT",
+                  "width": 83,
+                  "height": 24,
+                  "opacity": 1,
+                  "characters": "First Name",
+                  "fontSize": 16,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27630",
+              "name": "Frame 402",
+              "type": "FRAME",
+              "width": 420,
+              "height": 48,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 12,
+              "paddingRight": 16,
+              "paddingBottom": 12,
+              "paddingLeft": 16,
+              "cornerRadius": 6,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27631",
+                  "name": "Belrah",
+                  "type": "TEXT",
+                  "width": 356,
+                  "height": 23,
+                  "opacity": 1,
+                  "characters": "Belrah",
+                  "fontSize": 16,
+                  "reactions": []
+                },
+                {
+                  "id": "2936:27632",
+                  "name": "vuesax/linear/profile-circle",
+                  "type": "INSTANCE",
+                  "width": 24,
+                  "height": 24,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {},
+                  "variantProperties": null,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:27632;98:24758",
+                      "name": "vuesax/linear/profile-circle",
+                      "type": "GROUP",
+                      "width": 24,
+                      "height": 24,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27632;98:24759",
+                          "name": "profile-circle",
+                          "type": "GROUP",
+                          "width": 24,
+                          "height": 24,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:27632;98:24760",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 6.559999465942383,
+                              "height": 6.549999713897705,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I2936:27632;98:24761",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 13.479999542236328,
+                              "height": 6.565001010894775,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I2936:27632;98:24762",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 20,
+                              "height": 20,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I2936:27632;98:24763",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 24,
+                              "height": 24,
+                              "cornerRadius": 0,
+                              "opacity": 0,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:27633",
+          "name": "Property 1=Error",
+          "type": "COMPONENT",
+          "width": 420,
+          "height": 103,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "variantProperties": {
+            "Property 1": "Error"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:27634",
+              "name": "Frame 105",
+              "type": "FRAME",
+              "width": 83,
+              "height": 24,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27635",
+                  "name": "First Name",
+                  "type": "TEXT",
+                  "width": 83,
+                  "height": 24,
+                  "opacity": 1,
+                  "characters": "First Name",
+                  "fontSize": 16,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27636",
+              "name": "Frame 402",
+              "type": "FRAME",
+              "width": 420,
+              "height": 48,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 12,
+              "paddingRight": 16,
+              "paddingBottom": 12,
+              "paddingLeft": 16,
+              "cornerRadius": 6,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27637",
+                  "name": "Belrah",
+                  "type": "TEXT",
+                  "width": 356,
+                  "height": 23,
+                  "opacity": 1,
+                  "characters": "Belrah",
+                  "fontSize": 16,
+                  "reactions": []
+                },
+                {
+                  "id": "2936:27638",
+                  "name": "vuesax/linear/profile-circle",
+                  "type": "INSTANCE",
+                  "width": 24,
+                  "height": 24,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {},
+                  "variantProperties": null,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:27638;98:24758",
+                      "name": "vuesax/linear/profile-circle",
+                      "type": "GROUP",
+                      "width": 24,
+                      "height": 24,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:27638;98:24759",
+                          "name": "profile-circle",
+                          "type": "GROUP",
+                          "width": 24,
+                          "height": 24,
+                          "opacity": 1,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:27638;98:24760",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 6.559999465942383,
+                              "height": 6.549999713897705,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I2936:27638;98:24761",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 13.479999542236328,
+                              "height": 6.565001010894775,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I2936:27638;98:24762",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 20,
+                              "height": 20,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            },
+                            {
+                              "id": "I2936:27638;98:24763",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 24,
+                              "height": 24,
+                              "cornerRadius": 0,
+                              "opacity": 0,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2936:27639",
+              "name": "Frame 403",
+              "type": "FRAME",
+              "width": 85,
+              "height": 15,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:27640",
+                  "name": "ERROR MESSAGE",
+                  "type": "TEXT",
+                  "width": 85,
+                  "height": 15,
+                  "opacity": 1,
+                  "characters": "ERROR MESSAGE",
+                  "fontSize": 10,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

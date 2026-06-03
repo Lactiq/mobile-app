@@ -1,0 +1,672 @@
+{
+  "id": "1748:17520",
+  "name": "Flow chart",
+  "type": "SECTION",
+  "width": 3903,
+  "height": 2596,
+  "children": [
+    {
+      "id": "1748:17521",
+      "name": "Start",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17522",
+      "name": "Create Account / Login",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17523",
+      "name": "Account Creation Method",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17524",
+      "name": "Enter Email",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17719",
+      "name": "Enter Phone number",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17774",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 143.5,
+      "height": 0,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17769",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 143.5,
+      "height": 0,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17752",
+      "name": "Enter Phone number",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17525",
+      "name": "Verify Email",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17526",
+      "name": "Dashboard",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17527",
+      "name": "Link Social Account",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17528",
+      "name": "Ask a question/Post a feed",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17529",
+      "name": "Write text in textbox",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17530",
+      "name": "Like/Comment/Share/Reply",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17531",
+      "name": "Bookmark option",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17532",
+      "name": "Profile",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17533",
+      "name": "Notifications",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17534",
+      "name": "Settings",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17535",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 143.5,
+      "height": 0,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17536",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 143.5,
+      "height": 0,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17725",
+      "name": "Email",
+      "type": "CONNECTOR",
+      "width": 172.5,
+      "height": 316,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17729",
+      "name": "Phone number",
+      "type": "CONNECTOR",
+      "width": 183.5,
+      "height": 104.74555206298828,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17538",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 143.5,
+      "height": 0,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17711",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 143.5,
+      "height": 0,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17715",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 143.5,
+      "height": 0,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17765",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 143.5,
+      "height": 0,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17539",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 143.5,
+      "height": 316,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17540",
+      "name": "Social Link",
+      "type": "CONNECTOR",
+      "width": 327.5,
+      "height": 196.699951171875,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17541",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 303.5,
+      "height": 176.199951171875,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17542",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 119.5,
+      "height": 486.800048828125,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17543",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 127.5,
+      "height": 0,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17544",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 127.5,
+      "height": 0,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17545",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 47.5,
+      "height": 64,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17546",
+      "name": "Publish article",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17923",
+      "name": "Call a doctor",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17547",
+      "name": "Read article",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17548",
+      "name": "Menu Options/Side Nav bar",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17549",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 544,
+      "height": 250.5,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17550",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 208,
+      "height": 250.5,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17551",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 119.5,
+      "height": 242.800048828125,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17924",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 119.5,
+      "height": 160.8701171875,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17552",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 119.5,
+      "height": 775,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17553",
+      "name": "Write article/Upload your article",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17925",
+      "name": "Add call details for doctor to know",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17554",
+      "name": "Generate thumbnail",
+      "type": "CONNECTOR",
+      "width": 166,
+      "height": 115.5,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17555",
+      "name": "Upload cover video/photo",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 208,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17926",
+      "name": "Enter profile/check direct line",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 208,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17556",
+      "name": "Upload video",
+      "type": "CONNECTOR",
+      "width": 367.5,
+      "height": 41,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17927",
+      "name": "Call doctor direct",
+      "type": "CONNECTOR",
+      "width": 367.5,
+      "height": 41,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17557",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 127.5,
+      "height": 0,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17928",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 383.5,
+      "height": 59,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17558",
+      "name": "URL Link",
+      "type": "CONNECTOR",
+      "width": 560,
+      "height": 41,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17929",
+      "name": "Schedule a meeting time",
+      "type": "CONNECTOR",
+      "width": 560,
+      "height": 41,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17559",
+      "name": "Publish article",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17930",
+      "name": "Video/Audio call",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17560",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 79.5,
+      "height": 0,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17888",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 79.5,
+      "height": 0,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17931",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 91.5,
+      "height": 0,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17561",
+      "name": "Log Out",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17562",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 544,
+      "height": 250.5,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17563",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 224,
+      "height": 250.5,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17564",
+      "name": "END",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17565",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 319.621826171875,
+      "height": 118.800048828125,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17566",
+      "name": "Export/Download /Share article",
+      "type": "CONNECTOR",
+      "width": 203.621826171875,
+      "height": 213.699951171875,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17932",
+      "name": "Rate call and doctor/download receipts",
+      "type": "CONNECTOR",
+      "width": 249,
+      "height": 619.5,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17567",
+      "name": "Shape with text",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 1824,
+      "height": 688,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17568",
+      "name": "NAVBAR",
+      "type": "TEXT",
+      "width": 159,
+      "height": 60,
+      "opacity": 1,
+      "characters": "NAVBAR",
+      "fontSize": 40,
+      "reactions": []
+    },
+    {
+      "id": "1748:17569",
+      "name": "You can choose to bookmark the post.",
+      "type": "STICKY",
+      "width": 240,
+      "height": 240,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17782",
+      "name": "You can choose to upload a media (photos or videos). For all users",
+      "type": "STICKY",
+      "width": 240,
+      "height": 240,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17789",
+      "name": "This is for creators only",
+      "type": "STICKY",
+      "width": 240,
+      "height": 240,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17570",
+      "name": "You can choose to choose to save/archive your article or publish immediately.",
+      "type": "STICKY",
+      "width": 240,
+      "height": 240,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17571",
+      "name": "Share/Invite via link/Save",
+      "type": "SHAPE_WITH_TEXT",
+      "width": 176,
+      "height": 176,
+      "cornerRadius": 6,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17572",
+      "name": "Connector line",
+      "type": "CONNECTOR",
+      "width": 207.5,
+      "height": 32,
+      "cornerRadius": 24,
+      "opacity": 1
+    },
+    {
+      "id": "1748:17573",
+      "name": "Published articles Community posts Blog posts",
+      "type": "STICKY",
+      "width": 191,
+      "height": 191,
+      "opacity": 1
+    }
+  ]
+}

@@ -1,0 +1,2386 @@
+{
+  "id": "2936:28634",
+  "name": "Generate bar",
+  "type": "SECTION",
+  "width": 1365,
+  "height": 1140,
+  "children": [
+    {
+      "id": "2936:28635",
+      "name": "Generatebar",
+      "type": "COMPONENT_SET",
+      "width": 913,
+      "height": 392,
+      "layoutMode": "NONE",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 5,
+      "opacity": 1,
+      "children": [
+        {
+          "id": "2936:28636",
+          "name": "Property 1=No suggestions",
+          "type": "COMPONENT",
+          "width": 873,
+          "height": 96,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 30,
+          "opacity": 1,
+          "variantProperties": {
+            "Property 1": "No suggestions"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28637",
+              "name": "Frame 1686561255",
+              "type": "FRAME",
+              "width": 32,
+              "height": 873,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 10,
+              "paddingTop": 2,
+              "paddingRight": 7,
+              "paddingBottom": 2,
+              "paddingLeft": 7,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:28638",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 5.914584159851074,
+                  "height": 13.199999809265137,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28639",
+              "name": "Frame 1686561266",
+              "type": "FRAME",
+              "width": 873,
+              "height": 52,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 16,
+              "paddingTop": 10,
+              "paddingRight": 12,
+              "paddingBottom": 10,
+              "paddingLeft": 12,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:28640",
+                  "name": "Alt Component",
+                  "type": "INSTANCE",
+                  "width": 132,
+                  "height": 32,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 12,
+                  "paddingRight": 16,
+                  "paddingBottom": 12,
+                  "paddingLeft": 16,
+                  "cornerRadius": 8,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Swap Icon#48:610": {
+                      "type": "INSTANCE_SWAP",
+                      "value": "2934:52556",
+                      "preferredValues": []
+                    },
+                    "BTN Content#48:549": {
+                      "type": "TEXT",
+                      "value": "Product launch"
+                    },
+                    "BTN Text#48:488": {
+                      "type": "BOOLEAN",
+                      "value": true
+                    },
+                    "BTN Right Icon#46:61": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "BTN Left Icon#46:0": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "Button Type": {
+                      "value": "Tertiary",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button State": {
+                      "value": "Enabled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button Size": {
+                      "value": "Small",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Button Type": "Tertiary",
+                    "Button State": "Enabled",
+                    "Button Size": "Small"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28640;2936:28102",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28640;2936:28102;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2936:28640;2936:28103",
+                      "name": "Get Started",
+                      "type": "TEXT",
+                      "width": 100,
+                      "height": 17,
+                      "opacity": 1,
+                      "characters": "Product launch",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "I2936:28640;2936:28104",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28640;2936:28104;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:28641",
+                  "name": "Component 3",
+                  "type": "INSTANCE",
+                  "width": 117,
+                  "height": 32,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 12,
+                  "paddingRight": 16,
+                  "paddingBottom": 12,
+                  "paddingLeft": 16,
+                  "cornerRadius": 8,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Swap Icon#48:610": {
+                      "type": "INSTANCE_SWAP",
+                      "value": "2934:52556",
+                      "preferredValues": []
+                    },
+                    "BTN Content#48:549": {
+                      "type": "TEXT",
+                      "value": "E-commerce"
+                    },
+                    "BTN Text#48:488": {
+                      "type": "BOOLEAN",
+                      "value": true
+                    },
+                    "BTN Right Icon#46:61": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "BTN Left Icon#46:0": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "Button Type": {
+                      "value": "Tertiary",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button State": {
+                      "value": "Enabled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button Size": {
+                      "value": "Small",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Button Type": "Tertiary",
+                    "Button State": "Enabled",
+                    "Button Size": "Small"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28641;2936:28102",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28641;2936:28102;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2936:28641;2936:28103",
+                      "name": "Get Started",
+                      "type": "TEXT",
+                      "width": 85,
+                      "height": 17,
+                      "opacity": 1,
+                      "characters": "E-commerce",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "I2936:28641;2936:28104",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28641;2936:28104;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:28642",
+                  "name": "Component 4",
+                  "type": "INSTANCE",
+                  "width": 99,
+                  "height": 32,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 12,
+                  "paddingRight": 16,
+                  "paddingBottom": 12,
+                  "paddingLeft": 16,
+                  "cornerRadius": 8,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Swap Icon#48:610": {
+                      "type": "INSTANCE_SWAP",
+                      "value": "2934:52556",
+                      "preferredValues": []
+                    },
+                    "BTN Content#48:549": {
+                      "type": "TEXT",
+                      "value": "Kids story"
+                    },
+                    "BTN Text#48:488": {
+                      "type": "BOOLEAN",
+                      "value": true
+                    },
+                    "BTN Right Icon#46:61": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "BTN Left Icon#46:0": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "Button Type": {
+                      "value": "Tertiary",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button State": {
+                      "value": "Enabled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button Size": {
+                      "value": "Small",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Button Type": "Tertiary",
+                    "Button State": "Enabled",
+                    "Button Size": "Small"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28642;2936:28102",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28642;2936:28102;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2936:28642;2936:28103",
+                      "name": "Get Started",
+                      "type": "TEXT",
+                      "width": 67,
+                      "height": 17,
+                      "opacity": 1,
+                      "characters": "Kids story",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "I2936:28642;2936:28104",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28642;2936:28104;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:28643",
+                  "name": "Component 5",
+                  "type": "INSTANCE",
+                  "width": 114,
+                  "height": 32,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 12,
+                  "paddingRight": 16,
+                  "paddingBottom": 12,
+                  "paddingLeft": 16,
+                  "cornerRadius": 8,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Swap Icon#48:610": {
+                      "type": "INSTANCE_SWAP",
+                      "value": "2934:52556",
+                      "preferredValues": []
+                    },
+                    "BTN Content#48:549": {
+                      "type": "TEXT",
+                      "value": "Movie trailer"
+                    },
+                    "BTN Text#48:488": {
+                      "type": "BOOLEAN",
+                      "value": true
+                    },
+                    "BTN Right Icon#46:61": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "BTN Left Icon#46:0": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "Button Type": {
+                      "value": "Tertiary",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button State": {
+                      "value": "Enabled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button Size": {
+                      "value": "Small",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Button Type": "Tertiary",
+                    "Button State": "Enabled",
+                    "Button Size": "Small"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28643;2936:28102",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28643;2936:28102;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2936:28643;2936:28103",
+                      "name": "Get Started",
+                      "type": "TEXT",
+                      "width": 82,
+                      "height": 17,
+                      "opacity": 1,
+                      "characters": "Movie trailer",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "I2936:28643;2936:28104",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28643;2936:28104;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:28644",
+                  "name": "Component 7",
+                  "type": "INSTANCE",
+                  "width": 85,
+                  "height": 32,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 12,
+                  "paddingRight": 16,
+                  "paddingBottom": 12,
+                  "paddingLeft": 16,
+                  "cornerRadius": 8,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Swap Icon#48:610": {
+                      "type": "INSTANCE_SWAP",
+                      "value": "2934:52556",
+                      "preferredValues": []
+                    },
+                    "BTN Content#48:549": {
+                      "type": "TEXT",
+                      "value": "Training"
+                    },
+                    "BTN Text#48:488": {
+                      "type": "BOOLEAN",
+                      "value": true
+                    },
+                    "BTN Right Icon#46:61": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "BTN Left Icon#46:0": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "Button Type": {
+                      "value": "Tertiary",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button State": {
+                      "value": "Enabled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button Size": {
+                      "value": "Small",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Button Type": "Tertiary",
+                    "Button State": "Enabled",
+                    "Button Size": "Small"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28644;2936:28102",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28644;2936:28102;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2936:28644;2936:28103",
+                      "name": "Get Started",
+                      "type": "TEXT",
+                      "width": 53,
+                      "height": 17,
+                      "opacity": 1,
+                      "characters": "Training",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "I2936:28644;2936:28104",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28644;2936:28104;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:28645",
+                  "name": "Component 6",
+                  "type": "INSTANCE",
+                  "width": 139,
+                  "height": 32,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 12,
+                  "paddingRight": 16,
+                  "paddingBottom": 12,
+                  "paddingLeft": 16,
+                  "cornerRadius": 8,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Swap Icon#48:610": {
+                      "type": "INSTANCE_SWAP",
+                      "value": "2934:52556",
+                      "preferredValues": []
+                    },
+                    "BTN Content#48:549": {
+                      "type": "TEXT",
+                      "value": "Promotional ads"
+                    },
+                    "BTN Text#48:488": {
+                      "type": "BOOLEAN",
+                      "value": true
+                    },
+                    "BTN Right Icon#46:61": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "BTN Left Icon#46:0": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "Button Type": {
+                      "value": "Tertiary",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button State": {
+                      "value": "Enabled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button Size": {
+                      "value": "Small",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Button Type": "Tertiary",
+                    "Button State": "Enabled",
+                    "Button Size": "Small"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28645;2936:28102",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28645;2936:28102;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2936:28645;2936:28103",
+                      "name": "Get Started",
+                      "type": "TEXT",
+                      "width": 107,
+                      "height": 17,
+                      "opacity": 1,
+                      "characters": "Promotional ads",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "I2936:28645;2936:28104",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28645;2936:28104;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2936:28646",
+              "name": "Frame 1686561269",
+              "type": "FRAME",
+              "width": 873,
+              "height": 64,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 350,
+              "paddingTop": 10,
+              "paddingRight": 16,
+              "paddingBottom": 14,
+              "paddingLeft": 16,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:28647",
+                  "name": "Frame 1686561268",
+                  "type": "FRAME",
+                  "width": 322,
+                  "height": 40,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 12,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:28648",
+                      "name": "Frame 1686561267",
+                      "type": "FRAME",
+                      "width": 40,
+                      "height": 40,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 10,
+                      "paddingTop": 8,
+                      "paddingRight": 8,
+                      "paddingBottom": 8,
+                      "paddingLeft": 8,
+                      "cornerRadius": 100,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "2936:28649",
+                          "name": "Component 3/AI Icon Filled",
+                          "type": "INSTANCE",
+                          "width": 24,
+                          "height": 24,
+                          "layoutMode": "NONE",
+                          "itemSpacing": 0,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "componentProperties": {},
+                          "variantProperties": null,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:28649;282:6729",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 18.31622886657715,
+                              "height": 17.316226959228516,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "2936:28650",
+                      "name": "Ice cream videos of ice cream",
+                      "type": "TEXT",
+                      "width": 270,
+                      "height": 17,
+                      "opacity": 1,
+                      "characters": "Ice cream videos of ice cream",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:28651",
+                  "name": "Component 9",
+                  "type": "INSTANCE",
+                  "width": 165,
+                  "height": 40,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 11.5,
+                  "paddingRight": 16,
+                  "paddingBottom": 11.5,
+                  "paddingLeft": 16,
+                  "cornerRadius": 8,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Swap Icon#48:610": {
+                      "type": "INSTANCE_SWAP",
+                      "value": "2934:52466",
+                      "preferredValues": []
+                    },
+                    "BTN Text#48:488": {
+                      "type": "BOOLEAN",
+                      "value": true
+                    },
+                    "BTN Content#48:549": {
+                      "type": "TEXT",
+                      "value": "Generate video"
+                    },
+                    "BTN Right Icon#46:61": {
+                      "type": "BOOLEAN",
+                      "value": true
+                    },
+                    "BTN Left Icon#46:0": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "Button Type": {
+                      "value": "Primary",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button State": {
+                      "value": "Enabled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button Size": {
+                      "value": "Small",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Button Type": "Primary",
+                    "Button State": "Enabled",
+                    "Button Size": "Small"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28651;2936:28094",
+                      "name": "Component 3/AI Icon Filled",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28651;2936:28094;282:6729",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 12.210819244384766,
+                          "height": 11.544151306152344,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2936:28651;2936:28095",
+                      "name": "Get Started",
+                      "type": "TEXT",
+                      "width": 107,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Generate video",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "I2936:28651;2936:28096",
+                      "name": "Component 3/AI Icon Filled",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28651;2936:28096;282:6729",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 12.210819244384766,
+                          "height": 11.544151306152344,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:28652",
+          "name": "Property 1=suggestions",
+          "type": "COMPONENT",
+          "width": 873,
+          "height": 148,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 30,
+          "opacity": 1,
+          "variantProperties": {
+            "Property 1": "suggestions"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:28653",
+              "name": "Frame 1686561255",
+              "type": "FRAME",
+              "width": 32,
+              "height": 873,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 10,
+              "paddingTop": 2,
+              "paddingRight": 7,
+              "paddingBottom": 2,
+              "paddingLeft": 7,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:28654",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 5.914584159851074,
+                  "height": 13.199999809265137,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:28655",
+              "name": "Frame 1686561266",
+              "type": "FRAME",
+              "width": 873,
+              "height": 52,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 16,
+              "paddingTop": 10,
+              "paddingRight": 12,
+              "paddingBottom": 10,
+              "paddingLeft": 12,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:28656",
+                  "name": "Alt Component",
+                  "type": "INSTANCE",
+                  "width": 132,
+                  "height": 32,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 12,
+                  "paddingRight": 16,
+                  "paddingBottom": 12,
+                  "paddingLeft": 16,
+                  "cornerRadius": 8,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Swap Icon#48:610": {
+                      "type": "INSTANCE_SWAP",
+                      "value": "2934:52556",
+                      "preferredValues": []
+                    },
+                    "BTN Content#48:549": {
+                      "type": "TEXT",
+                      "value": "Product launch"
+                    },
+                    "BTN Text#48:488": {
+                      "type": "BOOLEAN",
+                      "value": true
+                    },
+                    "BTN Right Icon#46:61": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "BTN Left Icon#46:0": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "Button Type": {
+                      "value": "Tertiary",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button State": {
+                      "value": "Enabled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button Size": {
+                      "value": "Small",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Button Type": "Tertiary",
+                    "Button State": "Enabled",
+                    "Button Size": "Small"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28656;2936:28102",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28656;2936:28102;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2936:28656;2936:28103",
+                      "name": "Get Started",
+                      "type": "TEXT",
+                      "width": 100,
+                      "height": 17,
+                      "opacity": 1,
+                      "characters": "Product launch",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "I2936:28656;2936:28104",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28656;2936:28104;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:28657",
+                  "name": "Component 3",
+                  "type": "INSTANCE",
+                  "width": 117,
+                  "height": 32,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 12,
+                  "paddingRight": 16,
+                  "paddingBottom": 12,
+                  "paddingLeft": 16,
+                  "cornerRadius": 8,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Swap Icon#48:610": {
+                      "type": "INSTANCE_SWAP",
+                      "value": "2934:52556",
+                      "preferredValues": []
+                    },
+                    "BTN Content#48:549": {
+                      "type": "TEXT",
+                      "value": "E-commerce"
+                    },
+                    "BTN Text#48:488": {
+                      "type": "BOOLEAN",
+                      "value": true
+                    },
+                    "BTN Right Icon#46:61": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "BTN Left Icon#46:0": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "Button Type": {
+                      "value": "Tertiary",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button State": {
+                      "value": "Enabled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button Size": {
+                      "value": "Small",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Button Type": "Tertiary",
+                    "Button State": "Enabled",
+                    "Button Size": "Small"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28657;2936:28102",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28657;2936:28102;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2936:28657;2936:28103",
+                      "name": "Get Started",
+                      "type": "TEXT",
+                      "width": 85,
+                      "height": 17,
+                      "opacity": 1,
+                      "characters": "E-commerce",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "I2936:28657;2936:28104",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28657;2936:28104;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:28658",
+                  "name": "Component 4",
+                  "type": "INSTANCE",
+                  "width": 99,
+                  "height": 32,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 12,
+                  "paddingRight": 16,
+                  "paddingBottom": 12,
+                  "paddingLeft": 16,
+                  "cornerRadius": 8,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Swap Icon#48:610": {
+                      "type": "INSTANCE_SWAP",
+                      "value": "2934:52556",
+                      "preferredValues": []
+                    },
+                    "BTN Content#48:549": {
+                      "type": "TEXT",
+                      "value": "Kids story"
+                    },
+                    "BTN Text#48:488": {
+                      "type": "BOOLEAN",
+                      "value": true
+                    },
+                    "BTN Right Icon#46:61": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "BTN Left Icon#46:0": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "Button Type": {
+                      "value": "Tertiary",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button State": {
+                      "value": "Enabled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button Size": {
+                      "value": "Small",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Button Type": "Tertiary",
+                    "Button State": "Enabled",
+                    "Button Size": "Small"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28658;2936:28102",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28658;2936:28102;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2936:28658;2936:28103",
+                      "name": "Get Started",
+                      "type": "TEXT",
+                      "width": 67,
+                      "height": 17,
+                      "opacity": 1,
+                      "characters": "Kids story",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "I2936:28658;2936:28104",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28658;2936:28104;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:28659",
+                  "name": "Component 5",
+                  "type": "INSTANCE",
+                  "width": 114,
+                  "height": 32,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 12,
+                  "paddingRight": 16,
+                  "paddingBottom": 12,
+                  "paddingLeft": 16,
+                  "cornerRadius": 8,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Swap Icon#48:610": {
+                      "type": "INSTANCE_SWAP",
+                      "value": "2934:52556",
+                      "preferredValues": []
+                    },
+                    "BTN Content#48:549": {
+                      "type": "TEXT",
+                      "value": "Movie trailer"
+                    },
+                    "BTN Text#48:488": {
+                      "type": "BOOLEAN",
+                      "value": true
+                    },
+                    "BTN Right Icon#46:61": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "BTN Left Icon#46:0": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "Button Type": {
+                      "value": "Tertiary",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button State": {
+                      "value": "Enabled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button Size": {
+                      "value": "Small",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Button Type": "Tertiary",
+                    "Button State": "Enabled",
+                    "Button Size": "Small"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28659;2936:28102",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28659;2936:28102;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2936:28659;2936:28103",
+                      "name": "Get Started",
+                      "type": "TEXT",
+                      "width": 82,
+                      "height": 17,
+                      "opacity": 1,
+                      "characters": "Movie trailer",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "I2936:28659;2936:28104",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28659;2936:28104;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:28660",
+                  "name": "Component 7",
+                  "type": "INSTANCE",
+                  "width": 85,
+                  "height": 32,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 12,
+                  "paddingRight": 16,
+                  "paddingBottom": 12,
+                  "paddingLeft": 16,
+                  "cornerRadius": 8,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Swap Icon#48:610": {
+                      "type": "INSTANCE_SWAP",
+                      "value": "2934:52556",
+                      "preferredValues": []
+                    },
+                    "BTN Content#48:549": {
+                      "type": "TEXT",
+                      "value": "Training"
+                    },
+                    "BTN Text#48:488": {
+                      "type": "BOOLEAN",
+                      "value": true
+                    },
+                    "BTN Right Icon#46:61": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "BTN Left Icon#46:0": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "Button Type": {
+                      "value": "Tertiary",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button State": {
+                      "value": "Enabled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button Size": {
+                      "value": "Small",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Button Type": "Tertiary",
+                    "Button State": "Enabled",
+                    "Button Size": "Small"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28660;2936:28102",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28660;2936:28102;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2936:28660;2936:28103",
+                      "name": "Get Started",
+                      "type": "TEXT",
+                      "width": 53,
+                      "height": 17,
+                      "opacity": 1,
+                      "characters": "Training",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "I2936:28660;2936:28104",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28660;2936:28104;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:28661",
+                  "name": "Component 6",
+                  "type": "INSTANCE",
+                  "width": 139,
+                  "height": 32,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 12,
+                  "paddingRight": 16,
+                  "paddingBottom": 12,
+                  "paddingLeft": 16,
+                  "cornerRadius": 8,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Swap Icon#48:610": {
+                      "type": "INSTANCE_SWAP",
+                      "value": "2934:52556",
+                      "preferredValues": []
+                    },
+                    "BTN Content#48:549": {
+                      "type": "TEXT",
+                      "value": "Promotional ads"
+                    },
+                    "BTN Text#48:488": {
+                      "type": "BOOLEAN",
+                      "value": true
+                    },
+                    "BTN Right Icon#46:61": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "BTN Left Icon#46:0": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "Button Type": {
+                      "value": "Tertiary",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button State": {
+                      "value": "Enabled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button Size": {
+                      "value": "Small",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Button Type": "Tertiary",
+                    "Button State": "Enabled",
+                    "Button Size": "Small"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28661;2936:28102",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28661;2936:28102;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2936:28661;2936:28103",
+                      "name": "Get Started",
+                      "type": "TEXT",
+                      "width": 107,
+                      "height": 17,
+                      "opacity": 1,
+                      "characters": "Promotional ads",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "I2936:28661;2936:28104",
+                      "name": "logout",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {
+                        "Style": {
+                          "value": "Filled",
+                          "type": "VARIANT",
+                          "boundVariables": {}
+                        }
+                      },
+                      "variantProperties": {
+                        "Style": "Filled"
+                      },
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28661;2936:28104;1520:19871",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 13.333333015441895,
+                          "height": 12,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2936:28662",
+              "name": "Frame 1686561269",
+              "type": "FRAME",
+              "width": 873,
+              "height": 64,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 350,
+              "paddingTop": 10,
+              "paddingRight": 16,
+              "paddingBottom": 14,
+              "paddingLeft": 16,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "2936:28663",
+                  "name": "Frame 1686561268",
+                  "type": "FRAME",
+                  "width": 322,
+                  "height": 40,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 12,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "2936:28664",
+                      "name": "Frame 1686561267",
+                      "type": "FRAME",
+                      "width": 40,
+                      "height": 40,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 10,
+                      "paddingTop": 8,
+                      "paddingRight": 8,
+                      "paddingBottom": 8,
+                      "paddingLeft": 8,
+                      "cornerRadius": 100,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "2936:28665",
+                          "name": "Component 3/AI Icon Filled",
+                          "type": "INSTANCE",
+                          "width": 24,
+                          "height": 24,
+                          "layoutMode": "NONE",
+                          "itemSpacing": 0,
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "componentProperties": {},
+                          "variantProperties": null,
+                          "reactions": [],
+                          "children": [
+                            {
+                              "id": "I2936:28665;282:6729",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "width": 18.31622886657715,
+                              "height": 17.316226959228516,
+                              "cornerRadius": 0,
+                              "opacity": 1,
+                              "reactions": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "2936:28666",
+                      "name": "Ice cream videos of ice cream",
+                      "type": "TEXT",
+                      "width": 270,
+                      "height": 17,
+                      "opacity": 1,
+                      "characters": "Ice cream videos of ice cream",
+                      "fontSize": 14,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2936:28667",
+                  "name": "Component 9",
+                  "type": "INSTANCE",
+                  "width": 165,
+                  "height": 40,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 11.5,
+                  "paddingRight": 16,
+                  "paddingBottom": 11.5,
+                  "paddingLeft": 16,
+                  "cornerRadius": 8,
+                  "opacity": 1,
+                  "componentProperties": {
+                    "Swap Icon#48:610": {
+                      "type": "INSTANCE_SWAP",
+                      "value": "2934:52466",
+                      "preferredValues": []
+                    },
+                    "BTN Text#48:488": {
+                      "type": "BOOLEAN",
+                      "value": true
+                    },
+                    "BTN Content#48:549": {
+                      "type": "TEXT",
+                      "value": "Generate video"
+                    },
+                    "BTN Right Icon#46:61": {
+                      "type": "BOOLEAN",
+                      "value": true
+                    },
+                    "BTN Left Icon#46:0": {
+                      "type": "BOOLEAN",
+                      "value": false
+                    },
+                    "Button Type": {
+                      "value": "Primary",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button State": {
+                      "value": "Enabled",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    },
+                    "Button Size": {
+                      "value": "Small",
+                      "type": "VARIANT",
+                      "boundVariables": {}
+                    }
+                  },
+                  "variantProperties": {
+                    "Button Type": "Primary",
+                    "Button State": "Enabled",
+                    "Button Size": "Small"
+                  },
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:28667;2936:28094",
+                      "name": "Component 3/AI Icon Filled",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28667;2936:28094;282:6729",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 12.210819244384766,
+                          "height": 11.544151306152344,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I2936:28667;2936:28095",
+                      "name": "Get Started",
+                      "type": "TEXT",
+                      "width": 107,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Generate video",
+                      "fontSize": 14,
+                      "reactions": []
+                    },
+                    {
+                      "id": "I2936:28667;2936:28096",
+                      "name": "Component 3/AI Icon Filled",
+                      "type": "INSTANCE",
+                      "width": 16,
+                      "height": 16,
+                      "layoutMode": "NONE",
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "componentProperties": {},
+                      "variantProperties": null,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I2936:28667;2936:28096;282:6729",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "width": 12.210819244384766,
+                          "height": 11.544151306152344,
+                          "cornerRadius": 0,
+                          "opacity": 1,
+                          "reactions": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

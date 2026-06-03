@@ -1,0 +1,2303 @@
+{
+  "id": "2936:27313",
+  "name": "selectParts",
+  "type": "FRAME",
+  "width": 511,
+  "height": 954,
+  "layoutMode": "VERTICAL",
+  "itemSpacing": 40,
+  "paddingTop": 40,
+  "paddingRight": 40,
+  "paddingBottom": 40,
+  "paddingLeft": 40,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "2936:27314",
+      "name": "Label",
+      "type": "COMPONENT_SET",
+      "width": 220,
+      "height": 124,
+      "layoutMode": "NONE",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 5,
+      "opacity": 1,
+      "children": [
+        {
+          "id": "2936:27315",
+          "name": "Style=New York",
+          "type": "COMPONENT",
+          "width": 180,
+          "height": 32,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 6,
+          "paddingRight": 8,
+          "paddingBottom": 6,
+          "paddingLeft": 8,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "variantProperties": {
+            "Style": "New York"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:27316",
+              "name": "Fruits",
+              "type": "TEXT",
+              "width": 164,
+              "height": 20,
+              "opacity": 1,
+              "characters": "Fruits",
+              "fontSize": 14,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "2936:27317",
+          "name": "Style=Default",
+          "type": "COMPONENT",
+          "width": 180,
+          "height": 32,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 6,
+          "paddingRight": 8,
+          "paddingBottom": 6,
+          "paddingLeft": 32,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "variantProperties": {
+            "Style": "Default"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:27318",
+              "name": "Fruits",
+              "type": "TEXT",
+              "width": 140,
+              "height": 20,
+              "opacity": 1,
+              "characters": "Fruits",
+              "fontSize": 14,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2936:27319",
+      "name": "Item",
+      "type": "COMPONENT_SET",
+      "width": 431,
+      "height": 226,
+      "layoutMode": "NONE",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 5,
+      "opacity": 1,
+      "children": [
+        {
+          "id": "2936:27320",
+          "name": "Style=New York, State=Hover, isSelected=true",
+          "type": "COMPONENT",
+          "width": 180,
+          "height": 32,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 6,
+          "paddingRight": 8,
+          "paddingBottom": 6,
+          "paddingLeft": 8,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "variantProperties": {
+            "Style": "New York",
+            "State": "Hover",
+            "isSelected": "true"
+          },
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "2936:27323",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "SMART_ANIMATE",
+                  "easing": {
+                    "type": "EASE_OUT"
+                  },
+                  "duration": 0.30000001192092896
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "2936:27323",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "SMART_ANIMATE",
+                    "easing": {
+                      "type": "EASE_OUT"
+                    },
+                    "duration": 0.30000001192092896
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            },
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "2936:27326",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "SMART_ANIMATE",
+                  "easing": {
+                    "type": "EASE_OUT"
+                  },
+                  "duration": 0.30000001192092896
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "2936:27326",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "SMART_ANIMATE",
+                    "easing": {
+                      "type": "EASE_OUT"
+                    },
+                    "duration": 0.30000001192092896
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "MOUSE_LEAVE",
+                "deprecatedVersion": true,
+                "delay": 0
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "2936:27321",
+              "name": "Apple",
+              "type": "TEXT",
+              "width": 140,
+              "height": 20,
+              "opacity": 1,
+              "characters": "Apple",
+              "fontSize": 14,
+              "reactions": []
+            },
+            {
+              "id": "2936:27322",
+              "name": "check",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {},
+              "variantProperties": null,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:27322;1979:4641",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 8.800084114074707,
+                  "height": 8.266732215881348,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:27323",
+          "name": "Style=New York, State=Hover, isSelected=false",
+          "type": "COMPONENT",
+          "width": 180,
+          "height": 32,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 6,
+          "paddingRight": 8,
+          "paddingBottom": 6,
+          "paddingLeft": 8,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "variantProperties": {
+            "Style": "New York",
+            "State": "Hover",
+            "isSelected": "false"
+          },
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "2936:27320",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "SMART_ANIMATE",
+                  "easing": {
+                    "type": "EASE_OUT"
+                  },
+                  "duration": 0.30000001192092896
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "2936:27320",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "SMART_ANIMATE",
+                    "easing": {
+                      "type": "EASE_OUT"
+                    },
+                    "duration": 0.30000001192092896
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            },
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "2936:27329",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "SMART_ANIMATE",
+                  "easing": {
+                    "type": "EASE_OUT"
+                  },
+                  "duration": 0.30000001192092896
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "2936:27329",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "SMART_ANIMATE",
+                    "easing": {
+                      "type": "EASE_OUT"
+                    },
+                    "duration": 0.30000001192092896
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "MOUSE_LEAVE",
+                "deprecatedVersion": true,
+                "delay": 0
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "2936:27324",
+              "name": "Apple",
+              "type": "TEXT",
+              "width": 140,
+              "height": 20,
+              "opacity": 1,
+              "characters": "Apple",
+              "fontSize": 14,
+              "reactions": []
+            },
+            {
+              "id": "2936:27325",
+              "name": "check",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {},
+              "variantProperties": null,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:27325;1979:4641",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 8.800084114074707,
+                  "height": 8.266732215881348,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:27326",
+          "name": "Style=New York, State=Default, isSelected=true",
+          "type": "COMPONENT",
+          "width": 180,
+          "height": 32,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 6,
+          "paddingRight": 8,
+          "paddingBottom": 6,
+          "paddingLeft": 8,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "variantProperties": {
+            "Style": "New York",
+            "State": "Default",
+            "isSelected": "true"
+          },
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "2936:27320",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "SMART_ANIMATE",
+                  "easing": {
+                    "type": "EASE_OUT"
+                  },
+                  "duration": 0.30000001192092896
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "2936:27320",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "SMART_ANIMATE",
+                    "easing": {
+                      "type": "EASE_OUT"
+                    },
+                    "duration": 0.30000001192092896
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "2936:27327",
+              "name": "Apple",
+              "type": "TEXT",
+              "width": 140,
+              "height": 20,
+              "opacity": 1,
+              "characters": "Apple",
+              "fontSize": 14,
+              "reactions": []
+            },
+            {
+              "id": "2936:27328",
+              "name": "check",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {},
+              "variantProperties": null,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:27328;1979:4641",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 8.800084114074707,
+                  "height": 8.266732215881348,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:27329",
+          "name": "Style=New York, State=Default, isSelected=false",
+          "type": "COMPONENT",
+          "width": 180,
+          "height": 32,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 6,
+          "paddingRight": 8,
+          "paddingBottom": 6,
+          "paddingLeft": 8,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "variantProperties": {
+            "Style": "New York",
+            "State": "Default",
+            "isSelected": "false"
+          },
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "2936:27323",
+                "navigation": "CHANGE_TO",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "2936:27323",
+                  "navigation": "CHANGE_TO",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "2936:27330",
+              "name": "Apple",
+              "type": "TEXT",
+              "width": 140,
+              "height": 20,
+              "opacity": 1,
+              "characters": "Apple",
+              "fontSize": 14,
+              "reactions": []
+            },
+            {
+              "id": "2936:27331",
+              "name": "check",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {},
+              "variantProperties": null,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:27331;1979:4641",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 8.800084114074707,
+                  "height": 8.266732215881348,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:27332",
+          "name": "Style=Default, State=Hover, isSelected=true",
+          "type": "COMPONENT",
+          "width": 180,
+          "height": 32,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 6,
+          "paddingRight": 8,
+          "paddingBottom": 6,
+          "paddingLeft": 8,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "variantProperties": {
+            "Style": "Default",
+            "State": "Hover",
+            "isSelected": "true"
+          },
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "2936:27335",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "SMART_ANIMATE",
+                  "easing": {
+                    "type": "EASE_OUT"
+                  },
+                  "duration": 0.30000001192092896
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "2936:27335",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "SMART_ANIMATE",
+                    "easing": {
+                      "type": "EASE_OUT"
+                    },
+                    "duration": 0.30000001192092896
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            },
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "2936:27338",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "SMART_ANIMATE",
+                  "easing": {
+                    "type": "EASE_OUT"
+                  },
+                  "duration": 0.30000001192092896
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "2936:27338",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "SMART_ANIMATE",
+                    "easing": {
+                      "type": "EASE_OUT"
+                    },
+                    "duration": 0.30000001192092896
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "MOUSE_LEAVE",
+                "deprecatedVersion": true,
+                "delay": 0
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "2936:27333",
+              "name": "check",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {},
+              "variantProperties": null,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:27333;22:4460",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 10.666666984558105,
+                  "height": 7.333333492279053,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27334",
+              "name": "Apple",
+              "type": "TEXT",
+              "width": 140,
+              "height": 20,
+              "opacity": 1,
+              "characters": "Apple",
+              "fontSize": 14,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "2936:27335",
+          "name": "Style=Default, State=Hover, isSelected=false",
+          "type": "COMPONENT",
+          "width": 180,
+          "height": 32,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 6,
+          "paddingRight": 8,
+          "paddingBottom": 6,
+          "paddingLeft": 8,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "variantProperties": {
+            "Style": "Default",
+            "State": "Hover",
+            "isSelected": "false"
+          },
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "2936:27332",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "SMART_ANIMATE",
+                  "easing": {
+                    "type": "EASE_OUT"
+                  },
+                  "duration": 0.30000001192092896
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "2936:27332",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "SMART_ANIMATE",
+                    "easing": {
+                      "type": "EASE_OUT"
+                    },
+                    "duration": 0.30000001192092896
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            },
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "2936:27341",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "SMART_ANIMATE",
+                  "easing": {
+                    "type": "EASE_OUT"
+                  },
+                  "duration": 0.30000001192092896
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "2936:27341",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "SMART_ANIMATE",
+                    "easing": {
+                      "type": "EASE_OUT"
+                    },
+                    "duration": 0.30000001192092896
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "MOUSE_LEAVE",
+                "deprecatedVersion": true,
+                "delay": 0
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "2936:27336",
+              "name": "check",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {},
+              "variantProperties": null,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:27336;22:4460",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 10.666666984558105,
+                  "height": 7.333333492279053,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27337",
+              "name": "Apple",
+              "type": "TEXT",
+              "width": 140,
+              "height": 20,
+              "opacity": 1,
+              "characters": "Apple",
+              "fontSize": 14,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "2936:27338",
+          "name": "Style=Default, State=Default, isSelected=true",
+          "type": "COMPONENT",
+          "width": 180,
+          "height": 32,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 6,
+          "paddingRight": 8,
+          "paddingBottom": 6,
+          "paddingLeft": 8,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "variantProperties": {
+            "Style": "Default",
+            "State": "Default",
+            "isSelected": "true"
+          },
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "2936:27332",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "SMART_ANIMATE",
+                  "easing": {
+                    "type": "EASE_OUT"
+                  },
+                  "duration": 0.30000001192092896
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "2936:27332",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "SMART_ANIMATE",
+                    "easing": {
+                      "type": "EASE_OUT"
+                    },
+                    "duration": 0.30000001192092896
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "2936:27339",
+              "name": "check",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {},
+              "variantProperties": null,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:27339;22:4460",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 10.666666984558105,
+                  "height": 7.333333492279053,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27340",
+              "name": "Apple",
+              "type": "TEXT",
+              "width": 140,
+              "height": 20,
+              "opacity": 1,
+              "characters": "Apple",
+              "fontSize": 14,
+              "reactions": []
+            }
+          ]
+        },
+        {
+          "id": "2936:27341",
+          "name": "Style=Default, State=Default, isSelected=false",
+          "type": "COMPONENT",
+          "width": 180,
+          "height": 32,
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "paddingTop": 6,
+          "paddingRight": 8,
+          "paddingBottom": 6,
+          "paddingLeft": 8,
+          "cornerRadius": 4,
+          "opacity": 1,
+          "variantProperties": {
+            "Style": "Default",
+            "State": "Default",
+            "isSelected": "false"
+          },
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "2936:27335",
+                "navigation": "CHANGE_TO",
+                "transition": {
+                  "type": "SMART_ANIMATE",
+                  "easing": {
+                    "type": "EASE_OUT"
+                  },
+                  "duration": 0.30000001192092896
+                },
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "2936:27335",
+                  "navigation": "CHANGE_TO",
+                  "transition": {
+                    "type": "SMART_ANIMATE",
+                    "easing": {
+                      "type": "EASE_OUT"
+                    },
+                    "duration": 0.30000001192092896
+                  },
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "2936:27342",
+              "name": "check",
+              "type": "INSTANCE",
+              "width": 16,
+              "height": 16,
+              "layoutMode": "NONE",
+              "itemSpacing": 0,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {},
+              "variantProperties": null,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:27342;22:4460",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "width": 10.666666984558105,
+                  "height": 7.333333492279053,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27343",
+              "name": "Apple",
+              "type": "TEXT",
+              "width": 140,
+              "height": 20,
+              "opacity": 1,
+              "characters": "Apple",
+              "fontSize": 14,
+              "reactions": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2936:27344",
+      "name": "Example Slot - Select Content",
+      "type": "COMPONENT_SET",
+      "width": 220,
+      "height": 444,
+      "layoutMode": "NONE",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 5,
+      "opacity": 1,
+      "children": [
+        {
+          "id": "2936:27345",
+          "name": "Style=New York",
+          "type": "COMPONENT",
+          "width": 180,
+          "height": 192,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "variantProperties": {
+            "Style": "New York"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:27346",
+              "name": "Label",
+              "type": "INSTANCE",
+              "width": 180,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 10,
+              "paddingTop": 6,
+              "paddingRight": 8,
+              "paddingBottom": 6,
+              "paddingLeft": 8,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Label#2222:14": {
+                  "type": "TEXT",
+                  "value": "Fruits"
+                },
+                "Style": {
+                  "value": "New York",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "New York"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:27346;2936:27316",
+                  "name": "Fruits",
+                  "type": "TEXT",
+                  "width": 164,
+                  "height": 20,
+                  "opacity": 1,
+                  "characters": "Fruits",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27347",
+              "name": "Item",
+              "type": "INSTANCE",
+              "width": 180,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 6,
+              "paddingRight": 8,
+              "paddingBottom": 6,
+              "paddingLeft": 8,
+              "cornerRadius": 4,
+              "opacity": 1,
+              "componentProperties": {
+                "Label#760:2": {
+                  "type": "TEXT",
+                  "value": "Apple"
+                },
+                "Style": {
+                  "value": "New York",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "State": {
+                  "value": "Default",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "isSelected": {
+                  "value": "false",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "New York",
+                "State": "Default",
+                "isSelected": "false"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2936:27323",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2936:27323",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I2936:27347;2936:27330",
+                  "name": "Apple",
+                  "type": "TEXT",
+                  "width": 140,
+                  "height": 20,
+                  "opacity": 1,
+                  "characters": "Apple",
+                  "fontSize": 14,
+                  "reactions": []
+                },
+                {
+                  "id": "I2936:27347;2936:27331",
+                  "name": "check",
+                  "type": "INSTANCE",
+                  "width": 16,
+                  "height": 16,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {},
+                  "variantProperties": null,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:27347;2936:27331;1979:4641",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 8.800084114074707,
+                      "height": 8.266732215881348,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2936:27348",
+              "name": "Item",
+              "type": "INSTANCE",
+              "width": 180,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 6,
+              "paddingRight": 8,
+              "paddingBottom": 6,
+              "paddingLeft": 8,
+              "cornerRadius": 4,
+              "opacity": 1,
+              "componentProperties": {
+                "Label#760:2": {
+                  "type": "TEXT",
+                  "value": "Banana"
+                },
+                "Style": {
+                  "value": "New York",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "State": {
+                  "value": "Default",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "isSelected": {
+                  "value": "false",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "New York",
+                "State": "Default",
+                "isSelected": "false"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2936:27323",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2936:27323",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I2936:27348;2936:27330",
+                  "name": "Apple",
+                  "type": "TEXT",
+                  "width": 140,
+                  "height": 20,
+                  "opacity": 1,
+                  "characters": "Banana",
+                  "fontSize": 14,
+                  "reactions": []
+                },
+                {
+                  "id": "I2936:27348;2936:27331",
+                  "name": "check",
+                  "type": "INSTANCE",
+                  "width": 16,
+                  "height": 16,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {},
+                  "variantProperties": null,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:27348;2936:27331;1979:4641",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 8.800084114074707,
+                      "height": 8.266732215881348,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2936:27349",
+              "name": "Item",
+              "type": "INSTANCE",
+              "width": 180,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 6,
+              "paddingRight": 8,
+              "paddingBottom": 6,
+              "paddingLeft": 8,
+              "cornerRadius": 4,
+              "opacity": 1,
+              "componentProperties": {
+                "Label#760:2": {
+                  "type": "TEXT",
+                  "value": "Blueberry"
+                },
+                "Style": {
+                  "value": "New York",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "State": {
+                  "value": "Default",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "isSelected": {
+                  "value": "false",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "New York",
+                "State": "Default",
+                "isSelected": "false"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2936:27323",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2936:27323",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I2936:27349;2936:27330",
+                  "name": "Apple",
+                  "type": "TEXT",
+                  "width": 140,
+                  "height": 20,
+                  "opacity": 1,
+                  "characters": "Blueberry",
+                  "fontSize": 14,
+                  "reactions": []
+                },
+                {
+                  "id": "I2936:27349;2936:27331",
+                  "name": "check",
+                  "type": "INSTANCE",
+                  "width": 16,
+                  "height": 16,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {},
+                  "variantProperties": null,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:27349;2936:27331;1979:4641",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 8.800084114074707,
+                      "height": 8.266732215881348,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2936:27350",
+              "name": "Item",
+              "type": "INSTANCE",
+              "width": 180,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 6,
+              "paddingRight": 8,
+              "paddingBottom": 6,
+              "paddingLeft": 8,
+              "cornerRadius": 4,
+              "opacity": 1,
+              "componentProperties": {
+                "Label#760:2": {
+                  "type": "TEXT",
+                  "value": "Grapes"
+                },
+                "Style": {
+                  "value": "New York",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "State": {
+                  "value": "Default",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "isSelected": {
+                  "value": "false",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "New York",
+                "State": "Default",
+                "isSelected": "false"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2936:27323",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2936:27323",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I2936:27350;2936:27330",
+                  "name": "Apple",
+                  "type": "TEXT",
+                  "width": 140,
+                  "height": 20,
+                  "opacity": 1,
+                  "characters": "Grapes",
+                  "fontSize": 14,
+                  "reactions": []
+                },
+                {
+                  "id": "I2936:27350;2936:27331",
+                  "name": "check",
+                  "type": "INSTANCE",
+                  "width": 16,
+                  "height": 16,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {},
+                  "variantProperties": null,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:27350;2936:27331;1979:4641",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 8.800084114074707,
+                      "height": 8.266732215881348,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2936:27351",
+              "name": "Item",
+              "type": "INSTANCE",
+              "width": 180,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 6,
+              "paddingRight": 8,
+              "paddingBottom": 6,
+              "paddingLeft": 8,
+              "cornerRadius": 4,
+              "opacity": 1,
+              "componentProperties": {
+                "Label#760:2": {
+                  "type": "TEXT",
+                  "value": "Pineapple"
+                },
+                "Style": {
+                  "value": "New York",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "State": {
+                  "value": "Default",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "isSelected": {
+                  "value": "false",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "New York",
+                "State": "Default",
+                "isSelected": "false"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2936:27323",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2936:27323",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I2936:27351;2936:27330",
+                  "name": "Apple",
+                  "type": "TEXT",
+                  "width": 140,
+                  "height": 20,
+                  "opacity": 1,
+                  "characters": "Pineapple",
+                  "fontSize": 14,
+                  "reactions": []
+                },
+                {
+                  "id": "I2936:27351;2936:27331",
+                  "name": "check",
+                  "type": "INSTANCE",
+                  "width": 16,
+                  "height": 16,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {},
+                  "variantProperties": null,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:27351;2936:27331;1979:4641",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 8.800084114074707,
+                      "height": 8.266732215881348,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2936:27352",
+          "name": "Style=Default",
+          "type": "COMPONENT",
+          "width": 180,
+          "height": 192,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "variantProperties": {
+            "Style": "Default"
+          },
+          "reactions": [],
+          "children": [
+            {
+              "id": "2936:27353",
+              "name": "Label",
+              "type": "INSTANCE",
+              "width": 180,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 10,
+              "paddingTop": 6,
+              "paddingRight": 8,
+              "paddingBottom": 6,
+              "paddingLeft": 32,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Label#2222:14": {
+                  "type": "TEXT",
+                  "value": "Fruits"
+                },
+                "Style": {
+                  "value": "Default",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Default"
+              },
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I2936:27353;2936:27318",
+                  "name": "Fruits",
+                  "type": "TEXT",
+                  "width": 140,
+                  "height": 20,
+                  "opacity": 1,
+                  "characters": "Fruits",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27354",
+              "name": "Item",
+              "type": "INSTANCE",
+              "width": 180,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 6,
+              "paddingRight": 8,
+              "paddingBottom": 6,
+              "paddingLeft": 8,
+              "cornerRadius": 4,
+              "opacity": 1,
+              "componentProperties": {
+                "Label#760:2": {
+                  "type": "TEXT",
+                  "value": "Apple"
+                },
+                "Style": {
+                  "value": "Default",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "State": {
+                  "value": "Default",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "isSelected": {
+                  "value": "false",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Default",
+                "State": "Default",
+                "isSelected": "false"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2936:27335",
+                    "navigation": "CHANGE_TO",
+                    "transition": {
+                      "type": "SMART_ANIMATE",
+                      "easing": {
+                        "type": "EASE_OUT"
+                      },
+                      "duration": 0.30000001192092896
+                    },
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2936:27335",
+                      "navigation": "CHANGE_TO",
+                      "transition": {
+                        "type": "SMART_ANIMATE",
+                        "easing": {
+                          "type": "EASE_OUT"
+                        },
+                        "duration": 0.30000001192092896
+                      },
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I2936:27354;2936:27342",
+                  "name": "check",
+                  "type": "INSTANCE",
+                  "width": 16,
+                  "height": 16,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {},
+                  "variantProperties": null,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:27354;2936:27342;22:4460",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 10.666666984558105,
+                      "height": 7.333333492279053,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I2936:27354;2936:27343",
+                  "name": "Apple",
+                  "type": "TEXT",
+                  "width": 140,
+                  "height": 20,
+                  "opacity": 1,
+                  "characters": "Apple",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27355",
+              "name": "Item",
+              "type": "INSTANCE",
+              "width": 180,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 6,
+              "paddingRight": 8,
+              "paddingBottom": 6,
+              "paddingLeft": 8,
+              "cornerRadius": 4,
+              "opacity": 1,
+              "componentProperties": {
+                "Label#760:2": {
+                  "type": "TEXT",
+                  "value": "Banana"
+                },
+                "Style": {
+                  "value": "Default",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "State": {
+                  "value": "Default",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "isSelected": {
+                  "value": "false",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Default",
+                "State": "Default",
+                "isSelected": "false"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2936:27335",
+                    "navigation": "CHANGE_TO",
+                    "transition": {
+                      "type": "SMART_ANIMATE",
+                      "easing": {
+                        "type": "EASE_OUT"
+                      },
+                      "duration": 0.30000001192092896
+                    },
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2936:27335",
+                      "navigation": "CHANGE_TO",
+                      "transition": {
+                        "type": "SMART_ANIMATE",
+                        "easing": {
+                          "type": "EASE_OUT"
+                        },
+                        "duration": 0.30000001192092896
+                      },
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I2936:27355;2936:27342",
+                  "name": "check",
+                  "type": "INSTANCE",
+                  "width": 16,
+                  "height": 16,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {},
+                  "variantProperties": null,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:27355;2936:27342;22:4460",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 10.666666984558105,
+                      "height": 7.333333492279053,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I2936:27355;2936:27343",
+                  "name": "Apple",
+                  "type": "TEXT",
+                  "width": 140,
+                  "height": 20,
+                  "opacity": 1,
+                  "characters": "Banana",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27356",
+              "name": "Item",
+              "type": "INSTANCE",
+              "width": 180,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 6,
+              "paddingRight": 8,
+              "paddingBottom": 6,
+              "paddingLeft": 8,
+              "cornerRadius": 4,
+              "opacity": 1,
+              "componentProperties": {
+                "Label#760:2": {
+                  "type": "TEXT",
+                  "value": "Blueberry"
+                },
+                "Style": {
+                  "value": "Default",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "State": {
+                  "value": "Default",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "isSelected": {
+                  "value": "false",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Default",
+                "State": "Default",
+                "isSelected": "false"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2936:27335",
+                    "navigation": "CHANGE_TO",
+                    "transition": {
+                      "type": "SMART_ANIMATE",
+                      "easing": {
+                        "type": "EASE_OUT"
+                      },
+                      "duration": 0.30000001192092896
+                    },
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2936:27335",
+                      "navigation": "CHANGE_TO",
+                      "transition": {
+                        "type": "SMART_ANIMATE",
+                        "easing": {
+                          "type": "EASE_OUT"
+                        },
+                        "duration": 0.30000001192092896
+                      },
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I2936:27356;2936:27342",
+                  "name": "check",
+                  "type": "INSTANCE",
+                  "width": 16,
+                  "height": 16,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {},
+                  "variantProperties": null,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:27356;2936:27342;22:4460",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 10.666666984558105,
+                      "height": 7.333333492279053,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I2936:27356;2936:27343",
+                  "name": "Apple",
+                  "type": "TEXT",
+                  "width": 140,
+                  "height": 20,
+                  "opacity": 1,
+                  "characters": "Blueberry",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27357",
+              "name": "Item",
+              "type": "INSTANCE",
+              "width": 180,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 6,
+              "paddingRight": 8,
+              "paddingBottom": 6,
+              "paddingLeft": 8,
+              "cornerRadius": 4,
+              "opacity": 1,
+              "componentProperties": {
+                "Label#760:2": {
+                  "type": "TEXT",
+                  "value": "Grapes"
+                },
+                "Style": {
+                  "value": "Default",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "State": {
+                  "value": "Default",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "isSelected": {
+                  "value": "false",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Default",
+                "State": "Default",
+                "isSelected": "false"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2936:27335",
+                    "navigation": "CHANGE_TO",
+                    "transition": {
+                      "type": "SMART_ANIMATE",
+                      "easing": {
+                        "type": "EASE_OUT"
+                      },
+                      "duration": 0.30000001192092896
+                    },
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2936:27335",
+                      "navigation": "CHANGE_TO",
+                      "transition": {
+                        "type": "SMART_ANIMATE",
+                        "easing": {
+                          "type": "EASE_OUT"
+                        },
+                        "duration": 0.30000001192092896
+                      },
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I2936:27357;2936:27342",
+                  "name": "check",
+                  "type": "INSTANCE",
+                  "width": 16,
+                  "height": 16,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {},
+                  "variantProperties": null,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:27357;2936:27342;22:4460",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 10.666666984558105,
+                      "height": 7.333333492279053,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I2936:27357;2936:27343",
+                  "name": "Apple",
+                  "type": "TEXT",
+                  "width": 140,
+                  "height": 20,
+                  "opacity": 1,
+                  "characters": "Grapes",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            },
+            {
+              "id": "2936:27358",
+              "name": "Item",
+              "type": "INSTANCE",
+              "width": 180,
+              "height": 32,
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "paddingTop": 6,
+              "paddingRight": 8,
+              "paddingBottom": 6,
+              "paddingLeft": 8,
+              "cornerRadius": 4,
+              "opacity": 1,
+              "componentProperties": {
+                "Label#760:2": {
+                  "type": "TEXT",
+                  "value": "Pineapple"
+                },
+                "Style": {
+                  "value": "Default",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "State": {
+                  "value": "Default",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "isSelected": {
+                  "value": "false",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Style": "Default",
+                "State": "Default",
+                "isSelected": "false"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "2936:27335",
+                    "navigation": "CHANGE_TO",
+                    "transition": {
+                      "type": "SMART_ANIMATE",
+                      "easing": {
+                        "type": "EASE_OUT"
+                      },
+                      "duration": 0.30000001192092896
+                    },
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "2936:27335",
+                      "navigation": "CHANGE_TO",
+                      "transition": {
+                        "type": "SMART_ANIMATE",
+                        "easing": {
+                          "type": "EASE_OUT"
+                        },
+                        "duration": 0.30000001192092896
+                      },
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I2936:27358;2936:27342",
+                  "name": "check",
+                  "type": "INSTANCE",
+                  "width": 16,
+                  "height": 16,
+                  "layoutMode": "NONE",
+                  "itemSpacing": 0,
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "componentProperties": {},
+                  "variantProperties": null,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I2936:27358;2936:27342;22:4460",
+                      "name": "Vector",
+                      "type": "VECTOR",
+                      "width": 10.666666984558105,
+                      "height": 7.333333492279053,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I2936:27358;2936:27343",
+                  "name": "Apple",
+                  "type": "TEXT",
+                  "width": 140,
+                  "height": 20,
+                  "opacity": 1,
+                  "characters": "Pineapple",
+                  "fontSize": 14,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

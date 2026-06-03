@@ -1,0 +1,469 @@
+{
+  "id": "1551:6660",
+  "name": "Frame 1376154039",
+  "type": "FRAME",
+  "width": 1280,
+  "height": 735,
+  "layoutMode": "VERTICAL",
+  "itemSpacing": 53,
+  "paddingTop": 40,
+  "paddingRight": 40,
+  "paddingBottom": 40,
+  "paddingLeft": 40,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "1551:6661",
+      "name": "Header",
+      "type": "FRAME",
+      "width": 1160,
+      "height": 106,
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 4,
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "1551:6662",
+          "name": "Trending insights on the power of GIS technology",
+          "type": "TEXT",
+          "width": 1128,
+          "height": 32,
+          "opacity": 1,
+          "characters": "Trending insights on the power of GIS technology",
+          "fontSize": 24,
+          "reactions": []
+        },
+        {
+          "id": "1551:6663",
+          "name": "Get to know the innovative agency behind Lagos e-GIS drive",
+          "type": "TEXT",
+          "width": 1128,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Get to know the innovative agency behind Lagos e-GIS drive",
+          "fontSize": 12,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "1551:6664",
+      "name": "Frame 1376154036",
+      "type": "FRAME",
+      "width": 1200,
+      "height": 496,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 16,
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "cornerRadius": 0,
+      "opacity": 1,
+      "reactions": [],
+      "children": [
+        {
+          "id": "1551:6665",
+          "name": "Cards",
+          "type": "INSTANCE",
+          "width": 808,
+          "height": 496,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 8,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "componentProperties": {
+            "Property 1": {
+              "value": "Card 2",
+              "type": "VARIANT",
+              "boundVariables": {}
+            },
+            "Property 2": {
+              "value": "Main",
+              "type": "VARIANT",
+              "boundVariables": {}
+            }
+          },
+          "variantProperties": {
+            "Property 1": "Card 2",
+            "Property 2": "Main"
+          },
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "1551:6648",
+                "navigation": "CHANGE_TO",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "1551:6648",
+                  "navigation": "CHANGE_TO",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_HOVER"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "I1551:6665;1082:10691",
+              "name": "Header",
+              "type": "FRAME",
+              "width": 808,
+              "height": 106,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 4,
+              "paddingTop": 16,
+              "paddingRight": 16,
+              "paddingBottom": 16,
+              "paddingLeft": 16,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "reactions": [],
+              "children": [
+                {
+                  "id": "I1551:6665;1082:10699",
+                  "name": "Frame 1376154034",
+                  "type": "FRAME",
+                  "width": 167,
+                  "height": 21,
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "paddingTop": 4,
+                  "paddingRight": 4,
+                  "paddingBottom": 4,
+                  "paddingLeft": 16,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1551:6665;1082:10692",
+                      "name": "METADATA",
+                      "type": "TEXT",
+                      "width": 147,
+                      "height": 13,
+                      "opacity": 1,
+                      "characters": "NEW TOWNS DEVELOPMENT",
+                      "fontSize": 10,
+                      "reactions": []
+                    }
+                  ]
+                },
+                {
+                  "id": "I1551:6665;1082:10698",
+                  "name": "About LAGIS",
+                  "type": "TEXT",
+                  "width": 776,
+                  "height": 21,
+                  "opacity": 1,
+                  "characters": "Collaborating with GIS to drive sustainable new towns development",
+                  "fontSize": 16,
+                  "reactions": []
+                },
+                {
+                  "id": "I1551:6665;1082:10693",
+                  "name": "Get to know the innovative agency behind Lagos e-GIS drive",
+                  "type": "TEXT",
+                  "width": 776,
+                  "height": 16,
+                  "opacity": 1,
+                  "characters": "Read article in LAGIS Blog",
+                  "fontSize": 12,
+                  "reactions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1551:6666",
+          "name": "Frame 1376154040",
+          "type": "FRAME",
+          "width": 376,
+          "height": 496,
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 16,
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "cornerRadius": 0,
+          "opacity": 1,
+          "reactions": [],
+          "children": [
+            {
+              "id": "1551:6667",
+              "name": "Cards",
+              "type": "INSTANCE",
+              "width": 376,
+              "height": 240,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Property 1": {
+                  "value": "Card 2",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "Property 2": {
+                  "value": "Main",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Property 1": "Card 2",
+                "Property 2": "Main"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "1551:6648",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "1551:6648",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I1551:6667;1082:10691",
+                  "name": "Header",
+                  "type": "FRAME",
+                  "width": 376,
+                  "height": 106,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 4,
+                  "paddingTop": 16,
+                  "paddingRight": 16,
+                  "paddingBottom": 16,
+                  "paddingLeft": 16,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1551:6667;1082:10699",
+                      "name": "Frame 1376154034",
+                      "type": "FRAME",
+                      "width": 70,
+                      "height": 21,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 8,
+                      "paddingTop": 4,
+                      "paddingRight": 4,
+                      "paddingBottom": 4,
+                      "paddingLeft": 16,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1551:6667;1082:10692",
+                          "name": "METADATA",
+                          "type": "TEXT",
+                          "width": 50,
+                          "height": 13,
+                          "opacity": 1,
+                          "characters": "DATA & AI",
+                          "fontSize": 10,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1551:6667;1082:10698",
+                      "name": "About LAGIS",
+                      "type": "TEXT",
+                      "width": 344,
+                      "height": 21,
+                      "opacity": 1,
+                      "characters": "Driving efficient operations festive venues",
+                      "fontSize": 16,
+                      "reactions": []
+                    },
+                    {
+                      "id": "I1551:6667;1082:10693",
+                      "name": "Get to know the innovative agency behind Lagos e-GIS drive",
+                      "type": "TEXT",
+                      "width": 344,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Read article in LAGIS Man Behind The Door Magazine",
+                      "fontSize": 12,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "1551:6668",
+              "name": "Cards",
+              "type": "INSTANCE",
+              "width": 376,
+              "height": 240,
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 8,
+              "paddingTop": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "cornerRadius": 0,
+              "opacity": 1,
+              "componentProperties": {
+                "Property 1": {
+                  "value": "Card 2",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                },
+                "Property 2": {
+                  "value": "Main",
+                  "type": "VARIANT",
+                  "boundVariables": {}
+                }
+              },
+              "variantProperties": {
+                "Property 1": "Card 2",
+                "Property 2": "Main"
+              },
+              "reactions": [
+                {
+                  "action": {
+                    "type": "NODE",
+                    "destinationId": "1551:6648",
+                    "navigation": "CHANGE_TO",
+                    "transition": null,
+                    "resetVideoPosition": false
+                  },
+                  "actions": [
+                    {
+                      "type": "NODE",
+                      "destinationId": "1551:6648",
+                      "navigation": "CHANGE_TO",
+                      "transition": null,
+                      "resetVideoPosition": false
+                    }
+                  ],
+                  "trigger": {
+                    "type": "ON_HOVER"
+                  }
+                }
+              ],
+              "children": [
+                {
+                  "id": "I1551:6668;1082:10691",
+                  "name": "Header",
+                  "type": "FRAME",
+                  "width": 376,
+                  "height": 106,
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 4,
+                  "paddingTop": 16,
+                  "paddingRight": 16,
+                  "paddingBottom": 16,
+                  "paddingLeft": 16,
+                  "cornerRadius": 0,
+                  "opacity": 1,
+                  "reactions": [],
+                  "children": [
+                    {
+                      "id": "I1551:6668;1082:10699",
+                      "name": "Frame 1376154034",
+                      "type": "FRAME",
+                      "width": 190,
+                      "height": 21,
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 8,
+                      "paddingTop": 4,
+                      "paddingRight": 4,
+                      "paddingBottom": 4,
+                      "paddingLeft": 16,
+                      "cornerRadius": 0,
+                      "opacity": 1,
+                      "reactions": [],
+                      "children": [
+                        {
+                          "id": "I1551:6668;1082:10692",
+                          "name": "METADATA",
+                          "type": "TEXT",
+                          "width": 170,
+                          "height": 13,
+                          "opacity": 1,
+                          "characters": "YOUTH & SPORTS DEVELOPMENT",
+                          "fontSize": 10,
+                          "reactions": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I1551:6668;1082:10698",
+                      "name": "About LAGIS",
+                      "type": "TEXT",
+                      "width": 344,
+                      "height": 21,
+                      "opacity": 1,
+                      "characters": "Modernizing Lagos Marathon with e-bikes",
+                      "fontSize": 16,
+                      "reactions": []
+                    },
+                    {
+                      "id": "I1551:6668;1082:10693",
+                      "name": "Get to know the innovative agency behind Lagos e-GIS drive",
+                      "type": "TEXT",
+                      "width": 344,
+                      "height": 16,
+                      "opacity": 1,
+                      "characters": "Play episode on our handles",
+                      "fontSize": 12,
+                      "reactions": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

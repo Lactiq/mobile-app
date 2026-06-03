@@ -1,0 +1,567 @@
+{
+  "id": "2894:14297",
+  "name": "Frame 1618873224",
+  "type": "FRAME",
+  "width": 352,
+  "height": 532,
+  "layoutMode": "VERTICAL",
+  "itemSpacing": 10,
+  "paddingTop": 10,
+  "paddingRight": 10,
+  "paddingBottom": 10,
+  "paddingLeft": 10,
+  "cornerRadius": 0,
+  "opacity": 1,
+  "reactions": [],
+  "children": [
+    {
+      "id": "2894:14249",
+      "name": "Option Buttons",
+      "type": "INSTANCE",
+      "width": 332,
+      "height": 48,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 4,
+      "paddingBottom": 8,
+      "paddingLeft": 4,
+      "cornerRadius": 8,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Component 6",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Component 6"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2894:14245",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2894:14245",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2894:14249;2894:14240",
+          "name": "Type/B/07",
+          "type": "TEXT",
+          "width": 324,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Generalist",
+          "fontSize": 14,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2894:14298",
+      "name": "Option Buttons",
+      "type": "INSTANCE",
+      "width": 332,
+      "height": 48,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 4,
+      "paddingBottom": 8,
+      "paddingLeft": 4,
+      "cornerRadius": 8,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Component 6",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Component 6"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2894:14245",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2894:14245",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2894:14298;2894:14240",
+          "name": "Type/B/07",
+          "type": "TEXT",
+          "width": 324,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Nurse",
+          "fontSize": 14,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2894:14301",
+      "name": "Option Buttons",
+      "type": "INSTANCE",
+      "width": 332,
+      "height": 48,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 4,
+      "paddingBottom": 8,
+      "paddingLeft": 4,
+      "cornerRadius": 8,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Component 6",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Component 6"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2894:14245",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2894:14245",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2894:14301;2894:14240",
+          "name": "Type/B/07",
+          "type": "TEXT",
+          "width": 324,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Obstetrician",
+          "fontSize": 14,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2894:14307",
+      "name": "Option Buttons",
+      "type": "INSTANCE",
+      "width": 332,
+      "height": 48,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 4,
+      "paddingBottom": 8,
+      "paddingLeft": 4,
+      "cornerRadius": 8,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Component 6",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Component 6"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2894:14245",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2894:14245",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2894:14307;2894:14240",
+          "name": "Type/B/07",
+          "type": "TEXT",
+          "width": 324,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Pediatrician",
+          "fontSize": 14,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2894:14309",
+      "name": "Option Buttons",
+      "type": "INSTANCE",
+      "width": 332,
+      "height": 48,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 4,
+      "paddingBottom": 8,
+      "paddingLeft": 4,
+      "cornerRadius": 8,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Component 6",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Component 6"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2894:14245",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2894:14245",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2894:14309;2894:14240",
+          "name": "Type/B/07",
+          "type": "TEXT",
+          "width": 324,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Gynecologist",
+          "fontSize": 14,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2894:14311",
+      "name": "Option Buttons",
+      "type": "INSTANCE",
+      "width": 332,
+      "height": 48,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 4,
+      "paddingBottom": 8,
+      "paddingLeft": 4,
+      "cornerRadius": 8,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Component 6",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Component 6"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2894:14245",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2894:14245",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2894:14311;2894:14240",
+          "name": "Type/B/07",
+          "type": "TEXT",
+          "width": 324,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Surgeon",
+          "fontSize": 14,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2894:14313",
+      "name": "Option Buttons",
+      "type": "INSTANCE",
+      "width": 332,
+      "height": 48,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 4,
+      "paddingBottom": 8,
+      "paddingLeft": 4,
+      "cornerRadius": 8,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Component 6",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Component 6"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2894:14245",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2894:14245",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2894:14313;2894:14240",
+          "name": "Type/B/07",
+          "type": "TEXT",
+          "width": 324,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Mid wife",
+          "fontSize": 14,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2894:14315",
+      "name": "Option Buttons",
+      "type": "INSTANCE",
+      "width": 332,
+      "height": 48,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 4,
+      "paddingBottom": 8,
+      "paddingLeft": 4,
+      "cornerRadius": 8,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Component 6",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Component 6"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2894:14245",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2894:14245",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2894:14315;2894:14240",
+          "name": "Type/B/07",
+          "type": "TEXT",
+          "width": 324,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Oncologist",
+          "fontSize": 14,
+          "reactions": []
+        }
+      ]
+    },
+    {
+      "id": "2894:14317",
+      "name": "Option Buttons",
+      "type": "INSTANCE",
+      "width": 332,
+      "height": 48,
+      "layoutMode": "HORIZONTAL",
+      "itemSpacing": 8,
+      "paddingTop": 8,
+      "paddingRight": 4,
+      "paddingBottom": 8,
+      "paddingLeft": 4,
+      "cornerRadius": 8,
+      "opacity": 1,
+      "componentProperties": {
+        "Property 1": {
+          "value": "Component 6",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "variantProperties": {
+        "Property 1": "Component 6"
+      },
+      "reactions": [
+        {
+          "action": {
+            "type": "NODE",
+            "destinationId": "2894:14245",
+            "navigation": "CHANGE_TO",
+            "transition": null,
+            "resetVideoPosition": false
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2894:14245",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ],
+          "trigger": {
+            "type": "ON_CLICK"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "I2894:14317;2894:14240",
+          "name": "Type/B/07",
+          "type": "TEXT",
+          "width": 324,
+          "height": 16,
+          "opacity": 1,
+          "characters": "Psychologist",
+          "fontSize": 14,
+          "reactions": []
+        }
+      ]
+    }
+  ]
+}
